@@ -1,3 +1,256 @@
 
 === PRJEB26616 ===
 PRJEB26616	Molecular characterisation of Klebsiella pneumoniae in Tanzania	Molecular characterisation of Klebsiella pneumoniae isolates from a tertiary referral hospital in Tanzania, in terms of MLST, K-type, and the presence of virulence and anti-microbial resistance genes.
+
+=== PRJEB33565 ===
+PRJEB33565	Genomic epidemiology and patterns of antimicrobial resistance of neonatal sepsis in low- and middle-income countries https://barnards-group.com	The level of antibiotic resistance in neonatal infections and its impact on mortality in low-middle income countries (LMICs) is unacceptably high. The study, entitled the Burden of Antibiotic Resistance in Neonates from Developing Societies (BARNARDS), will provide the means, support, network and tools to understand the impact of antibiotic resistance on neonatal morbidity and mortality in addition to identifying possible solutions to minimize its impact.Antimicrobial resistance (AMR) is now recognised as one of the most serious global threats to human health in the 21st century. There is evidence of political traction through endorsements of statements by the UK and US governments, WHO and CDC describe a global crisis and an impending catastrophe of moving into a post-antibiotic era. These serious concerns have been catalysed by the rapid increase in Multi-Drug Resistant (MDR) Gram-negative bacteria (GNB), particularly Enterobacteriaceae.Developing countries bear the burden of 99% of neonatal mortality worldwide (WHO) with infections such as tetanus, pneumonia and sepsis acting as a leading causes of neonatal mortality. Increased antibiotic resistance in bacteria, including MDR pathogens, render infections increasingly difficult to treat, with resistance arising against last resort treatments.The study will be the first of its kind in the world to blend clinical and molecular epidemiology from low-middle income countries with respect to neonatal Gram-negative infections. The data generated will be used to inform local, national and international health bodies. The BARNARDS group will focus on monitoring and improving mother and infant wellbeing by exploring the impact of infection control interventions. In addition to assessing the burden of antibiotic resistance, we will also determine the prevalence of multi-drug resistant Gram-negative bacteria (MDR_GNB) carried as normal flora that causes neonatal sepsis and identify contributing demographic indices such as population size, overcrowding, access to clean water, sanitation conditions, family size, poverty level and antibiotic usage impact on MDR_GNB.BARNARDS is currently active in 12 different sites, across seven different countries; Bangladesh (Chittagong and Dhaka), Ethiopia (Addis Ababa), India (Kolkata), Nigeria (Kano, Abuja (National Hospital) and Abuja (Wuse), Pakistan (Islamabad and Bhara Kahu), Rwanda, (Kigali and Kabgayi) and South Africa (Cape Town). Bangladesh, Nigeria, Pakistan, Rwanda and South Africa joined the study in 2015 and Nigeria (Kano), Ethiopia and India joined in 2016
+
+=== PRJEB43637 ===
+PRJEB43637	WGS of Escherichia coli and Klebsiella pneumonia from Chimpanzees from Wild and Sanctuary locations in Uganda	WGS was used to investigate the occurrence and characteristics of ESBL producing bacteria in Uganda chimpanzees residing in two environments with and without close contact to humans
+
+=== PRJEB47698 ===
+PRJEB47698	AMR surveillance with long read assemblies and Oxford Nanopore sequencing	Antimicrobial resistance (AMR) is a serious global threat to the achievements of modern medicine, with the World Health Organization identifying the possibility of a forthcoming "post-antibiotic era – in which common infections and minor injuries can kill – far from being an apocalyptic fantasy, is instead a very real possibility for the 21st Century" (WHO Antimicrobial Resistance Division, 2014). AMR accounts for an estimated 700,000 to 750,000 annual deaths worldwide (Dag Hammarskjöld Foundation, 2019; IAGC, 2019). The Review on Antimicrobial Resistance (O’Neill, 2016) estimated the global burden of AMR to be 10 million deaths by 2050, an estimate provided well before the uptick in AMR incidence seen during the COVID-19 pandemic (Lai et al., 2021). A combination of inappropriate antibiotic usage (both clinical and veterinary), poor antimicrobial stewardship and a lack of appropriate and timely antibiotics drives the spread of AMR bacteria, particularly via exchange of mobile genetic elements (MGE), the AMR mobilome. Resources for identifying and monitoring infectious disease outbreaks are finite, particularly in low- and middle-income countries (LMIC). Providing costly sequencing platforms and the highly controlled laboratory environments they require is not a universally viable option for epidemiological analyses. Although the COVID-19 pandemic has led to a favourable re-evaluation of the merit in active surveillance and genomic epidemiological analyses, the limited resources available to LMICs necessitates particular care when identifying which of these processes and infrastructure to implement and support. While the above practicalities are not necessarily mentioned, a salient number of publications during the last 12 months promote successful “in house” Oxford Nanopore sequencing in African LMICs.
+
+=== PRJEB65607 ===
+PRJEB65607	High Prevalence of Fecal Carriage of Extended-Spectrum Beta-Lactamase Producing Enterobacterales Among Patients with Urinary Tract Infections in Rural Tanzania. Running title: High ESBL Fecal Carriage in UTI Patients in Rural Tanzania	p25396 stool samples
+
+=== PRJEB71962 ===
+PRJEB71962	Epidemiological and Molecular Characterization of Multi-Drug Resistant Bloodstream Infections of Gram-Negative Bacteria Clinical Isolates in Ethiopia	Bloodstream infections are major causes of morbidity and mortality around the world. Alarmingly, gram-negative bacteria that produce beta-lactamase and carbapenemase are causes for the rapid global spread of multi-drug resistance (MDR), which significantly jeopardizes the efficacy of existing antimicrobial treatments. Therefore, the main objective of this research is to determine the microbial profile, antimicrobial susceptibility pattern, the magnitude of beta-lactamase and carbapenemase-producing gram-negative bacteria clinical isolates, the genomic diversity of AMR and virulent genes their point mutation, plasmid gene, and disinfectant resistance genes of drug-resistant bacteria as well as their associated risk factors in bloodstream infection among patients admitted to Tikur Anbessa Specialized Hospital (TASH) in Ethiopia. Isolates were sequenced and genotyped for AMR and virulence by the Fleming Fund SeqAfrica project, a UK Aid funded initiative to strengthen AMR surveillance in Africa.
+
+=== PRJEB73973 ===
+PRJEB73973	Whole genome sequencing of bacterial isolates cultured from Enterobacterales bloodstream infections in Tanzania (MBIRA Study)	The MBIRA study aimed to measure the effects associated with resistance to third-generation cephalosporins in hospitalised patients with Enterobacterales bloodstream infections in Africa. Samples were collected in 2020-22 at hospitals in eight countries across Africa. Isolates were sequenced and genotyped for AMR and virulence by the Fleming Fund SeqAfrica project, a UK Aid funded initiative to strengthen AMR surveillance in Africa. This bioproject collects the whole genome sequence data for the isolates collected in Tanzania.
+
+=== PRJEB78367 ===
+PRJEB78367	Klebsiella spp. isolates from patients attending regional referral hospitals in Tanzania	Klebsiella spp. isolates collected at six regional referral hospitals in Tanzania in 2020-2021. This study holds a subcollection of the isolates collected in Tanzania as part of the Fleming Fund SeqAfrica project, a UK Aid funded initiative to strengthen AMR surveillance in Africa.
+PRJEB78444	Bacterial isolates from patients attending regional referral hospitals in Tanzania	Miscellaneous bacterial isolates collected at six regional referral hospitals in Tanzania in 2020-2021. The "ESKAPE pathogen" isolates from this project were published in related projects: E. coli (PRJEB71714), S. aureus (PRJEB71932), Acinetobacter (PRJEB78366), Klebsiella (PRJEB78367), Pseudomonas (PRJEB7836), Enterobacter (PRJEB78369), Enterococcus (PRJEB78370). This bioproject collects the remaining isolates. Isolates were collected as part of the Fleming Fund SeqAfrica project, a UK Aid funded initiative to strengthen AMR surveillance in Africa.
+
+=== PRJNA1015582 ===
+PRJNA1015582	Whole genome analysis of multidrug resistant Klebsiella pneumonia from tertiary healthcare settings in Uganda.	Klebsiella pneumonia isolates from Uganda
+
+=== PRJNA1045648 ===
+PRJNA1045648	Klebsiella pneumoniae subsp. pneumoniae strain:Microbial | isolate:BSI infections Genome sequencing	Bla NDM5 Klebsiella pneumoniae Tanzania
+
+=== PRJNA1045651 ===
+PRJNA1045651	Bla NDM5 Klebsiella pneumoniae Tanzania	To characterize mechanisms of resistance to carbapenems resistant Klebsiella pneumoniae
+
+=== PRJNA1077801 ===
+PRJNA1077801	Klebsiella pnemoniae, Escherichia coli, Serratia marcescens, Enterobacter cloacae Assembly	Identification of potential novel combination antibiotic regimens based on drug-susceptibility and genetic diversity of Gram-negative bacteria causing neonatal sepsis in low- and middle-income countries
+
+=== PRJNA1078230 ===
+PRJNA1078230	Whole Genome Sequences of Multi-drug resistant Klebsiella pneumoniae clinical isolates from Kenya	Whole Genome Sequences of Multi-drug resistant Klebsiella pneumoniae clinical isolates from Kenya
+
+=== PRJNA1087366 ===
+PRJNA1087366	Assessment of three antibiotic combination regimens against Gram-negative bacteria causing neonatal sepsis in low- and middle-income countries	Several recent studies highlight the high prevalence of resistance to multiple antibiotic classes used in current treatment regimens for neonatal sepsis and new treatment options are urgently needed. We aimed to identify potential new combination antibiotic treatment regimens by investigating the drug-resistance and genetic profiles of the most frequently isolated Gram-negative bacteria causing neonatal sepsis in low- and middle-income countries (LMICs) in the NeoOBS study.
+
+=== PRJNA1117753 ===
+PRJNA1117753	SSI-Gram Negative	Gram negative bacteria isolated from surgical site infections. Analysed for drug resistance markers, virulence factors and phylogenetic relationships.
+
+=== PRJNA1122522 ===
+PRJNA1122522	Nairobi River CRE project isolates	Carbapenem resistant Enterobacterales isolates recovered from the Nairobi River, Kenya surface water and from nearby anthropogenic and zoonotic sources
+
+=== PRJNA1154671 ===
+PRJNA1154671	Klebsiella quasipneumoniae strain:Neonatal | isolate:Neonatal Genome sequencing	Klebsiella quasipneumoniae is commonly misidentified as Klebsiella pneumoniae, as such remains a critically understudied member of Enterobacteriaceae, capable of causing serious human infection.A fever study conducted in Tanzania investigated sepsis among children under 5, identifying isolates with identical resistance profiles found in both blood and faeces. This study aimed to investigate the shared resistances between isolates obtained from gut colonisation and bloodstream infection, determining the role of horizontal gene transfer in the spread of resistance genes.This isolate was obtained from a faecal sample of a neonatal with bloodstream infection. Analysis of this genome identified novel sequence type Klebsiella quasipneumoniae subsp. similipneumoniae, identified through chromosomally-encoded bla-OKP-B-8. The novel ST arose from a nonsynonymous substitution in malate dehydrogenase-encoding gene mdh55.
+
+=== PRJNA1195329 ===
+PRJNA1195329	Klebsiella isolates MNH	Klebsiella isolated from patients with blood stream infections at Muhimbili National Hospital in 2022
+
+=== PRJNA1234855 ===
+PRJNA1234855	Klebsiella pneumoniae Raw sequence reads	Dissecting the Genomic Landscape and Virulence Arsenal of Klebsiella pneumoniae recovered from Environmental Reservoirs in Uganda
+
+=== PRJNA1241466 ===
+PRJNA1241466	WHO bacterial priority pathogens isolated during and after NAP-AMR, Mwanza, Tanzania	The objective of this study was to determine the epidemiology of bacterial infections (bloodstream, urinary tract, and skin and soft tissue infections; BSIs, UTIs, and SSTIs) caused by WHO bacterial priority pathogens (WHO-BPPs) and their genomic characteristics isolated during and after the implementation of National Action Plan on Antimicrobial Resistance (NAP-AMR, 2017-2022) in Mwanza, Tanzania. Our findings are providing valuable insights into genetic diversity (primarily focusing on MLST, cgMLST, clonal complexes, plasmid replicons, resistomes, virulomes, and clonality) of WHO-BPPs responsible for BSIs, UTIs, and SSTIs, shedding light on the potential evolution and cross-transmission of these pathogens within and between healthcare settings in Mwanza and Tanzania in general.
+
+=== PRJNA1254181 ===
+PRJNA1254181	Genomic comparison of highly related pairs of E. coli and K. pneumoniae isolated from faeces and blood of the same neonatal patients hospitalized with fever in Dar es Salaam, Tanzania	In this study, we used comparative genomics to compare hybrid assemblies (using Illumina short-read and Oxford Nanopore long-read) of blood and faecal isolates taken from the same patients (all neonates under 19 days old) to determine if the BSI-associated bacterial isolates originated in their GI tract.
+
+=== PRJNA1265413 ===
+PRJNA1265413	Klebsiella pneumoniae causing invasive infections in neonates and young infants	The aim of the study was to characterize Klebsiella pneumoniae causing infections in neonates admitted to public Kenyan hospitals. Sequencing was undertaken to understand the resistance and virulence genes as well as the capsular and lipopolysaccharide antigens present in the isolates causing infections in three different hospitals. In one hospital, longitudinal data was available for analysis
+
+=== PRJNA1274034 ===
+PRJNA1274034	Mortality from Bacterial Infections Resistant to Antibiotics (MBIRA) study	The MBIRA project is focused on bloodstream infections (=bacteraemia) caused by Gram-negative enteric bacteria (Enterobacteria, such as E. coli and Klebsiella pneumoniae) and includes patients of all age groups, from neonates to adults. The aim was to gather data across a range of hospitals in sub-Saharan Africa to inform larger global burden of disease analyses. A total of 820 bacterial isolates had undergone whole-genome sequencing at the Kilimanjaro Clinical Research Institute.
+
+=== PRJNA1285986 ===
+PRJNA1285986	GASTROINTESTINAL CARRIAGE AND MOLECULAR CHARACTERISTICS OF BETA LACTAMASES PRODUCING ENTEROBACTERIACEAE AMONG CHILDREN UNDER FIVE YEARS OF AGE AT THIKA LEVEL 5 HOSPITAL, KENYA	GASTROINTESTINAL CARRIAGE AND MOLECULAR CHARACTERISTICS OF BETA LACTAMASES PRODUCING ENTEROBACTERIACEAE AMONG CHILDREN UNDER FIVE YEARS OF AGE AT THIKA LEVEL 5 HOSPITAL, KENYA
+
+=== PRJNA1307811 ===
+
+=== PRJNA1322377 ===
+PRJNA1322377	MCR-9	Silent spread of mcr-9
+
+=== PRJNA1329013 ===
+PRJNA1329013	Whole-genome sequencing of multidrug-resistant Klebsiella pneumoniae species complex from poultry, farm workers, and farm environments in Nairobi, Kenya	This project involves whole-genome sequencing of multidrug-resistant Klebsiella pneumoniae isolated from poultry, poultry farm workers, and associated farm environments in Nairobi, Kenya. The study aims to characterize the genetic diversity, antimicrobial resistance determinants, and potential transmission pathways of these isolates to better understand their public health significance.
+
+=== PRJNA1348583 ===
+PRJNA1348583	Capacity building for female scientists (CAFESEA)	The Capacity Building for Female Scientists in East Africa (CAFE-SEA) is a project funded by the National Institute for Health Research (NIHR) (PSIA2020-3073) using UK Aid from the UK government to support global health research. The initiative operates as part of the EDCTP2 Programme, supported by the European Union, and is coordinated under the Eastern Africa Consortium for Clinical Research (EACCR), an EDCTP-funded Network of Excellence.The primary goal of CAFE-SEA is to strengthen research capacity among female scientists working in infectious disease research within the Eastern Africa region. The program focuses on empowering women scientists through mentorship, technical training, research skill development, and leadership enhancement.Despite increasing numbers of women entering higher education, women remain underrepresented in academic science and health research. They are less likely to secure research grants, publish fewer papers compared to their male counterparts, and are seldom appointed to senior academic or leadership positions. CAFE-SEA addresses these disparities by creating opportunities for women to advance their research careers, fostering gender equity, and contributing to sustainable scientific growth and innovation in the region.
+
+=== PRJNA1354878 ===
+PRJNA1354878	Preferred evolutionary routes of convergence in Klebsiella pneumoniae favor siderophore acquisition over hypervirulence	The global rise of Klebsiella pneumoniae isolates combining antimicrobial resistance and virulence genes poses major challenges for infection control and treatment. Using a global collection of 1,468 multidrug-resistant (MDR) clinical isolates recovered over a decade from eight countries, we identified 25 independent genomic convergence events. These were overwhelmingly driven by MDR classical K. pneumoniae (cKp) lineages acquiring IncFIB(Mar)/IncHI1B plasmids carrying an incomplete set of hypervirulent (hvKp)-specific genes, particularly the aerobactin siderophore locus (iuc), rather than by hvKp lineages acquiring resistance plasmids. Comparative plasmidomics revealed that virulence and resistance plasmids occupy distinct evolutionary spaces, with hybrid plasmids being rare. Phenotypically, convergent isolates produced elevated siderophores but lacked the in vivo hypervirulent phenotype, in contrast to hvKp strains that acquired resistance determinants while retaining hypervirulence. The repeated acquisition of iuc-carrying plasmids underscores siderophore-mediated iron uptake as a key adaptive trait conferring ecological fitness in hospital settings. Together, our results demonstrate that plasmid-mediated convergence in K. pneumoniae follows preferred evolutionary routes that enhance persistence rather than virulence, establishing a genomic framework for differentiating adaptive convergence from true hypervirulence in surveillance and risk assessment.
+
+=== PRJNA1369824 ===
+PRJNA1369824	Comparative analyses of Gram-negative bacteria isolated from cancer patients with bacteraemia at the Uganda Cancer Institute	Comparative analyses of Gram-negative bacteria isolated from cancer patients with bacteraemia at the Uganda Cancer Institute
+
+=== PRJNA1370689 ===
+PRJNA1370689	ProRIDE ESBL-Enterobacterales isolates	ESBL-Enterobacterales isolates collected as part of the ProRIDE trial
+
+=== PRJNA1396916 ===
+PRJNA1396916	Genomic epidemiology of Enterobacterales bloodstream infections in young infants - isolates from CHAMPS Ethiopia	To better understand the genomic epidemiology of invasive K. pneumoniae and E. coli infections in young infants in Harar, Ethiopia, to inform future interventions. To address this aim, we sequenced n=539 Enterobacterales isolates from the CHAMPS Ethiopia site, including both postmortem minimally invasive tissue sampling (MITS) and invasive bacterial disease (IBD) surveillance at Hiwot Fana Hospital, Ethiopia.
+
+=== PRJNA1405348 ===
+PRJNA1405348	BSI Tanzania	Klebsiella, Escherichia coli and Salmonella isolates from bloodstream infections in Tanzania
+
+=== PRJNA1416422 ===
+PRJNA1416422	Whole Genome Sequencing of Klebsiella pneumoniae	Whole genome sequencince of Klebsiella pneumoniae using llumina NovaSeq and Oxford Nanopore sequencing technologies was carried out to investigate antibiotic resistance genes, virulence genes, and clonal relationships of Klebsiella species isolated from patients with community-acquired pneumonia at Adama Hospital Medical College
+
+=== PRJNA1426503 ===
+PRJNA1426503	Whole-genome sequencing of ESBL-producing Klebsiella pneumoniae isolated from hospitalized patients in Mwanza, Tanzania	Whole-genome sequencing data for extended-spectrum beta-lactamase (ESBL) producing Klebsiella pneumoniae isolates collected from hospitalized patients at Bugando Medical Centre in Mwanza, Tanzania (2021). Sequencing was performed using Illumina paired-end reads to support genomic epidemiology and antimicrobial resistance surveillance.
+
+=== PRJNA1435017 ===
+PRJNA1435017	Genotypic characterization of Gram-negative bacteria isolated from the built environment at the Uganda Cancer Institute	Genotypic characterization of Gram-negative bacteria isolated from the built environment at the Uganda Cancer Institute
+
+=== PRJNA1435052 ===
+PRJNA1435052	Whole genome sequence of Klebsiella pneumoniae	Whole genome sequence was performed for Klebsiella pneumoniae strain KAB03 isolated from Ready to Eat Salads sold in Kampala market
+
+=== PRJNA1439330 ===
+PRJNA1439330	Isolation and characterisation of environmental bacteriophages from river and waste water with bactericidal effect on antibiotic resistant ESKAPEE Pathogens in South western Uganda	The study goals involve isolation of bacteriophages and their lytic profile from river and wastewater samples in South-western Uganda, characterization of selected ESKAPEEE clinical isolates from Mbarara Regional Referral Hospital using whole genome sequencing, characterization of environmental bacteriophages isolated from river and wastewater in South-western Uganda, and in-vitro evaluation of phage activity against antibiotic-resistant clinical ESKAPEEE isolates.
+
+=== PRJNA1469222 ===
+PRJNA1469222	Klebsiella pneumoniae ST147	The study aim to describe the interplay between CRISPR-Cas, anti-CRISPR, and mobile genetic elements that shape the evolution of Klebsiella pneumoniae clonal complex 147.
+
+=== PRJNA1491060 ===
+PRJNA1491060	A decade of genomic surveillance in Uganda reveals clonal expansion of international high-risk lineages among multidrug-resistant ESKAPE-E in healthcare settings	A decade of genomic surveillance in Uganda reveals clonal expansion of international high-risk lineages among multidrug-resistant ESKAPE-E in healthcare settings
+
+=== PRJNA1549350 ===
+PRJNA1549350	Assessment of Antibiotic Resistant Bacterial Isolates in Wastewater from Informal Settlements at Ilala District, Dar Es Salaam, Tanzania.	Antimicrobial resistance (AMR) has emerged as a major global public health threat, with wastewater increasingly recognized as an important environmental reservoir for antibiotic-resistant bacteria and antimicrobial resistance genes. Informal settlements in developing countries are particularly vulnerable due to inadequate sanitation, poor wastewater management, and uncontrolled discharge of domestic waste, which facilitate the persistence and dissemination of resistant microorganisms. This study assessed antibiotic-resistant bacteria isolated from wastewater in informal settlements at Ilala District, Dar es Salaam, Tanzania.
+
+=== PRJNA1552738 ===
+PRJNA1552738	Experimental evolution of putatively persistently colonising E. coli and K. pneumoniae	Whole-genome sequences of experimentally evolved Escherichia coli and Klebsiella pneumoniae, descended from ancestral strains which colonised the guts of Tanzanian infants. For each infant, the project includes the ancestral strain, its experimentally evolved descendants, and a strain recovered 18 weeks later that may represent the persistent colonisation of the same lineage.
+
+=== PRJNA503964 ===
+PRJNA503964	Klebsiella pneumoniae carriage in Dar es Salaam, Tanzania	Carriage of multiresistant bacteria
+
+=== PRJNA508495 ===
+PRJNA508495	Whole Genome Sequencing of Carbapenem-resistant Gram-negative clinical isolates from Uganda	Illumina Sequencing of clinical isolates from Uganda
+
+=== PRJNA523709 ===
+PRJNA523709	Escherichia coli and Klebsiella pneumoniae multidrug-resistant Raw sequence reads	Escherichia coli and Klebsiella pneumoniae multidrug-resistant colonizing healthy people from Tanzania
+
+=== PRJNA549322 ===
+PRJNA549322	Whole genome sequencing of common multidrug-resistant organisms, such as Methicillin-Resistant Staphylococcus aureus (MRSA), Carbapenem-Resistant Enterobacteriaceae (CRE), and Multi-drug-resistant tuberculosis (MDR-TB). Genome sequencing and assembly	Whole genome sequencing of common multidrug-resistant organisms, such as Methicillin-Resistant Staphylococcus aureus (MRSA), Carbapenem-Resistant Enterobacteriaceae (CRE), and Multi-drug-resistant tuberculosis (MDR-TB).
+
+=== PRJNA555206 ===
+PRJNA555206	First detection of an extensively drug resistant (XDR) ST147 Klebsiella pneumonia with an OXA-181 carbapenemase in a clinical isolate from Kenya	Genomic characterization of an extensively drug resistant ST 147 K. pneumonia
+
+=== PRJNA579251 ===
+PRJNA579251	Screening of multidrug resistant Enterobacteriaceae in chicken stool, Zanzibar	Molecular characterization of multidrug-resistant Enterobacterales detected in chicken stools/chicken meat in Tanzania.Comparison of the molecular features between strains detected from humans and non-human settings (One Health approach).
+
+=== PRJNA579261 ===
+PRJNA579261	Screening of multidrug resistant Enterobacteriaceae in chicken meat, Zanzibar	Molecular characterization of multidrug-resistant Enterobacterales detected in chicken stools/chicken meat in Tanzania.Comparison of the molecular features between strains detected from humans and non-human settings (One Health approach).
+
+=== PRJNA596383 ===
+PRJNA596383	Pathogens adhered to plastic litter collected in Zanzibar	Plastic litter was collected from Zanzibar, adhered bacteria were isolated, analyzed and whole genome sequenced
+
+=== PRJNA603904 ===
+PRJNA603904	Multidrug resistant Enterobacterales in travelers after visiting Tanzania	Analysis of stool samples obtained from travelers before and after traveling to Tanzania: Characterization of MDR Enterobacterales
+
+=== PRJNA634081 ===
+PRJNA634081	Colistin resistance gene mcr-8 in high risk clone ST 15 Klebsiella pneumoniae isolate from Kenya	Colistin resistance gene mcr-8 in high risk clone ST 15 Klebsiella pneumoniae isolate from Kenya
+
+=== PRJNA636771 ===
+PRJNA636771	Detection of diverse carbapenem and multidrug resistance genes and high-risk strain types among carbapenem non-susceptible clinical isolates of target gram-negative bacteria in Kenya	Detection of diverse carbapenem and multidrug resistance genes and high-risk strain types among carbapenem non-susceptible clinical isolates of target gram-negative bacteria in Kenya
+
+=== PRJNA717739 ===
+PRJNA717739	Klebsiella pneumoniae Genome sequencing and assembly	Abstract of paper
+
+=== PRJNA719104 ===
+PRJNA719104	GenomeTrakr Project: Ohio ADDL Klebsiella Genome sequencing and assembly	Whole genome sequencing of pure-cultured microbial pathogens as part of GenomeTrakr surveillance effort
+
+=== PRJNA769286 ===
+PRJNA769286	Sequencing the mobilome of antimicrobial resistant bacterial isolates spanning a range of GC content: The potential of a sustainable low cost, low infrastructure approach for surveillance with Oxford Nanopore sequencing	Antimicrobial resistance is a serious global threat with the World Health Organization identifying a post-antibiotic era in which common infections and minor injuries can kill far from being an apocalyptic fantasy, is instead a very real possibility for the 21st Century. Our group is interested in the feasibility, reproducibility and cost-effectiveness of infrastructure-light identification of antibiotic resistance genes using ONT.
+
+=== PRJNA777842 ===
+PRJNA777842	Antimicrobial resistance and virulence characteristics of Klebsiella isolates in Kenya	Use of whole genome sequences to characterize the antimicrobial resistance and virulence profiles of Klebsiella from Kenya
+
+=== PRJNA787062 ===
+PRJNA787062	Sepsis pathogens and antimicrobial resistance surveillance in Ethiopian referral hospitals	The goal of this project is to identify bacterial aetiologies and surveillance of antimicrobial resistance genes among sepsis patients in Ethiopian referral hospitals. Mainly, the study aimed to determine the genomic epidemiology of ESBL, AmpC and carbapenemase producing and colistin resistance Enterobacteriaceae and characterise these strains at genomic level. This study was done at four referral hospitals selected from the central, southern and northern parts of the country and which serves millions of peoples from different regional states of Ethiopia. The study was conducted at a larger scale in order to guide future efforts to prevent sepsis and the spread of antimicrobial resistance.
+
+=== PRJNA791700 ===
+PRJNA791700	Klebsiella pneumoniae strain:CK1 Genome sequencing and assembly	Genetic analysis of Klebsiella pneumoniae from clinical isolates in Western Kenya
+
+=== PRJNA791929 ===
+PRJNA791929	Klebsiella pneumoniae strain:CK4 Genome sequencing and assembly	Genetic analysis of Klebsiella pneumoniae from clinical isolates in Western Kenya
+
+=== PRJNA791933 ===
+PRJNA791933	Klebsiella pneumoniae strain:CK5 Genome sequencing and assembly	Genetic analysis of Klebsiella pneumoniae from clinical isolates in Western Kenya
+
+=== PRJNA791937 ===
+PRJNA791937	Klebsiella pneumoniae strain:CK6 Genome sequencing and assembly	Genetic analysis of Klebsiella pneumoniae from clinical isolates in Western Kenya
+
+=== PRJNA791940 ===
+PRJNA791940	Klebsiella pneumoniae strain:CK7 Genome sequencing and assembly	Genetic analysis of Klebsiella pneumoniae from clinical isolates in Western Kenya
+
+=== PRJNA791951 ===
+PRJNA791951	Klebsiella pneumoniae strain:CK8 Genome sequencing and assembly	Genetic analysis of Klebsiella pneumoniae from clinical isolates in Western Kenya
+
+=== PRJNA791957 ===
+PRJNA791957	Klebsiella pneumoniae strain:CK9 Genome sequencing and assembly	Genetic analysis of Klebsiella pneumoniae from clinical isolates in Western Kenya
+
+=== PRJNA791958 ===
+PRJNA791958	Klebsiella pneumoniae strain:CK10 Genome sequencing and assembly	Genetic analysis of Klebsiella pneumoniae from clinical isolates in Western Kenya
+
+=== PRJNA792094 ===
+PRJNA792094	Klebsiella pneumoniae strain:K11 Genome sequencing and assembly	Genetic analysis of Klebsiella pneumoniae from clinical isolates in Western Kenya
+
+=== PRJNA792103 ===
+PRJNA792103	Klebsiella pneumoniae strain:K12 Genome sequencing and assembly	Genetic analysis of Klebsiella pneumoniae from clinical isolates in Western Kenya
+
+=== PRJNA792129 ===
+PRJNA792129	Klebsiella pneumoniae strain:K13 Genome sequencing and assembly	Genetic analysis of Klebsiella pneumoniae from clinical isolates in Western Kenya
+
+=== PRJNA792139 ===
+PRJNA792139	Klebsiella pneumoniae strain:K14 Genome sequencing and assembly	Genetic analysis of Klebsiella pneumoniae from clinical isolates in Western Kenya
+
+=== PRJNA792142 ===
+PRJNA792142	Klebsiella pneumoniae strain:K15 Genome sequencing and assembly	Genetic analysis of Klebsiella pneumoniae from clinical isolates in Western Kenya
+
+=== PRJNA804332 ===
+PRJNA804332	Genomic transmission analysis of multidrug-resistant Gram-negative bacteria within a newborn unit of a Kenyan Tertiary hospital	Whole genome sequencing of 160 multidrug-resistant bacterial isolates sampled in a Kenyan newborn unit over a 4 month period
+
+=== PRJNA896788 ===
+PRJNA896788	Klebsiella pneumoniae strain:CK2 Genome sequencing and assembly	Genetic analysis of Klebsiella pneumoniae from clinical isolates in Western Kenya
+
+=== PRJNA896856 ===
+PRJNA896856	Klebsiella pneumoniae strain:CK3 Genome sequencing and assembly	Genetic analysis of Klebsiella pneumoniae from clinical isolates in Western Kenya
+
+=== PRJNA904789 ===
+PRJNA904789	Klebsiella variicola subsp. tropica isolate:Healthy individual Genome sequencing	K. variicola strains isolates from British soldiers deployed to Kenya.
+
+=== PRJNA911976 ===
+PRJNA911976	Fluoroquinolone resistant ESBL producing K. pneumoniae	fluoroquinolone-resistant ESBL- producing K.pneumoniae among children
+
+=== PRJNA915250 ===
+PRJNA915250	Whole Genome Sequencing of Multi-drug resistant Klebsiella pneumoniae clinical isolates	This collection entails Whole Genome Sequences of clinical isolates of Multidrug-resistant Klebsiella pneumonia generated during a training of genomics capacity building for antimicrobial resistance surveillance conducted in the Nairobi, Kenya on October 2022
+
+=== PRJNA950594 ===
+PRJNA950594	Identification of Staphylococcus/Mammaliicoccus/Enterobacterales associated with ruminants in Rwanda	Antimicrobial resistance (AMR) is a significant public health problem, especially in developing countries like Rwanda. However, there is no much information on AMR in bacteria associated with both, human infections and domestic animals from Rwanda. Without appropriate data on the current AMR situation, the dissemination of pandemic clones between farm animals and humans in Rwanda could go unnoticed or remain in the background in the lack of appropriate surveillance programs.
+
+=== PRJNA951629 ===
+PRJNA951629	Whole-genome analysis of extended spectrum Beta-lactamase (ESBL)-producing Klebsiella pneumonia isolated from carriers admitted at orthopedic wards in Uganda and Tanzania	The plasticity of K. pneumoniae related to the acquisition of resistance and virulence genes coupled with its propensity to act as a nosocomial pathogen underscore the necessity for further investigation. We used whole genome sequencing (WGS) to unravel the sequence types (ST), antimicrobial resistance genes, virulence genes, and phylogenetic relatedness of ESBL-producing K. pneumoniae from carriage rectal swabs samples from hospitalized orthopedic patients in the tertiary referral hospitals in Uganda and Tanzania in East Africa.
+
+=== PRJNA955428 ===
+PRJNA955428	Multidrug-resistant Extra-intestinal pathogenic Escherichia coli (ExPEC) isolated from tertiary healthcare settings in Uganda	The study underlines the occurrence of pandemic E. coli strains within Uganda
+
+=== PRJNA962904 ===
+PRJNA962904	CDC International HAI/AR-Seq: Antibiotic Resistance in Communities and Hospitals (ARCH)	This is the CDC Division of Healthcare Quality Promotion (DHQP) BioProject for whole genome sequence data of gram-negative and gram-positive bacteria generated through the DHQP ARCH study only.
+PRJNA1290806	Bioinformatic Analysis of Multidrug-Resistant Pathogen Genomes for Antimicrobial Resistance Surveillance	This project utilizes bioinformatics for de novo assembly, functional annotation, and antimicrobial resistance (AMR) analysis of multidrug-resistant pathogen genomes. The initial study focuses on the clinical isolate Proteus penneri SRR33827175, obtained from the CDC International HAI/AR-Seq study (PRJNA962904), sequenced by Illumina (NGS) and deposited in the NCBI Sequence Read Archive (SRA). An optimized pipeline on the Galaxy platform, using Trimmomatic v0.39 (pre-processing), SPAdes v3.15.5 (assembly), QUAST v5.0.2 (quality assessment), and Prokka v1.14.6 (annotation), yielded a 3.81 Mbp genome (107 contigs, N50 of 175,054 bp, GC of 39.5%), with 3,398 coding genes and eight resistance genes (hugA, tet(B), catA, catB2, dfrA1, sat2, aadA1, qnrD1) identified by AMRFinderPlus v3.10. Raw data (FASTQ) were re-analyzed and will be submitted to SRA, while the assembled genome will be deposited in GenBank. Future studies will include Acinetobacter baumannii and other clinically relevant pathogens. This project contributes to clinical microbiology, biotechnology, and open science.
+
+=== PRJNA971772 ===
+PRJNA971772	Colonisation of extended spectrum b-lactamase and carbapenemase-producing bacteria on hospital surfaces from low- and middle-income countries	Inanimate surfaces in hospital settings are among the most critical factors in the emergence and spread of nosocomial infections including neonatal sepsis, which is associated with increased mortality in low- and middle-income countries. During the BARNARDS study we identified bacterial species carrying antibiotic resistance genes colonising neonatal wards in Bangladesh, Ethiopia, Nigeria, Pakistan, Rwanda, and South Africa. We determined which hospital surfaces were most likely to become colonised by antimicrobial resistant bacteria, to help provide evidence for the improvement of infection prevention and control guidelines.The presence of four b-lactamase genes was determined by PCR, confirming the presence of extended-spectrum b-lactamases and carbapenemases Gram-negative bacteria carrying these ARGs were identified by MALDI coupled to time-of-flight mass spectrometry and further analysed by whole genome sequencing using a hybridisation of both Illumina MiSeq and Oxford Nanopore Technologies MinION.
+
+=== PRJNA981468 ===
+PRJNA981468	Klebsiella pneumoniae Genome sequencing and assembly	Pathotype differentiation of Klebsiella pneumoniae with acquired drug resistance.
+
+=== PRJNA985059 ===
+PRJNA985059	Klebsiella pneumoniae strain:MAKM-3381 Genome sequencing	Klebsiella pneumoniae has emerged as one of the most notorious pathogens in the list of multidrug resistant superbugs of the WHO priority. To date, colistin is the last resort antibiotic for the treatment of Klebsiella pneumoniae infections, although evidence is cumulatively suggesting the emergence of colistin-resistant strains. Our project utilizes whole genome sequencing technology and comprehensive bioinformatics analysis to elucidate the virulence and multidrug resistant isolates obtained from clinical samples. Our workflow integrates multiple phenotypes from antimicrobial susceptibility panels along with whole genome sequencing to come up with a genome-guided selection of risk factors of virulence and antimicrobial resistance for better therapeutic interventions.
+
+=== PRJNA985213 ===
+PRJNA985213	Genomics of multidrug resistant Klebsiella pneumoniae isolates from Mulago Referral Hospital in Uganda	Klebsiella pneumoniae has emerged as one of the most notorious pathogens in the list of multidrug resistant superbugs of the WHO priority. To date, colistin is the last resort antibiotic for the treatment of Klebsiella pneumoniae infections, although evidence is cumulatively suggesting the emergence of colistin-resistant strains. Our project utilizes whole genome sequencing technology and comprehensive bioinformatics analysis to elucidate the virulence and multidrug resistant isolates obtained from clinical samples. Our workflow integrates multiple phenotypes from antimicrobial susceptibility panels along with whole genome sequencing to come up with a genome-guided selection of risk factors of virulence and antimicrobial resistance for better therapeutic interventions.
