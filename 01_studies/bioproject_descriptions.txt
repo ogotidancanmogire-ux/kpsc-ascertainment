@@ -1,0 +1,3 @@
+
+=== PRJEB26616 ===
+PRJEB26616	Molecular characterisation of Klebsiella pneumoniae in Tanzania	Molecular characterisation of Klebsiella pneumoniae isolates from a tertiary referral hospital in Tanzania, in terms of MLST, K-type, and the presence of virulence and anti-microbial resistance genes.
