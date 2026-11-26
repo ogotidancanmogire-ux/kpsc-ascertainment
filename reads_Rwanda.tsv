@@ -1,0 +1,34 @@
+run_accession	sample_accession	secondary_sample_accession	study_accession	scientific_name	country	location	collection_date	isolation_source	host	instrument_platform	library_layout	first_public	sample_title
+ERR3938686	SAMEA6574526	ERS4338852	PRJEB36565	Klebsiella oxytoca	Rwanda		2014	tertiary hospital, restaurant	Musca domestica	ILLUMINA	PAIRED	2020-02-25	Klebsiella oxytoca PBIO708
+ERR3938695	SAMEA6574529	ERS4338855	PRJEB36565	Klebsiella oxytoca	Rwanda		2014	tertiary hospital, gynecology	Musca domestica	ILLUMINA	PAIRED	2020-02-25	Klebsiella oxytoca PBIO713
+ERR4920611	SAMEA7472908	ERS5230602	PRJEB33565	Klebsiella pneumoniae	Rwanda	1.9 N 30.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920613	SAMEA7472912	ERS5230606	PRJEB33565	Klebsiella pneumoniae	Rwanda	1.9 N 30.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920592	SAMEA7472844	ERS5230538	PRJEB33565	Klebsiella pneumoniae	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920596	SAMEA7472865	ERS5230559	PRJEB33565	Klebsiella pneumoniae	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920601	SAMEA7472871	ERS5230565	PRJEB33565	Klebsiella pneumoniae	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920607	SAMEA7472896	ERS5230590	PRJEB33565	Klebsiella pneumoniae	Rwanda	1.9 N 30.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920608	SAMEA7472897	ERS5230591	PRJEB33565	Klebsiella pneumoniae	Rwanda	1.9 N 30.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR8007866	SAMEA12292581	ERS9899416	PRJEB47698	Klebsiella pneumoniae	Rwanda		2016	Homo sapien	Homo sapiens	OXFORD_NANOPORE	SINGLE	2022-01-14	AMR surveillance with long read assemblies and Oxford Nanopore sequencing
+ERR3938685	SAMEA6574525	ERS4338851	PRJEB36565	Klebsiella planticola	Rwanda		2014	tertiary hospital, surgery	Musca domestica	ILLUMINA	PAIRED	2020-02-25	Klebsiella oxytoca PBIO703
+ERR3939274	SAMEA6574532	ERS4338858	PRJEB36565	Klebsiella michiganensis	Rwanda		2014	tertiary hospital, surgery	Musca domestica	ILLUMINA	PAIRED	2020-02-25	Klebsiella oxytoca PBIO727
+ERR4920349	SAMEA7472848	ERS5230542	PRJEB33565	Klebsiella oxytoca	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920369	SAMEA7472884	ERS5230578	PRJEB33565	Klebsiella variicola	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920597	SAMEA7472866	ERS5230560	PRJEB33565	Klebsiella pneumoniae	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920598	SAMEA7472867	ERS5230561	PRJEB33565	Klebsiella pneumoniae	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920600	SAMEA7472870	ERS5230564	PRJEB33565	Klebsiella pneumoniae	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920602	SAMEA7472872	ERS5230566	PRJEB33565	Klebsiella pneumoniae	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920605	SAMEA7472888	ERS5230582	PRJEB33565	Klebsiella pneumoniae	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920609	SAMEA7472898	ERS5230592	PRJEB33565	Klebsiella pneumoniae	Rwanda	1.9 N 30.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR8007865	SAMEA12292580	ERS9899415	PRJEB47698	Klebsiella pneumoniae	Rwanda		2016	Homo sapien	Homo sapiens	OXFORD_NANOPORE	SINGLE	2022-01-14	AMR surveillance with long read assemblies and Oxford Nanopore sequencing
+ERR4920350	SAMEA7472851	ERS5230545	PRJEB33565	Klebsiella oxytoca	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920368	SAMEA7472849	ERS5230543	PRJEB33565	Klebsiella variicola	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920370	SAMEA7472906	ERS5230600	PRJEB33565	Klebsiella variicola	Rwanda	1.9 N 30.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920593	SAMEA7472845	ERS5230539	PRJEB33565	Klebsiella pneumoniae	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920595	SAMEA7472864	ERS5230558	PRJEB33565	Klebsiella pneumoniae	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920599	SAMEA7472869	ERS5230563	PRJEB33565	Klebsiella pneumoniae	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920603	SAMEA7472879	ERS5230573	PRJEB33565	Klebsiella pneumoniae	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920604	SAMEA7472886	ERS5230580	PRJEB33565	Klebsiella pneumoniae	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920610	SAMEA7472902	ERS5230596	PRJEB33565	Klebsiella pneumoniae	Rwanda	1.9 N 30.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920612	SAMEA7472910	ERS5230604	PRJEB33565	Klebsiella pneumoniae	Rwanda	1.9 N 30.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920594	SAMEA7472854	ERS5230548	PRJEB33565	Klebsiella pneumoniae	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC
+ERR4920606	SAMEA7472891	ERS5230585	PRJEB33565	Klebsiella pneumoniae	Rwanda	2.1 N 29.0 E	2015-17		Homo sapiens	ILLUMINA	PAIRED	2020-12-07	Gram-negative bacteria causing neonatal sepsis in LMIC

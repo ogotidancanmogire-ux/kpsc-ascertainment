@@ -1,0 +1,63 @@
+Reading PDG000000012.2588.metadata.tsv
+Total records: 181572
+Columns -> geo_loc_name biosample_acc bioproject_acc scientific_name
+
+RAW MATCHES:
+country
+Kenya       1375
+Ethiopia     639
+Tanzania     582
+Uganda       374
+Rwanda        26
+Name: count, dtype: int64
+
+KpSC DEDUPLICATED BY COUNTRY:
+country
+Kenya       1371
+Ethiopia     639
+Tanzania     577
+Uganda       372
+Rwanda        26
+Name: count, dtype: int64
+TOTAL: 2985
+
+--- COMPARISON ---
+ENA inventory: 2453
+NCBI PD KpSC EA: 2985
+Overlap: 1928
+NEW not in ENA: 1057
+
+NEW BY COUNTRY:
+country
+Kenya       464
+Uganda      278
+Tanzania    241
+Ethiopia     71
+Rwanda        3
+Name: count, dtype: int64
+
+NEW BY BIOPROJECT:
+bioproject_acc
+PRJNA1354878    195
+PRJNA962904     150
+PRJNA1491060    136
+PRJNA1405348    118
+PRJNA1078230     97
+PRJNA1015582     69
+PRJNA1274034     53
+PRJNA1241466     49
+PRJNA777842      41
+PRJEB26616       28
+PRJNA1307811     27
+PRJNA1416422     16
+PRJNA911976      16
+PRJNA1285986     10
+PRJNA1077801      9
+PRJNA579251       7
+PRJNA1348583      6
+PRJNA1552738      4
+PRJNA1045651      4
+PRJNA579261       2
+Name: count, dtype: int64
+
+Done.

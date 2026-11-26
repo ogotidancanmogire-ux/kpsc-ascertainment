@@ -1,0 +1,151 @@
+runs downloaded: 2661
+isolates after dedup: 2632
+
+SPECIES AS SUBMITTED:
+scientific_name
+Klebsiella pneumoniae                                 2257
+Klebsiella oxytoca                                     120
+Klebsiella variicola                                   115
+Klebsiella michiganensis                                36
+Klebsiella variicola subsp. variicola                   28
+Klebsiella quasipneumoniae                              27
+Klebsiella aerogenes                                    10
+Klebsiella quasipneumoniae subsp. similipneumoniae       9
+Klebsiella quasipneumoniae subsp. quasipneumoniae        8
+Klebsiella quasivariicola                                7
+Klebsiella ornithinolytica                               3
+Klebsiella terrigena                                     3
+Klebsiella pneumoniae subsp. pneumoniae                  2
+Klebsiella sp. P1CD1                                     2
+Klebsiella sp. MPUS7                                     1
+Klebsiella ornithinolytica 2-156-04_S1_C1                1
+Klebsiella ornithinolytica 2-156-04_S1_C2                1
+Klebsiella planticola                                    1
+Klebsiella grimontii                                     1
+Name: count, dtype: int64
+
+ISOLATES BY COUNTRY:
+country
+Kenya                                         541
+Tanzania                                      418
+Ethiopia                                      319
+Ethiopia: Harar                               295
+Kenya: Kilifi                                 229
+Kenya: Nairobi                                177
+Tanzania: Dar es Salaam                       164
+Uganda                                         83
+Ethiopia: Addis Ababa                          79
+Ethiopia: Dessie                               62
+Ethiopia: Hawassa                              54
+Kenya: Kiambu                                  49
+Uganda: Kampala                                48
+Rwanda                                         33
+Kenya:Nairobi                                  14
+Tanzania: Mwanza                               12
+Uganda: Makerere                               11
+Ethiopia: Tikur Anbessa                         8
+Kenya: Thika                                    7
+Ethiopia: Jimma                                 7
+Kenya: JOOTRH                                   3
+Kenya: Muranga                                  2
+Ethiopia: Debre Tabor                           2
+Tanzania: Zanzibar                              2
+Kenya: Nyeri                                    2
+Uganda: Bombo Military Hospital                 2
+Tanzania: Dar es Salaam, Ilala, Vingunguti      2
+Uganda: Mbararam                                2
+Kenya: Bungoma                                  1
+Kenya: Malindi                                  1
+Kenya: Machakos                                 1
+Kenya: Kitale                                   1
+Kenya: Nakuru                                   1
+dtype: int64
+
+DISTINCT STUDIES PER COUNTRY:
+country
+Ethiopia                                       4
+Ethiopia: Addis Ababa                          1
+Ethiopia: Debre Tabor                          1
+Ethiopia: Dessie                               1
+Ethiopia: Harar                                1
+Ethiopia: Hawassa                              2
+Ethiopia: Jimma                                2
+Ethiopia: Tikur Anbessa                        1
+Kenya                                         19
+Kenya: Bungoma                                 1
+Kenya: JOOTRH                                  1
+Kenya: Kiambu                                  1
+Kenya: Kilifi                                  2
+Kenya: Kitale                                  1
+Kenya: Machakos                                1
+Kenya: Malindi                                 1
+Kenya: Muranga                                 1
+Kenya: Nairobi                                 3
+Kenya: Nakuru                                  1
+Kenya: Nyeri                                   1
+Kenya: Thika                                   1
+Kenya:Nairobi                                  3
+Rwanda                                         3
+Tanzania                                      10
+Tanzania: Dar es Salaam                        2
+Tanzania: Dar es Salaam, Ilala, Vingunguti     1
+Tanzania: Mwanza                               2
+Tanzania: Zanzibar                             1
+Uganda                                         3
+Uganda: Bombo Military Hospital                1
+Uganda: Kampala                                4
+Uganda: Makerere                               1
+Uganda: Mbararam                               1
+Name: study_accession, dtype: int64
+
+TOP 15 STUDIES:
+study_accession
+PRJNA1265413    306
+PRJNA1396916    295
+PRJNA1329013    293
+PRJNA962904     231
+PRJNA1274034    229
+PRJNA787062     192
+PRJNA804332     138
+PRJNA503964     128
+PRJEB33565      128
+PRJEB65607      116
+PRJEB73973       91
+PRJEB78367       74
+PRJNA1234855     71
+PRJEB71962       69
+PRJNA1254181     36
+Name: count, dtype: int64
+
+SOURCE CATEGORIES:
+source
+human_invasive        952
+other_unclassified    681
+unknown               437
+human_carriage        312
+environment           132
+human_clinical        118
+Name: count, dtype: int64
+
+YEAR RANGE:
+year
+2009         2
+2010        36
+2011        92
+2012        18
+2013        21
+2014        19
+2015       155
+2016        65
+2017        15
+2018       140
+2019       586
+2020       144
+2021       636
+2022       197
+2023       425
+2024        58
+2025        13
+2026         2
+unknown      8
+Name: count, dtype: int64

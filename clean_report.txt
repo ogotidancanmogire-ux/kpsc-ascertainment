@@ -1,0 +1,72 @@
+all records: 2632
+KpSC records: 2453
+
+ISOLATES BY COUNTRY (normalised, KpSC only):
+country_clean
+Kenya       1014
+Ethiopia     697
+Tanzania     578
+Uganda       137
+Rwanda        27
+dtype: int64
+
+DISTINCT STUDIES PER COUNTRY:
+country_clean
+Kenya       27
+Tanzania    12
+Ethiopia     8
+Uganda       8
+Rwanda       2
+Name: study_accession, dtype: int64
+
+TOP 20 STUDIES:
+study_accession
+PRJNA1265413    306
+PRJNA1329013    293
+PRJNA1396916    273
+PRJNA962904     219
+PRJNA787062     177
+PRJNA1274034    155
+PRJNA804332     135
+PRJNA503964     128
+PRJEB33565      121
+PRJEB65607      115
+PRJEB73973       90
+PRJNA1234855     71
+PRJEB78367       62
+PRJEB71962       56
+PRJNA1254181     36
+PRJNA1369824     31
+PRJNA951629      25
+PRJNA915250      19
+PRJEB47698       18
+PRJNA1117753     18
+Name: count, dtype: int64
+
+Largest study is 12.5% of the dataset
+Top 3 studies are 35.5% of the dataset
+
+STUDY x COUNTRY for the top 10 studies:
+country_clean    Ethiopia  Kenya  Rwanda  Tanzania
+study_accession                                   
+PRJEB33565             96      0      25         0
+PRJEB65607              0      0       0       115
+PRJNA1265413            0    306       0         0
+PRJNA1274034           60      0       0        95
+PRJNA1329013            0    293       0         0
+PRJNA1396916          273      0       0         0
+PRJNA503964             0      0       0       128
+PRJNA787062           177      0       0         0
+PRJNA804332             0    135       0         0
+PRJNA962904             0    219       0         0
+
+SOURCE BY COUNTRY:
+source         environment  human_carriage  ...  other_unclassified  unknown
+country_clean                               ...                             
+Ethiopia                 0               1  ...                  16       96
+Kenya                  128             220  ...                 490      137
+Rwanda                   0               0  ...                   2       25
+Tanzania                 2               1  ...                 148      155
+Uganda                   0              76  ...                  18        5
+
+[5 rows x 6 columns]

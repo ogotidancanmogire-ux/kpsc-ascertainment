@@ -1,0 +1,135 @@
+accession	sample_accession	study_accession	scientific_name	country	collection_date	isolation_source	host
+GCA_030845635	SAMN36071303	PRJNA981468	Klebsiella pneumoniae	Uganda	2017-07-05	respiratory	Homo sapiens
+GCA_033093305	SAMN34046982	PRJNA514245	Klebsiella pneumoniae	Uganda	2020-10	patient	Homo sapiens
+GCA_033093345	SAMN34046983	PRJNA514245	Klebsiella pneumoniae	Uganda	2020-10	patient	Homo sapiens
+GCA_033093405	SAMN34046985	PRJNA514245	Klebsiella pneumoniae	Uganda	2020-10	patient	Homo sapiens
+GCA_052009035	SAMN34046986	PRJNA514245	Klebsiella pneumoniae	Uganda	2020-10	patient	Homo sapiens
+GCA_057471745	SAMN47436309	PRJNA514245	Klebsiella pneumoniae	Uganda	2023	stool	Homo sapiens
+GCA_057471755	SAMN47436313	PRJNA514245	Klebsiella pneumoniae	Uganda	2023	stool	Homo sapiens
+GCA_030480605	SAMN35791035	PRJNA985213	Klebsiella pneumoniae	Uganda: Kampala	2022-03-02		Homo sapiens
+GCA_030506015	SAMN36411529	PRJNA992249	Klebsiella oxytoca	Uganda: Kampala	2022-03-02	Rectal swab	Homo sapiens
+GCA_030506035	SAMN36411192	PRJNA992249	Klebsiella oxytoca	Uganda: Kampala	2022-03-02	blood	Homo sapiens
+GCA_030518375	SAMN36346468	PRJNA992249	Klebsiella oxytoca	Uganda: Kampala	2022-03-02	feces	Homo sapiens
+GCA_030520285	SAMN36467619	PRJNA985213	Klebsiella pneumoniae	Uganda: Kampala	2022-03-02	Rectal swab	Homo sapiens
+GCA_004402025	SAMN11160070	PRJNA508495	Klebsiella pneumoniae subsp. pneumoniae	Uganda: Mbararam			
+GCA_004402035	SAMN11160068	PRJNA508495	Klebsiella pneumoniae subsp. pneumoniae	Uganda: Mbararam			
+GCA_030480585	SAMN35791034	PRJNA985213	Klebsiella pneumoniae	Uganda: Kampala	2022-03-02		Homo sapiens
+GCA_037202025	SAMN39634861	PRJNA1070028	Klebsiella michiganensis	Uganda: Kampala	2022-03-02	blood	Homo sapiens
+GCA_030518375	SAMN36346468	PRJNA992249	Klebsiella oxytoca	Uganda: Kampala	2022-03-02	feces	Homo sapiens
+GCA_030544885	SAMN36347001	PRJNA992249	Klebsiella oxytoca	Uganda: Kampala	2022-03-02	feces	Homo sapiens
+GCA_030717445	SAMN36412010	PRJNA992249	Klebsiella ornithinolytica	Uganda: Kampala	2022-03-02	blood	Homo sapiens
+GCA_030717465	SAMN36415252	PRJNA992249	Klebsiella michiganensis	Uganda: Kampala	2022-03-02	blood	Homo sapiens
+GCA_037414875	SAMN40280061	PRJNA1070028	Klebsiella quasipneumoniae	Uganda: Kampala	2022-03-02	blood	Homo sapiens
+GCA_042994095	SAMN40441714	PRJNA514245	Klebsiella pneumoniae	Uganda: Kampala	2019	blood	Homo sapiens
+GCA_048970585	SAMN39983139	PRJNA1077801	Klebsiella pneumoniae	Uganda: Kampala	2020-08-01	blood	Homo sapiens
+GCA_030520265	SAMN36467616	PRJNA985213	Klebsiella pneumoniae	Uganda: Kampala	2022-03-02	Rectal swab	Homo sapiens
+GCA_030486445	SAMN35791036	PRJNA985213	Klebsiella pneumoniae	Uganda: Kampala	2022-03-02		Homo sapiens
+GCA_030490325	SAMN36373889	PRJNA992249	Klebsiella michiganensis	Uganda: Kampala	2022-03-02	blood	Homo sapiens
+GCA_030490345	SAMN36373818	PRJNA992249	Klebsiella michiganensis	Uganda: Kampala	2022-03-02	blood	Homo sapiens
+GCA_042994075	SAMN40441712	PRJNA514245	Klebsiella pneumoniae	Uganda: Kampala	2019	blood	Homo sapiens
+GCA_048970645	SAMN39983138	PRJNA1077801	Klebsiella pneumoniae	Uganda: Kampala	2019-12-18	blood	Homo sapiens
+GCA_042994055	SAMN40441715	PRJNA514245	Klebsiella pneumoniae	Uganda: Kampala	2020	blood	Homo sapiens
+GCA_048970785	SAMN39983135	PRJNA1077801	Klebsiella pneumoniae	Uganda: Kampala	2019-06-06	blood	Homo sapiens
+GCA_048970725	SAMN39983136	PRJNA1077801	Klebsiella pneumoniae	Uganda: Kampala	2019-07-08	blood	Homo sapiens
+GCA_030406885	SAMN35786903	PRJNA985059	Klebsiella pneumoniae	Uganda: Kampala	2022-03-02	Rectal swab	Homo sapiens
+GCA_042994015	SAMN40441711	PRJNA514245	Klebsiella pneumoniae	Uganda: Kampala	2019	blood	Homo sapiens
+GCA_048970705	SAMN39983137	PRJNA1077801	Klebsiella pneumoniae	Uganda: Kampala	2019-11-09	blood	Homo sapiens
+GCA_025308935	SAMN30544788	PRJNA874344	Klebsiella aerogenes	Uganda: Bombo Military Hospital	2016-12-06	urine	Homo sapiens
+GCA_030375375	SAMN34177685	PRJNA955428	Klebsiella pneumoniae	Uganda: Bombo Military Hospital	2019	pus	Homo sapiens
+GCA_033336495	SAMN37358304	PRJNA1015582	Klebsiella pneumoniae	Uganda:Bwera General Hospital	2022-09-27	urine	Homo sapiens
+GCA_033336575	SAMN37358299	PRJNA1015582	Klebsiella pneumoniae	Uganda:Bwera General Hospital	2020-06-08	wound	Homo sapiens
+GCA_033336615	SAMN37358297	PRJNA1015582	Klebsiella pneumoniae	Uganda:Bwera General Hospital	2020-01-31	wound	Homo sapiens
+GCA_033336635	SAMN37358296	PRJNA1015582	Klebsiella pneumoniae	Uganda:Bwera General Hospital	2020-01-08	Device	Homo sapiens
+GCA_033336795	SAMN37358287	PRJNA1015582	Klebsiella pneumoniae	Uganda:Bwera General Hospital	2017-07-05	sputum	Homo sapiens
+GCA_033336835	SAMN37358286	PRJNA1015582	Klebsiella pneumoniae	Uganda:Bwera General Hospital	2017-06-23	Pus swab	Homo sapiens
+GCA_033336935	SAMN37358282	PRJNA1015582	Klebsiella pneumoniae	Uganda:Bwera General Hospital	2016-10-07	Pus swab	Homo sapiens
+GCA_033336995	SAMN37358277	PRJNA1015582	Klebsiella pneumoniae	Uganda:Bwera General Hospital	2016-03-08	Pus swab	Homo sapiens
+GCA_033337015	SAMN37358278	PRJNA1015582	Klebsiella pneumoniae	Uganda:Bwera General Hospital	2016-05-19	urine	Homo sapiens
+GCA_033337315	SAMN37358262	PRJNA1015582	Klebsiella pneumoniae	Uganda:Bwera General Hospital	2015-08-18	urine	Homo sapiens
+GCA_025308955	SAMN30544789	PRJNA874344	Klebsiella aerogenes	Uganda: Bombo Military Hospital	2017-01-09	urine	Homo sapiens
+GCA_033336855	SAMN37358285	PRJNA1015582	Klebsiella pneumoniae	Uganda:Bwera General Hospital	2017-01-25	Pus swab	Homo sapiens
+GCA_033336875	SAMN37358284	PRJNA1015582	Klebsiella pneumoniae	Uganda:Bwera General Hospital	2016-12-14	Pus swab	Homo sapiens
+GCA_033336915	SAMN37358280	PRJNA1015582	Klebsiella pneumoniae	Uganda:Bwera General Hospital	2016-07-29	Pus swab	Homo sapiens
+GCA_033336955	SAMN37358279	PRJNA1015582	Klebsiella pneumoniae	Uganda:Bwera General Hospital	2016-05-26	urine	Homo sapiens
+GCA_033336975	SAMN37358283	PRJNA1015582	Klebsiella pneumoniae	Uganda:Bwera General Hospital	2016-12-14	Pus swab	Homo sapiens
+GCA_033337335	SAMN37358261	PRJNA1015582	Klebsiella pneumoniae	Uganda:Bwera General Hospital	2015-07-27	blood	Homo sapiens
+GCA_052511085	SAMN50924600	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Kitovu Hospital	2020-08-26	rectal/stool swab	Homo sapiens
+GCA_052511185	SAMN50924608	PRJNA1307811	Klebsiella quasipneumoniae subsp. similipneumoniae	Uganda: Masaka, Kitovu Hospital	2020-09-18	rectal/stool swab	Homo sapiens
+GCA_052511205	SAMN50924611	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Masaka Hospital	2020-09-01	rectal/stool swab	Homo sapiens
+GCA_052511365	SAMN50924593	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Masaka Hospital	2020-08-06	rectal/stool swab	Homo sapiens
+GCA_052511485	SAMN50924596	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Masaka Hospital	2020-08-07	rectal/stool swab	Homo sapiens
+GCA_052511605	SAMN50924598	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Kitovu Hospital	2020-08-20	rectal/stool swab	Homo sapiens
+GCA_052511705	SAMN50924599	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Kitovu Hospital	2020-08-20	rectal/stool swab	Homo sapiens
+GCA_052511765	SAMN50924617	PRJNA1307811	Klebsiella quasipneumoniae subsp. similipneumoniae	Uganda: Masaka, Kitovu Hospital	2020-10-26	Hospital Surface swab	
+GCA_052511865	SAMN50924614	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Masaka Hospital	2020-08-12	rectal/stool swab	Homo sapiens
+GCA_052510925	SAMN50924612	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Masaka Hospital	2020-09-02	rectal/stool swab	Homo sapiens
+GCA_052510965	SAMN50924618	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Kitovu Hospital	2020-10-27	Hospital Surface swab	
+GCA_052511225	SAMN50924610	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Kitovu Hospital	2020-09-21	rectal/stool swab	Homo sapiens
+GCA_052511385	SAMN50924601	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Masaka Hospital	2020-08-25	rectal/stool swab	Homo sapiens
+GCA_052511445	SAMN50924595	PRJNA1307811	Klebsiella quasipneumoniae subsp. similipneumoniae	Uganda: Masaka, Masaka Hospital	2020-08-07	rectal/stool swab	Homo sapiens
+GCA_052511505	SAMN50924597	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Masaka Hospital	2020-08-07	rectal/stool swab	Homo sapiens
+GCA_052511525	SAMN50924594	PRJNA1307811	Klebsiella quasipneumoniae subsp. similipneumoniae	Uganda: Masaka, Masaka Hospital	2020-08-07	rectal/stool swab	Homo sapiens
+GCA_052511625	SAMN50924602	PRJNA1307811	Klebsiella quasipneumoniae subsp. similipneumoniae	Uganda: Masaka, Masaka Hospital	2020-08-18	rectal/stool swab	Homo sapiens
+GCA_052511745	SAMN50924607	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Masaka Hospital	2020-09-20	Hospital Surface swab	
+GCA_052511965	SAMN50924616	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Kitovu Hospital	2020-10-27	water	
+GCA_052512105	SAMN50924604	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Kitovu Hospital	2020-08-20	rectal/stool swab	Homo sapiens
+GCA_033336595	SAMN37358298	PRJNA1015582	Klebsiella pneumoniae	Uganda:Bwera General Hospital	2020-06-02	urine	Homo sapiens
+GCA_033336895	SAMN37358281	PRJNA1015582	Klebsiella pneumoniae	Uganda:Bwera General Hospital	2016-09-22	Pus swab	Homo sapiens
+GCA_052511285	SAMN50924609	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Kitovu Hospital	2020-09-21	rectal/stool swab	Homo sapiens
+GCA_052511825	SAMN50924615	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Kitovu Hospital	2020-10-27	Hospital Surface swab	
+GCA_052510985	SAMN50924619	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Masaka Hospital	2020-10-26	Hospital Surface swab	
+GCA_052511065	SAMN50924613	PRJNA1307811	Klebsiella quasipneumoniae subsp. similipneumoniae	Uganda: Masaka, Masaka Hospital	2020-09-01	rectal/stool swab	Homo sapiens
+GCA_052511105	SAMN50924606	PRJNA1307811	Klebsiella quasipneumoniae subsp. quasipneumoniae	Uganda: Masaka, Masaka Hospital	2020-09-18	rectal/stool swab	Homo sapiens
+GCA_052511325	SAMN50924603	PRJNA1307811	Klebsiella pneumoniae	Uganda: Masaka, Masaka Hospital	2020-08-20	rectal/stool swab	Homo sapiens
+GCA_052511645	SAMN50924605	PRJNA1307811	Klebsiella quasipneumoniae subsp. quasipneumoniae	Uganda: Masaka, Masaka Hospital	2020-09-18	rectal/stool swab	Homo sapiens
+GCA_033335975	SAMN37358328	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2022-07-26	urine	Homo sapiens
+GCA_033335995	SAMN37358329	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2022-08-24	Pus swab	Homo sapiens
+GCA_033336035	SAMN37358325	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2022-01-18	urine	Homo sapiens
+GCA_033336075	SAMN37358324	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2021-12-20	urine	Homo sapiens
+GCA_033336115	SAMN37358320	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2021-09-28	urine	Homo sapiens
+GCA_033336295	SAMN37358313	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2021-03-16	Pus swab	Homo sapiens
+GCA_033336475	SAMN37358305	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2021-04-03	urine	Homo sapiens
+GCA_033336535	SAMN37358301	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2021-01-06	urine	Homo sapiens
+GCA_033336675	SAMN37358292	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2019-01-22	Pus swab	Homo sapiens
+GCA_033336755	SAMN37358290	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2018-11-06	Pus swab	Homo sapiens
+GCA_033337035	SAMN37358276	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2017-01-21	Pus swab	Homo sapiens
+GCA_033337075	SAMN37358274	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2017-10-02	Pus swab	Homo sapiens
+GCA_033337095	SAMN37358272	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2017-08-31	Pus swab	Homo sapiens
+GCA_033337115	SAMN37358273	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2017-09-07	urine	Homo sapiens
+GCA_033337145	SAMN37358271	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2016-06-03	urine	Homo sapiens
+GCA_033337175	SAMN37358269	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2016-06-03	urine	Homo sapiens
+GCA_033337215	SAMN37358266	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2015-12-04	urine	Homo sapiens
+GCA_033337245	SAMN37358267	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2016-04-06	Pus swab	Homo sapiens
+GCA_033336015	SAMN37358327	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2022-06-08	Pus swab	Homo sapiens
+GCA_033336155	SAMN37358322	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2021-11-08	High vaginal swab	Homo sapiens
+GCA_033336515	SAMN37358302	PRJNA1015582	Klebsiella pneumoniae	Uganda:Gulu Regional Referrel Hospital	2021-04-20	urine	Homo sapiens
+GCA_033336655	SAMN37358295	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2019-02-18	urine	Homo sapiens
+GCA_033337055	SAMN37358275	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2016-12-21	urine	Homo sapiens
+GCA_033336215	SAMN37358317	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2021-07-12	Pus swab	Homo sapiens
+GCA_033336275	SAMN37358315	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2021-03-31	urine	Homo sapiens
+GCA_033336355	SAMN37358310	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2022-02-04	Pus swab	Homo sapiens
+GCA_033336435	SAMN37358307	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2021-10-01	Pus swab	Homo sapiens
+GCA_033336705	SAMN37358293	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2019-02-11	urine	Homo sapiens
+GCA_033336135	SAMN37358321	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2021-10-26	Endocervical Swab	Homo sapiens
+GCA_033336195	SAMN37358318	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2021-07-16	urine	Homo sapiens
+GCA_033336335	SAMN37358311	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2021-03-08	urine	Homo sapiens
+GCA_033336385	SAMN37358309	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2022-01-26	Pus swab	Homo sapiens
+GCA_033336055	SAMN37358326	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2022-06-08	Pus swab	Homo sapiens
+GCA_033336095	SAMN37358323	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2021-12-08	blood	Homo sapiens
+GCA_033336235	SAMN37358316	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2021-06-09	Pus swab	Homo sapiens
+GCA_033336255	SAMN37358314	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2021-03-30	Endocervical Swab	Homo sapiens
+GCA_033336415	SAMN37358306	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2021-04-14	Pus swab	Homo sapiens
+GCA_033336775	SAMN37358288	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2018-10-03	urine	Homo sapiens
+GCA_033337195	SAMN37358268	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2016-04-15	urine	Homo sapiens
+GCA_033337235	SAMN37358264	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2015-11-23	Pus swab	Homo sapiens
+GCA_033337265	SAMN37358265	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2016-04-26	Endocervical Swab	Homo sapiens
+GCA_033337295	SAMN37358263	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2015-10-27	Pus swab	Homo sapiens
+GCA_033336555	SAMN37358300	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2020-10-16	sputum	Homo sapiens
+GCA_033336735	SAMN37358291	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2018-11-19	urine	Homo sapiens
+GCA_033336815	SAMN37358289	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2018-10-16	Pus swab	Homo sapiens
+GCA_033337135	SAMN37358270	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2016-04-06	Pus swab	Homo sapiens
+GCA_033336175	SAMN37358319	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2021-09-22	Pus swab	Homo sapiens
+GCA_033336315	SAMN37358312	PRJNA1015582	Klebsiella pneumoniae	Uganda:Kiruddu National Referral Hospital	2021-03-12	high vaginal swab	Homo sapiens
+GCA_033336375	SAMN37358308	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2021-10-22	Pus swab	Homo sapiens
+GCA_033336455	SAMN37358303	PRJNA1015582	Klebsiella pneumoniae	Uganda:Gulu Regional Referrel Hospital	2021-12-14	urine	Homo sapiens
+GCA_033336685	SAMN37358294	PRJNA1015582	Klebsiella pneumoniae	Uganda:General Military Hospital Bombo	2019-02-13	urine	Homo sapiens

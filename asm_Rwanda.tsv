@@ -1,0 +1,8 @@
+accession	sample_accession	study_accession	scientific_name	country	collection_date	isolation_source	host
+GCA_033030925	SAMN35054468	PRJNA971772	Klebsiella pneumoniae	Rwanda	2016	hospital surface	
+GCA_902807095	SAMEA6574532	PRJEB36565	Klebsiella michiganensis	Rwanda	2014	tertiary hospital, surgery	Musca domestica
+GCA_902807145	SAMEA6574526	PRJEB36565	Klebsiella oxytoca	Rwanda	2014	tertiary hospital, restaurant	Musca domestica
+GCA_902807185	SAMEA6574529	PRJEB36565	Klebsiella oxytoca	Rwanda	2014	tertiary hospital, gynecology	Musca domestica
+GCA_902807195	SAMEA6574525	PRJEB36565	Klebsiella planticola	Rwanda	2014	tertiary hospital, surgery	Musca domestica
+GCA_046719885	SAMN34004177	PRJNA950594	Klebsiella pneumoniae	Rwanda: Musanze	2021	missing	Ovis aries
+GCA_046720305	SAMN34004125	PRJNA950594	Klebsiella pneumoniae	Rwanda: Musanze	2021	missing	Bos

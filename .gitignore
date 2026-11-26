@@ -1,0 +1,8 @@
+*.fastq.gz
+*.fq.gz
+PDG*.metadata.tsv
+assemblies/
+reads/
+trim/
+asm/
+*.sra

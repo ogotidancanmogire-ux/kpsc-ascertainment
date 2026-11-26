@@ -1,0 +1,33 @@
+UNION TOTAL: 3510
+country
+Kenya       1478
+Tanzania     819
+Ethiopia     768
+Uganda       415
+Rwanda        30
+dtype: int64
+
+DISTINCT STUDIES PER COUNTRY:
+country
+Kenya       35
+Tanzania    25
+Uganda      18
+Ethiopia    10
+Rwanda       4
+Name: study, dtype: int64
+
+TOTAL DISTINCT STUDIES: 85
+
+STUDIES SPANNING >1 COUNTRY: 7
+study
+PRJEB33565      2
+PRJEB47698      2
+PRJNA1077801    2
+PRJNA1087366    2
+PRJNA1274034    2
+PRJNA1354878    2
+PRJNA951629     2
+Name: country, dtype: int64
+
+Largest study: 10.5%
+Top 3: 27.6%

@@ -1,0 +1,383 @@
+accession	sample_accession	study_accession	scientific_name	country	collection_date	isolation_source	host
+GCA_009905335	SAMN13818259	PRJNA600386	Klebsiella sp. MPUS7	Tanzania	2018-06-20	rhizosphere soil	Solanum tuberosum
+GCA_013395165	SAMN13944203	PRJNA603904	Klebsiella variicola	Tanzania	2019	rectal swab	Homo sapiens
+GCA_022334985	SAMN10986365	PRJNA514245	Klebsiella pneumoniae	Tanzania	2018-06		Homo sapiens
+GCA_013395175	SAMN13944205	PRJNA603904	Klebsiella pneumoniae	Tanzania	2019	rectal swab	Homo sapiens
+GCA_022331525	SAMN10986373	PRJNA514245	Klebsiella pneumoniae	Tanzania	2018-06		Homo sapiens
+GCA_022331605	SAMN10986382	PRJNA514245	Klebsiella pneumoniae	Tanzania	2018-06		Homo sapiens
+GCA_022331625	SAMN10986363	PRJNA514245	Klebsiella pneumoniae	Tanzania	2018-06		Homo sapiens
+GCA_022331665	SAMN10986368	PRJNA514245	Klebsiella pneumoniae	Tanzania	2018-06		Homo sapiens
+GCA_022331705	SAMN10986358	PRJNA514245	Klebsiella pneumoniae	Tanzania	2018-06		Homo sapiens
+GCA_022331725	SAMN10986360	PRJNA514245	Klebsiella pneumoniae	Tanzania	2018-06		Homo sapiens
+GCA_022332525	SAMN11604489	PRJNA514245	Klebsiella pneumoniae	Tanzania	2018-06		Homo sapiens
+GCA_022332545	SAMN11604490	PRJNA514245	Klebsiella pneumoniae	Tanzania	2018-06		Homo sapiens
+GCA_022332985	SAMN10986355	PRJNA514245	Klebsiella pneumoniae	Tanzania	2018-06		Homo sapiens
+GCA_053950255	SAMN48972505	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-04-13	blood	Homo sapiens
+GCA_053950275	SAMN48972506	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-04-13	blood	Homo sapiens
+GCA_053950355	SAMN48972535	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-05-25	blood	Homo sapiens
+GCA_053950475	SAMN48972547	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-06-20	blood	Homo sapiens
+GCA_053950555	SAMN48972622	PRJNA514245	Klebsiella aerogenes	Tanzania	2021-12-17	blood	Homo sapiens
+GCA_053951435	SAMN48972499	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-03-13	blood	Homo sapiens
+GCA_053951455	SAMN48972501	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-03-20	blood	Homo sapiens
+GCA_053952515	SAMN48972553	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-06-28	blood	Homo sapiens
+GCA_053952615	SAMN48972559	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-07-09	blood	Homo sapiens
+GCA_053952655	SAMN48972565	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-07-20	blood	Homo sapiens
+GCA_053954015	SAMN48972510	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-04-27	blood	Homo sapiens
+GCA_053954035	SAMN48972511	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-04-29	blood	Homo sapiens
+GCA_053954115	SAMN48972520	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-05-12	blood	Homo sapiens
+GCA_053954175	SAMN48972526	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-05-15	blood	Homo sapiens
+GCA_053954235	SAMN48972574	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-08-02	blood	Homo sapiens
+GCA_053954295	SAMN48972577	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-08-01	blood	Homo sapiens
+GCA_053954315	SAMN48972579	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-08-05	blood	Homo sapiens
+GCA_053954335	SAMN48972584	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-08-10	blood	Homo sapiens
+GCA_053954375	SAMN48972587	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-08-19	blood	Homo sapiens
+GCA_053954415	SAMN48972592	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-09-26	blood	Homo sapiens
+GCA_054056325	SAMN48972608	PRJNA514245	Klebsiella variicola	Tanzania	2021-11-11	blood	Homo sapiens
+GCA_058459785	SAMN48972540	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-06-01	blood	Homo sapiens
+GCA_058974225	SAMN48972504	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-04-12	blood	Homo sapiens
+GCA_058974245	SAMN48972549	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-06-20	blood	Homo sapiens
+GCA_058974945	SAMN48972496	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-02-06	blood	Homo sapiens
+GCA_058974965	SAMN48972497	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-02-21	blood	Homo sapiens
+GCA_058975445	SAMN48972558	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-07-09	blood	Homo sapiens
+GCA_058975785	SAMN48972521	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-05-14	blood	Homo sapiens
+GCA_000703485	SAMN02680178	PRJNA233724	Klebsiella ornithinolytica 2-156-04_S1_C2	Tanzania	2009-01-23	stool	
+GCA_033093285	SAMN34046991	PRJNA514245	Klebsiella pneumoniae	Tanzania	2020-10	Care taker	Homo sapiens
+GCA_053954075	SAMN48972514	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-05-06	blood	Homo sapiens
+GCA_053954135	SAMN48972522	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-05-15	blood	Homo sapiens
+GCA_900407015	SAMEA4646295	PRJEB26616	Klebsiella pneumoniae	Tanzania	2014	wound swab	Homo sapiens
+GCA_900407075	SAMEA4646301	PRJEB26616	Klebsiella variicola	Tanzania	2014	wound swab	Homo sapiens
+GCA_900407095	SAMEA4646307	PRJEB26616	Klebsiella pneumoniae	Tanzania	2014	wound swab	Homo sapiens
+GCA_900407125	SAMEA4646309	PRJEB26616	Klebsiella pneumoniae	Tanzania	2014	sputum	Homo sapiens
+GCA_900407225	SAMEA4646318	PRJEB26616	Klebsiella pneumoniae	Tanzania	2015	wound swab	Homo sapiens
+GCA_902386325	SAMEA5851867	PRJEB33885	Klebsiella ornithinolytica	Tanzania		human gut	
+GCA_934247105	SAMEA13492959	PRJEB49206	uncultured Klebsiella sp.	Tanzania	2013-09-06	human feces	
+GCA_934247315	SAMEA13495701	PRJEB49206	uncultured Klebsiella sp.	Tanzania	2014-06-16	human feces	
+GCA_934270975	SAMEA13484732	PRJEB49206	uncultured Klebsiella sp.	Tanzania	2014-02-01	human feces	
+GCA_964008385	SAMEA115417651	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-16	blood	Homo sapiens
+GCA_964008435	SAMEA115417622	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-06-04	blood	Homo sapiens
+GCA_964008505	SAMEA115417630	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-10-02	blood	Homo sapiens
+GCA_964008575	SAMEA115417684	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-07-25	blood	Homo sapiens
+GCA_964008595	SAMEA115417678	PRJEB73973	Klebsiella variicola	Tanzania	2021-07-16	blood	Homo sapiens
+GCA_964008735	SAMEA115417643	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-14	blood	Homo sapiens
+GCA_964008775	SAMEA115417635	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-10-22	blood	Homo sapiens
+GCA_964008795	SAMEA115417689	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-07-29	blood	Homo sapiens
+GCA_964008805	SAMEA115417609	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-06	blood	Homo sapiens
+GCA_964008885	SAMEA115417629	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-10-05	blood	Homo sapiens
+GCA_964008895	SAMEA115417667	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-06-25	blood	Homo sapiens
+GCA_964008905	SAMEA115417659	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-06-01	blood	Homo sapiens
+GCA_964008915	SAMEA115417675	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-07-09	blood	Homo sapiens
+GCA_964008955	SAMEA115417665	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-06-20	blood	Homo sapiens
+GCA_964009105	SAMEA115417613	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-16	blood	Homo sapiens
+GCA_964009125	SAMEA115417615	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-17	blood	Homo sapiens
+GCA_964009195	SAMEA115417664	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-06-20	blood	Homo sapiens
+GCA_964009215	SAMEA115417656	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-30	blood	Homo sapiens
+GCA_964009225	SAMEA115417654	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-18	blood	Homo sapiens
+GCA_964009235	SAMEA115417679	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-07-16	blood	Homo sapiens
+GCA_964009255	SAMEA115417603	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-04-13	blood	Homo sapiens
+GCA_964009275	SAMEA115417663	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-06-20	blood	Homo sapiens
+GCA_964009285	SAMEA115417617	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-25	blood	Homo sapiens
+GCA_964009315	SAMEA115417602	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-04-13	blood	Homo sapiens
+GCA_964009325	SAMEA115417650	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-15	blood	Homo sapiens
+GCA_964009335	SAMEA115417652	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-15	blood	Homo sapiens
+GCA_964009345	SAMEA115417597	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-03-13	blood	Homo sapiens
+GCA_964009355	SAMEA115417618	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-26	blood	Homo sapiens
+GCA_964009415	SAMEA115417681	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-07-19	blood	Homo sapiens
+GCA_964009425	SAMEA115417680	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-07-18	blood	Homo sapiens
+GCA_964207135	SAMEA115874811	PRJEB78367	Klebsiella oxytoca	Tanzania	2021	urine	Homo sapiens
+GCA_964207155	SAMEA115874816	PRJEB78367	Klebsiella aerogenes	Tanzania	2021	wound swab	Homo sapiens
+GCA_964207165	SAMEA115874815	PRJEB78367	Klebsiella aerogenes	Tanzania	2021	wound swab	Homo sapiens
+GCA_964207175	SAMEA115874778	PRJEB78367	Klebsiella michiganensis	Tanzania	2021		Homo sapiens
+GCA_964207185	SAMEA115874790	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	urine	Homo sapiens
+GCA_964207195	SAMEA115874755	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	stool	Homo sapiens
+GCA_964207255	SAMEA115874777	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	wound swab	Homo sapiens
+GCA_964207275	SAMEA115874753	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	HVS	Homo sapiens
+GCA_964207285	SAMEA115874780	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207295	SAMEA115874808	PRJEB78367	Klebsiella michiganensis	Tanzania	2021	urine	Homo sapiens
+GCA_964207305	SAMEA115874754	PRJEB78367	Klebsiella pneumoniae	Tanzania	2020	wound swab	Homo sapiens
+GCA_964207315	SAMEA115874776	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207325	SAMEA115874747	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207335	SAMEA115874786	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207345	SAMEA115874794	PRJEB78367	Klebsiella variicola	Tanzania	2021		Homo sapiens
+GCA_964207355	SAMEA115874774	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207365	SAMEA115874818	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	urine	Homo sapiens
+GCA_964207405	SAMEA115874791	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	urine	Homo sapiens
+GCA_964207415	SAMEA115874802	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	urine	Homo sapiens
+GCA_964207425	SAMEA115874800	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207435	SAMEA115874768	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207445	SAMEA115874756	PRJEB78367	Klebsiella oxytoca	Tanzania	2021		Homo sapiens
+GCA_964207455	SAMEA115874792	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	urine	Homo sapiens
+GCA_964207475	SAMEA115874783	PRJEB78367	Klebsiella michiganensis	Tanzania	2021		Homo sapiens
+GCA_964207485	SAMEA115874745	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207505	SAMEA115874793	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	wound swab	Homo sapiens
+GCA_964207515	SAMEA115874782	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	wound swab	Homo sapiens
+GCA_964207535	SAMEA115874751	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207545	SAMEA115874788	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	blood	Homo sapiens
+GCA_964207555	SAMEA115874767	PRJEB78367	Klebsiella quasipneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207565	SAMEA115874766	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207585	SAMEA115874801	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207595	SAMEA115874799	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207605	SAMEA115874748	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207635	SAMEA115874752	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207655	SAMEA115874781	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207665	SAMEA115874771	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	urine	Homo sapiens
+GCA_964207675	SAMEA115874763	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	urine	Homo sapiens
+GCA_964207685	SAMEA115874789	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	urine	Homo sapiens
+GCA_964207695	SAMEA115874758	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	wound swab	Homo sapiens
+GCA_964207705	SAMEA115874761	PRJEB78367	Klebsiella variicola	Tanzania	2021	urine	Homo sapiens
+GCA_964207715	SAMEA115874798	PRJEB78367	Klebsiella sp. P1CD1	Tanzania	2021		Homo sapiens
+GCA_964207745	SAMEA115874795	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207755	SAMEA115874764	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	urine	Homo sapiens
+GCA_964207765	SAMEA115874762	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	wound swab	Homo sapiens
+GCA_964207775	SAMEA115874810	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	blood	Homo sapiens
+GCA_964207785	SAMEA115874805	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	wound swab	Homo sapiens
+GCA_964207795	SAMEA115874803	PRJEB78367	Klebsiella quasipneumoniae	Tanzania	2021	wound swab	Homo sapiens
+GCA_964207805	SAMEA115874807	PRJEB78367	Klebsiella quasipneumoniae	Tanzania	2021	urine	Homo sapiens
+GCA_964207815	SAMEA115874760	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	HVS	Homo sapiens
+GCA_964207825	SAMEA115874813	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	urine	Homo sapiens
+GCA_964207835	SAMEA115874812	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	wound swab	Homo sapiens
+GCA_022331565	SAMN10986372	PRJNA514245	Klebsiella pneumoniae	Tanzania	2018-06		Homo sapiens
+GCA_033093325	SAMN34046994	PRJNA514245	Klebsiella pneumoniae	Tanzania	2020-10	patient	Homo sapiens
+GCA_022331545	SAMN10986380	PRJNA514245	Klebsiella pneumoniae	Tanzania	2018-06		Homo sapiens
+GCA_022331585	SAMN10986370	PRJNA514245	Klebsiella pneumoniae	Tanzania	2018-06		Homo sapiens
+GCA_022331645	SAMN10986362	PRJNA514245	Klebsiella pneumoniae	Tanzania	2018-06		Homo sapiens
+GCA_022331685	SAMN10986357	PRJNA514245	Klebsiella pneumoniae	Tanzania	2018-06		Homo sapiens
+GCA_000703465	SAMN02680230	PRJNA233696	Klebsiella ornithinolytica 2-156-04_S1_C1	Tanzania	2009-01-23	stool	
+GCA_033093245	SAMN34046992	PRJNA514245	Klebsiella pneumoniae	Tanzania	2020-10	Care taker	Homo sapiens
+GCA_033093365	SAMN34046996	PRJNA514245	Klebsiella pneumoniae	Tanzania	2020-10	patient	Homo sapiens
+GCA_033093385	SAMN34047004	PRJNA514245	Klebsiella pneumoniae	Tanzania	2020-10	patient	Homo sapiens
+GCA_053950495	SAMN48972548	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-06-20	blood	Homo sapiens
+GCA_053951415	SAMN48972494	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-01-25	blood	Homo sapiens
+GCA_053952555	SAMN48972556	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-07-04	blood	Homo sapiens
+GCA_053952675	SAMN48972566	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-07-23	blood	Homo sapiens
+GCA_053954275	SAMN48972576	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-08-03	blood	Homo sapiens
+GCA_053954355	SAMN48972588	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-09-03	blood	Homo sapiens
+GCA_053954435	SAMN48972593	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-09-26	blood	Homo sapiens
+GCA_054202115	SAMN48972561	PRJNA514245	Klebsiella variicola	Tanzania	2021-07-16	blood	Homo sapiens
+GCA_900407085	SAMEA4646303	PRJEB26616	Klebsiella pneumoniae	Tanzania	2014	wound swab	Homo sapiens
+GCA_964008745	SAMEA115417699	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-08-09	blood	Homo sapiens
+GCA_964008765	SAMEA115417611	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-07	blood	Homo sapiens
+GCA_964008785	SAMEA115417646	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-15	blood	Homo sapiens
+GCA_964008925	SAMEA115417682	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-07-20	blood	Homo sapiens
+GCA_964008965	SAMEA115417606	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-04-27	blood	Homo sapiens
+GCA_964009065	SAMEA115417601	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-04-12	blood	Homo sapiens
+GCA_964009095	SAMEA115417610	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-07	blood	Homo sapiens
+GCA_964009145	SAMEA115417649	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-15	blood	Homo sapiens
+GCA_964009175	SAMEA115417616	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-22	blood	Homo sapiens
+GCA_964009185	SAMEA115417614	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-16	blood	Homo sapiens
+GCA_964009205	SAMEA115417683	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-07-23	blood	Homo sapiens
+GCA_964009365	SAMEA115417687	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-07-26	blood	Homo sapiens
+GCA_964207125	SAMEA115874809	PRJEB78367	Klebsiella quasipneumoniae	Tanzania	2021	urine	Homo sapiens
+GCA_964207205	SAMEA115874749	PRJEB78367	Klebsiella oxytoca	Tanzania	2021		Homo sapiens
+GCA_964207225	SAMEA115874769	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207235	SAMEA115874775	PRJEB78367	Klebsiella oxytoca	Tanzania	2021		Homo sapiens
+GCA_964207245	SAMEA115874779	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207395	SAMEA115874796	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	wound swab	Homo sapiens
+GCA_964207495	SAMEA115874784	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	blood	Homo sapiens
+GCA_964207525	SAMEA115874750	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207575	SAMEA115874806	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	wound swab	Homo sapiens
+GCA_964207615	SAMEA115874773	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	wound swab	Homo sapiens
+GCA_964207645	SAMEA115874787	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207725	SAMEA115874804	PRJEB78367	Klebsiella quasipneumoniae	Tanzania	2021	wound swab	Homo sapiens
+GCA_964207845	SAMEA115874765	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207855	SAMEA115874817	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	wound swab	Homo sapiens
+GCA_053950295	SAMN48972529	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-05-17	blood	Homo sapiens
+GCA_053950335	SAMN48972530	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-05-18	blood	Homo sapiens
+GCA_053950395	SAMN48972536	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-05-30	blood	Homo sapiens
+GCA_053950415	SAMN48972539	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-06-01	blood	Homo sapiens
+GCA_053950435	SAMN48972546	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-06-20	blood	Homo sapiens
+GCA_053950455	SAMN48972545	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-06-17	blood	Homo sapiens
+GCA_053952575	SAMN48972554	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-06-29	blood	Homo sapiens
+GCA_053952595	SAMN48972557	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-07-05	blood	Homo sapiens
+GCA_053952635	SAMN48972560	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-07-12	blood	Homo sapiens
+GCA_053953995	SAMN48972508	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-04-18	blood	Homo sapiens
+GCA_053954155	SAMN48972524	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-05-15	blood	Homo sapiens
+GCA_053954195	SAMN48972525	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-05-16	blood	Homo sapiens
+GCA_053954255	SAMN48972575	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-08-03	blood	Homo sapiens
+GCA_054056855	SAMN48972495	PRJNA514245	Klebsiella variicola	Tanzania	2021-01-28	blood	Homo sapiens
+GCA_058975825	SAMN48972589	PRJNA514245	Klebsiella pneumoniae	Tanzania	2021-09-03	blood	Homo sapiens
+GCA_900407005	SAMEA4646294	PRJEB26616	Klebsiella pneumoniae	Tanzania	2014	stool	Homo sapiens
+GCA_900407035	SAMEA4646299	PRJEB26616	Klebsiella pneumoniae	Tanzania	2013	wound swab	Homo sapiens
+GCA_900407045	SAMEA4646300	PRJEB26616	Klebsiella pneumoniae	Tanzania	2013	wound swab	Homo sapiens
+GCA_900407115	SAMEA4646304	PRJEB26616	Klebsiella oxytoca	Tanzania	2014	wound swab	Homo sapiens
+GCA_900407175	SAMEA4646312	PRJEB26616	Klebsiella pneumoniae	Tanzania	2014	wound swab	Homo sapiens
+GCA_900407245	SAMEA4646319	PRJEB26616	Klebsiella pneumoniae	Tanzania	2015	wound swab	Homo sapiens
+GCA_900407255	SAMEA4646320	PRJEB26616	Klebsiella michiganensis	Tanzania	2015	wound swab	Homo sapiens
+GCA_900407265	SAMEA4646325	PRJEB26616	Klebsiella pneumoniae	Tanzania	2013	wound swab	Homo sapiens
+GCA_900407285	SAMEA4646323	PRJEB26616	Klebsiella pneumoniae	Tanzania	2015	wound swab	Homo sapiens
+GCA_900407305	SAMEA4646326	PRJEB26616	Klebsiella pneumoniae	Tanzania	2014	throat swab	Homo sapiens
+GCA_964008445	SAMEA115417694	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-08-01	blood	Homo sapiens
+GCA_964008485	SAMEA115417704	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-08-19	blood	Homo sapiens
+GCA_964008495	SAMEA115417693	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-08-03	blood	Homo sapiens
+GCA_964008585	SAMEA115417676	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-07-09	blood	Homo sapiens
+GCA_964008655	SAMEA115417596	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-02-21	blood	Homo sapiens
+GCA_964008665	SAMEA115417692	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-08-03	blood	Homo sapiens
+GCA_964008725	SAMEA115417707	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-09-06	blood	Homo sapiens
+GCA_964008825	SAMEA115417698	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-08-09	blood	Homo sapiens
+GCA_964008865	SAMEA115417668	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-07-02	blood	Homo sapiens
+GCA_964008875	SAMEA115417669	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-06-28	blood	Homo sapiens
+GCA_964008995	SAMEA115417593	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-01-25	blood	Homo sapiens
+GCA_964009045	SAMEA115417658	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-06-01	blood	Homo sapiens
+GCA_964009075	SAMEA115417702	PRJEB73973	Klebsiella quasipneumoniae	Tanzania	2021-08-13	blood	Homo sapiens
+GCA_964207145	SAMEA115874814	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	blood	Homo sapiens
+GCA_964207215	SAMEA115874746	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	urine	Homo sapiens
+GCA_964207265	SAMEA115874772	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	urine	Homo sapiens
+GCA_964207375	SAMEA115874770	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	wound swab	Homo sapiens
+GCA_964207385	SAMEA115874757	PRJEB78367	Klebsiella aerogenes	Tanzania	2021		Homo sapiens
+GCA_964207465	SAMEA115874785	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021		Homo sapiens
+GCA_964207625	SAMEA115874797	PRJEB78367	Klebsiella pneumoniae	Tanzania	2021	wound swab	Homo sapiens
+GCA_964207735	SAMEA115874759	PRJEB78367	Klebsiella michiganensis	Tanzania	2021	HVS	Homo sapiens
+GCA_900407145	SAMEA4646308	PRJEB26616	Klebsiella pneumoniae	Tanzania	2014	sputum	Homo sapiens
+GCA_964008465	SAMEA115417619	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-06-01	blood	Homo sapiens
+GCA_964008535	SAMEA115417674	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-07-05	blood	Homo sapiens
+GCA_056665395	SAMN52904210	PRJNA1348583	Klebsiella pneumoniae	Tanzania	2023-03-27	urine	Homo sapiens
+GCA_900407105	SAMEA4646306	PRJEB26616	Klebsiella pneumoniae	Tanzania	2013	wound swab	Homo sapiens
+GCA_900407135	SAMEA4646310	PRJEB26616	Klebsiella pneumoniae	Tanzania	2014	wound swab	Homo sapiens
+GCA_900407165	SAMEA4646313	PRJEB26616	Klebsiella michiganensis	Tanzania	2013	wound swab	Homo sapiens
+GCA_900407195	SAMEA4646316	PRJEB26616	Klebsiella pneumoniae	Tanzania	2013	wound swab	Homo sapiens
+GCA_900407295	SAMEA4646324	PRJEB26616	Klebsiella pneumoniae	Tanzania	2013	wound swab	Homo sapiens
+GCA_934255635	SAMEA13487473	PRJEB49206	uncultured Klebsiella sp.	Tanzania	2014-06-11	human feces	
+GCA_964008395	SAMEA115417696	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-08-05	blood	Homo sapiens
+GCA_964008425	SAMEA115417625	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-09-26	blood	Homo sapiens
+GCA_964008455	SAMEA115417623	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-06-14	blood	Homo sapiens
+GCA_964008475	SAMEA115417688	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-07-26	blood	Homo sapiens
+GCA_964008705	SAMEA115417595	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-02-06	blood	Homo sapiens
+GCA_900406985	SAMEA4646296	PRJEB26616	Klebsiella pneumoniae	Tanzania	2014	wound swab	Homo sapiens
+GCA_900407025	SAMEA4646297	PRJEB26616	Klebsiella pneumoniae	Tanzania	2015	stool	Homo sapiens
+GCA_900407155	SAMEA4646311	PRJEB26616	Klebsiella pneumoniae	Tanzania	2014	wound swab	Homo sapiens
+GCA_900407185	SAMEA4646314	PRJEB26616	Klebsiella pneumoniae	Tanzania	2015	sputum	Homo sapiens
+GCA_900407235	SAMEA4646321	PRJEB26616	Klebsiella pneumoniae	Tanzania	2015	wound swab	Homo sapiens
+GCA_900407275	SAMEA4646322	PRJEB26616	Klebsiella pneumoniae	Tanzania	2015	wound swab	Homo sapiens
+GCA_900407315	SAMEA4646327	PRJEB26616	Klebsiella pneumoniae	Tanzania	2015	sputum	Homo sapiens
+GCA_964008405	SAMEA115417624	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-09-26	blood	Homo sapiens
+GCA_964008415	SAMEA115417685	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-07-25	blood	Homo sapiens
+GCA_964008525	SAMEA115417670	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-06-28	blood	Homo sapiens
+GCA_964008545	SAMEA115417626	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-10-01	blood	Homo sapiens
+GCA_964008555	SAMEA115417631	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-10-07	blood	Homo sapiens
+GCA_964008625	SAMEA115417628	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-10-06	blood	Homo sapiens
+GCA_964008635	SAMEA115417703	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-08-20	blood	Homo sapiens
+GCA_964008645	SAMEA115417705	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-09-03	blood	Homo sapiens
+GCA_964008685	SAMEA115417599	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-03-20	blood	Homo sapiens
+GCA_964008695	SAMEA115417697	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-08-10	blood	Homo sapiens
+GCA_964008715	SAMEA115417695	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-08-05	blood	Homo sapiens
+GCA_964008835	SAMEA115417691	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-08-02	blood	Homo sapiens
+GCA_964008845	SAMEA115417706	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-09-03	blood	Homo sapiens
+GCA_964008975	SAMEA115417653	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-18	blood	Homo sapiens
+GCA_964009005	SAMEA115417655	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-25	blood	Homo sapiens
+GCA_964009025	SAMEA115417662	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-06-17	blood	Homo sapiens
+GCA_964009035	SAMEA115417605	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-04-29	blood	Homo sapiens
+GCA_964009115	SAMEA115417642	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-12	blood	Homo sapiens
+GCA_964009245	SAMEA115417686	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-07-26	blood	Homo sapiens
+GCA_964009395	SAMEA115417700	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-08-11	blood	Homo sapiens
+GCA_964009405	SAMEA115417672	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-07-01	blood	Homo sapiens
+GCA_056664695	SAMN52904247	PRJNA1348583	Klebsiella pneumoniae	Tanzania	2018-05-02	wound	Homo sapiens
+GCA_056665155	SAMN52904222	PRJNA1348583	Klebsiella pneumoniae	Tanzania	2023-04-17	wound	Homo sapiens
+GCA_056665415	SAMN52904208	PRJNA1348583	Klebsiella pneumoniae	Tanzania	2023-03-27	wound	Homo sapiens
+GCA_964008985	SAMEA115417641	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-04-29	blood	Homo sapiens
+GCA_964009085	SAMEA115417612	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-05-07	blood	Homo sapiens
+GCA_900407055	SAMEA4646302	PRJEB26616	Klebsiella variicola	Tanzania	2014	sputum	Homo sapiens
+GCA_900407065	SAMEA4646305	PRJEB26616	Klebsiella pneumoniae	Tanzania	2014	wound swab	Homo sapiens
+GCA_900407205	SAMEA4646317	PRJEB26616	Klebsiella pneumoniae	Tanzania	2013	wound swab	Homo sapiens
+GCA_900407215	SAMEA4646315	PRJEB26616	Klebsiella pneumoniae	Tanzania	2013	stool	Homo sapiens
+GCA_964008515	SAMEA115417677	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-07-12	blood	Homo sapiens
+GCA_964009015	SAMEA115417666	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-06-20	blood	Homo sapiens
+GCA_964009135	SAMEA115417638	PRJEB73973	Klebsiella variicola	Tanzania	2021-11-11	blood	Homo sapiens
+GCA_056664935	SAMN52904235	PRJNA1348583	Klebsiella pneumoniae	Tanzania	2023-05-13	wound	Homo sapiens
+GCA_056665095	SAMN52904225	PRJNA1348583	Klebsiella pneumoniae	Tanzania	2023-04-28	urine	Homo sapiens
+GCA_964008815	SAMEA115417701	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-08-10	blood	Homo sapiens
+GCA_964008675	SAMEA115417673	PRJEB73973	Klebsiella pneumoniae	Tanzania	2021-07-04	blood	Homo sapiens
+GCA_964009385	SAMEA115417594	PRJEB73973	Klebsiella sp. P1CD1	Tanzania	2021-01-28	blood	Homo sapiens
+GCA_900406995	SAMEA4646298	PRJEB26616	Klebsiella variicola	Tanzania	2014	wound swab	Homo sapiens
+GCA_009925245	SAMN13107343	PRJNA579251	Klebsiella pneumoniae	Tanzania: Zanzibar	2018-07	stool	
+GCA_009925295	SAMN13107342	PRJNA579251	Klebsiella pneumoniae	Tanzania: Zanzibar	2018-07	stool	
+GCA_009925305	SAMN13107338	PRJNA579251	Klebsiella pneumoniae	Tanzania: Zanzibar	2018-07	stool	
+GCA_009925365	SAMN13107341	PRJNA579251	Klebsiella quasipneumoniae	Tanzania: Zanzibar	2018-07	stool	
+GCA_009925385	SAMN13107366	PRJNA579261	Klebsiella pneumoniae	Tanzania: Zanzibar	2018-07	chicken meat	
+GCA_009925415	SAMN13107340	PRJNA579251	Klebsiella pneumoniae	Tanzania: Zanzibar	2018-07	stool	
+GCA_009925425	SAMN13107339	PRJNA579251	Klebsiella pneumoniae	Tanzania: Zanzibar	2018-07	stool	
+GCA_009925345	SAMN13107337	PRJNA579251	Klebsiella pneumoniae	Tanzania: Zanzibar	2018-07	stool	
+GCA_009925405	SAMN13107367	PRJNA579261	Klebsiella pneumoniae	Tanzania: Zanzibar	2018-07	chicken meat	
+GCA_020906545	SAMN13620534	PRJNA596383	Klebsiella pneumoniae	Tanzania: Zanzibar	2018-09	soil/stream/plastic litter	
+GCA_051302805	SAMN49722020	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2019	Pus/pus swab	Homo sapiens
+GCA_051302835	SAMN49722016	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2019	blood	Homo sapiens
+GCA_051302875	SAMN49722018	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2019	Pus/pus swab	Homo sapiens
+GCA_051302905	SAMN49722017	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2019	urine	Homo sapiens
+GCA_051303255	SAMN49722047	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	blood	Homo sapiens
+GCA_051303285	SAMN49722045	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	Pus/pus swab	Homo sapiens
+GCA_051303305	SAMN49722036	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	blood	Homo sapiens
+GCA_051303355	SAMN49722027	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2020	Pus/pus swab	Homo sapiens
+GCA_051303525	SAMN49722022	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2019	Pus/pus swab	Homo sapiens
+GCA_051303585	SAMN49722046	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	blood	Homo sapiens
+GCA_051303625	SAMN49722035	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	Pus/pus swab	Homo sapiens
+GCA_051303645	SAMN49722039	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	blood	Homo sapiens
+GCA_051303685	SAMN49722042	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	urine	Homo sapiens
+GCA_051303705	SAMN49722041	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	blood	Homo sapiens
+GCA_051303725	SAMN49722034	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2019	blood	Homo sapiens
+GCA_051303885	SAMN49722049	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	blood	Homo sapiens
+GCA_051303905	SAMN49722053	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	blood	Homo sapiens
+GCA_051303945	SAMN49722048	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	Pus/pus swab	Homo sapiens
+GCA_051303965	SAMN49722040	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	blood	Homo sapiens
+GCA_051303985	SAMN49722050	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	Pus/pus swab	Homo sapiens
+GCA_051304465	SAMN49722057	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	blood	Homo sapiens
+GCA_056119125	SAMN55873788	PRJNA514245	Klebsiella pneumoniae	Tanzania: Mwanza	2020-02-10	femalerectal swaborthopedic patient	Homo sapiens
+GCA_056119975	SAMN55873792	PRJNA514245	Klebsiella pneumoniae	Tanzania: Mwanza	2020-02-21	femalepalm swabfor care taker	Homo sapiens
+GCA_056119985	SAMN55873790	PRJNA514245	Klebsiella pneumoniae	Tanzania: Mwanza	2020-02-13	femalerectal swaborthopedic patient	Homo sapiens
+GCA_051302985	SAMN49722014	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2019	blood	Homo sapiens
+GCA_051303345	SAMN49722030	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2019	Pus/pus swab	Homo sapiens
+GCA_051303365	SAMN49722032	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2019	blood	Homo sapiens
+GCA_051303405	SAMN49722029	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2020	blood	Homo sapiens
+GCA_051303425	SAMN49722023	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2020	Pus/pus swab	Homo sapiens
+GCA_051303435	SAMN49722026	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2020	Pus/pus swab	Homo sapiens
+GCA_051303605	SAMN49722044	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	blood	Homo sapiens
+GCA_051303865	SAMN49722060	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	blood	Homo sapiens
+GCA_051304005	SAMN49722031	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2019	Pus/pus swab	Homo sapiens
+GCA_051304445	SAMN49722059	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	urine	Homo sapiens
+GCA_009925435	SAMN13107365	PRJNA579261	Klebsiella quasivariicola	Tanzania: Zanzibar	2018-07	chicken meat	
+GCA_051302865	SAMN49722015	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2019	Pus/pus swab	Homo sapiens
+GCA_051303465	SAMN49722028	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2020	Pus/pus swab	Homo sapiens
+GCA_051303545	SAMN49722019	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2019	blood	Homo sapiens
+GCA_051303745	SAMN49722037	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	blood	Homo sapiens
+GCA_051303765	SAMN49722038	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	blood	Homo sapiens
+GCA_056120105	SAMN55873797	PRJNA514245	Klebsiella pneumoniae	Tanzania: Mwanza	2020-01-08	malerectal swaborthopedic patient	Homo sapiens
+GCA_051302925	SAMN49722012	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2019	Pus/pus swab	Homo sapiens
+GCA_051302965	SAMN49722013	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2019	Pus/pus swab	Homo sapiens
+GCA_051303225	SAMN49722054	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	blood	Homo sapiens
+GCA_051303245	SAMN49722052	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	blood	Homo sapiens
+GCA_051303315	SAMN49722033	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2019	blood	Homo sapiens
+GCA_051303485	SAMN49722025	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2020	urine	Homo sapiens
+GCA_051303495	SAMN49722024	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2020	blood	Homo sapiens
+GCA_051303555	SAMN49722021	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2019	Pus/pus swab	Homo sapiens
+GCA_051303665	SAMN49722043	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	blood	Homo sapiens
+GCA_051303825	SAMN49722058	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	blood	Homo sapiens
+GCA_051303845	SAMN49722056	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	Pus/pus swab	Homo sapiens
+GCA_051303925	SAMN49722051	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	blood	Homo sapiens
+GCA_051304425	SAMN49722055	PRJNA1241466	Klebsiella pneumoniae	Tanzania: Mwanza	2023	Pus/pus swab	Homo sapiens
+GCA_056119965	SAMN55873793	PRJNA514245	Klebsiella pneumoniae	Tanzania: Mwanza	2020-02-05	malerectal swaborthopedic patient	Homo sapiens
+GCA_039638635	SAMN38451826	PRJNA1045651	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2022-03-03	blood	Homo sapiens
+GCA_034421615	SAMN38454646	PRJNA1045648	Klebsiella pneumoniae subsp. pneumoniae	Tanzania: Dar es Salaam	2022-03-03	Pus	Homo sapiens
+GCA_052822685	SAMN48099455	PRJNA514245	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2017-10-11	blood	Homo sapiens
+GCA_052822745	SAMN48099469	PRJNA514245	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2018-05-24	blood	Homo sapiens
+GCA_052822785	SAMN48099473	PRJNA514245	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2018-07-10	blood	Homo sapiens
+GCA_052822805	SAMN48099457	PRJNA514245	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2018-01-03	blood	Homo sapiens
+GCA_052822825	SAMN48099479	PRJNA514245	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2018-07-13	blood	Homo sapiens
+GCA_052822885	SAMN48099489	PRJNA514245	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2018-03-16	rectal swab	Homo sapiens
+GCA_052822925	SAMN48099493	PRJNA514245	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2018-05-23	rectal swab	Homo sapiens
+GCA_052822945	SAMN48099495	PRJNA514245	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2018-05-24	rectal swab	Homo sapiens
+GCA_052823025	SAMN48099499	PRJNA514245	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2018-07-10	rectal swab	Homo sapiens
+GCA_052823065	SAMN48099505	PRJNA514245	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2018-07-13	rectal swab	Homo sapiens
+GCA_052823165	SAMN48099463	PRJNA514245	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2018-03-16	blood	Homo sapiens
+GCA_011065365	SAMN10390469	PRJNA503964	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2010	feces	Homo sapiens
+GCA_039638615	SAMN38451824	PRJNA1045651	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2022-03-03	Pus	Homo sapiens
+GCA_052822865	SAMN48099483	PRJNA514245	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2018-01-03	rectal swab	Homo sapiens
+GCA_011065285	SAMN10390451	PRJNA503964	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2011	feces	Homo sapiens
+GCA_011065345	SAMN10390445	PRJNA503964	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2011	feces	Homo sapiens
+GCA_011065385	SAMN10390475	PRJNA503964	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2010	feces	Homo sapiens
+GCA_043949965	SAMN43428684	PRJNA1154671	Klebsiella quasipneumoniae	Tanzania: Dar es Salaam	2018-07	Neonatal	Homo sapiens
+GCA_045288205	SAMN38451788	PRJNA1045648	Klebsiella pneumoniae subsp. pneumoniae	Tanzania: Dar es Salaam	2022-03-03	blood	Homo sapiens
+GCA_039638555	SAMN38451825	PRJNA1045651	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2022-03-03	blood	Homo sapiens
+GCA_039638655	SAMN38451823	PRJNA1045651	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2022-03-03	Pus	Homo sapiens
+GCA_039638675	SAMN38451822	PRJNA1045651	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2022-03-03	Pus	Homo sapiens
+GCA_011065295	SAMN10390457	PRJNA503964	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2011	feces	Homo sapiens
+GCA_052822725	SAMN48099467	PRJNA514245	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2018-05-23	blood	Homo sapiens
+GCA_052822765	SAMN48099471	PRJNA514245	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2018-05-30	blood	Homo sapiens
+GCA_052822965	SAMN48099497	PRJNA514245	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2018-05-30	rectal swab	Homo sapiens
+GCA_052822985	SAMN48099459	PRJNA514245	Klebsiella pneumoniae	Tanzania: Dar es Salaam	2018-01-22	blood	Homo sapiens
