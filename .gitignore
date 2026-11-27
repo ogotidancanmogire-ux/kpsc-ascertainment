@@ -6,3 +6,6 @@ reads/
 trim/
 asm/
 *.sra
+03_genomes/batch_*
+*.fna
+*.zip
