@@ -1,45 +1,45 @@
 bioproject	study_group	design	setting	selection	population	sampling_frame	evidence	confidence	flag
-PRJNA962904	ARCH_CDC	routine_surveillance	mixed_community_hospital	unclear	mixed	surveillance	BioProject: CDC International HAI/AR-Seq ARCH study, communities and hospitals	medium	umbrella_project_needs_publication
-PRJNA1265413	KE_NEONATAL_INVASIVE	sepsis_cohort	hospital	unselected	neonates	consecutive_multisite	BioProject: invasive infections in neonates, three public Kenyan hospitals, longitudinal at one	high
+PRJNA962904	ARCH_CDC	carriage_survey	mixed_community_hospital	ESBL_selected	mixed	population_based_carriage	PD metadata: 370 Kenya records all stool; 343/370 (92.7%) blaCTX-M, 1 carbapenemase -> ESBL-selective culture	high	resolved_from_pd_metadata
+PRJNA1265413	KE_NEONATAL_INVASIVE	sepsis_cohort	hospital	unselected	neonates	consecutive_multisite	BioProject: invasive infections in neonates, three public Kenyan hospitals, longitudinal at one	high	
 PRJNA1329013	KE_POULTRY_ONEHEALTH	one_health	mixed_farm	MDR_selected	non_human_and_workers	convenience	BioProject: poultry, farm workers, farm environments, Nairobi	high	only_true_one_health_study
-PRJNA1396916	ET_CHAMPS	sepsis_cohort	hospital	unselected	neonates_infants	surveillance_and_postmortem	BioProject: CHAMPS Ethiopia, MITS and IBD surveillance, Hiwot Fana Hospital, Harar	high
+PRJNA1396916	ET_CHAMPS	sepsis_cohort	hospital	unselected	neonates_infants	surveillance_and_postmortem	BioProject: CHAMPS Ethiopia, MITS and IBD surveillance, Hiwot Fana Hospital, Harar	high	
 PRJNA1274034	MBIRA	sepsis_cohort	hospital	unselected	mixed	consecutive	BioProject: MBIRA bloodstream infections, all ages, sub-Saharan Africa, 820 isolates	high	duplicate_of_PRJEB73973
 PRJNA1354878	GLOBAL_CONVERGENCE	curated_global_collection	hospital	MDR_selected	mixed	purposive	BioProject: 1468 MDR clinical isolates, eight countries, convergence analysis	high	MDR_selected_affects_convergence_estimate
-PRJNA787062	ET_SEPSIS_REFERRAL	sepsis_cohort	hospital	ESBL_carbapenemase_selected	mixed	convenience_multisite	BioProject: sepsis surveillance, four Ethiopian referral hospitals, ESBL AmpC carbapenemase focus	high
-PRJNA1491060	UG_DECADE_SURVEILLANCE	routine_surveillance	hospital	MDR_selected	mixed	longitudinal_decade	BioProject: decade of genomic surveillance, MDR ESKAPE-E, Uganda healthcare settings	high
+PRJNA787062	ET_SEPSIS_REFERRAL	sepsis_cohort	hospital	ESBL_carbapenemase_selected	mixed	convenience_multisite	BioProject: sepsis surveillance, four Ethiopian referral hospitals, ESBL AmpC carbapenemase focus	high	
+PRJNA1491060	UG_DECADE_SURVEILLANCE	routine_surveillance	hospital	MDR_selected	mixed	longitudinal_decade	BioProject: decade of genomic surveillance, MDR ESKAPE-E, Uganda healthcare settings	high	
 PRJNA804332	KE_NEWBORN_TRANSMISSION	outbreak_transmission	hospital	MDR_selected	neonates	intensive_longitudinal	BioProject: transmission analysis, newborn unit, Kenyan tertiary hospital, 160 isolates over 4 months	high	highest_clonality_risk
 PRJNA503964	TZ_CARRIAGE_DSM	carriage_survey	unclear	MDR_selected	unclear	unclear	BioProject: Klebsiella carriage Dar es Salaam, carriage of multiresistant bacteria	medium	thin_description_needs_publication
-PRJEB33565	BARNARDS	sepsis_cohort	hospital_and_community	unselected	neonates	consecutive_multicountry	BioProject: BARNARDS neonatal sepsis, 12 sites seven countries, includes carriage component	high
+PRJEB33565	BARNARDS	sepsis_cohort	hospital_and_community	unselected	neonates	consecutive_multicountry	BioProject: BARNARDS neonatal sepsis, 12 sites seven countries, includes carriage component	high	
 PRJNA1405348	TZ_BSI	sepsis_cohort	hospital	unselected	unclear	unclear	BioProject: Klebsiella Escherichia Salmonella from bloodstream infections Tanzania	medium	thin_description
-PRJEB65607	TZ_UTI_FECAL_CARRIAGE	carriage_survey	community_rural	ESBL_selected	adults	convenience	BioProject: fecal carriage ESBL Enterobacterales among UTI patients rural Tanzania	high
+PRJEB65607	TZ_UTI_FECAL_CARRIAGE	carriage_survey	community_rural	ESBL_selected	adults	convenience	BioProject: fecal carriage ESBL Enterobacterales among UTI patients rural Tanzania	high	
 PRJNA1078230	KE_MDR_CLINICAL	clinical_collection	hospital	MDR_selected	mixed	unclear	BioProject: MDR Klebsiella clinical isolates Kenya, title only	low	thin_description_needs_publication
 PRJEB73973	MBIRA	sepsis_cohort	hospital	unselected	mixed	consecutive	BioProject: MBIRA Tanzania arm, 2020-22, Fleming Fund SeqAfrica	high	duplicate_of_PRJNA1274034
-PRJNA1241466	TZ_WHO_BPP_MWANZA	routine_surveillance	hospital	unselected	mixed	consecutive	BioProject: WHO priority pathogens BSI UTI SSTI during and after NAP-AMR, Mwanza	high
-PRJNA1122522	KE_NAIROBI_RIVER	environmental	environmental	carbapenem_selected	non_human	convenience	BioProject: carbapenem resistant Enterobacterales Nairobi River and nearby anthropogenic zoonotic sources	high
-PRJNA1195329	TZ_MNH_BSI	sepsis_cohort	hospital	unselected	mixed	consecutive	BioProject: Klebsiella from bloodstream infections Muhimbili National Hospital 2022	medium
+PRJNA1241466	TZ_WHO_BPP_MWANZA	routine_surveillance	hospital	unselected	mixed	consecutive	BioProject: WHO priority pathogens BSI UTI SSTI during and after NAP-AMR, Mwanza	high	
+PRJNA1122522	KE_NAIROBI_RIVER	environmental	environmental	carbapenem_selected	non_human	convenience	BioProject: carbapenem resistant Enterobacterales Nairobi River and nearby anthropogenic zoonotic sources	high	
+PRJNA1195329	TZ_MNH_BSI	sepsis_cohort	hospital	unselected	mixed	consecutive	BioProject: Klebsiella from bloodstream infections Muhimbili National Hospital 2022	medium	
 PRJEB78367	TZ_FLEMING_REFERRAL	routine_surveillance	hospital	unclear	mixed	convenience_multisite	BioProject: Klebsiella from six regional referral hospitals Tanzania 2020-2021, Fleming Fund	high	block_also_contains_PRJEB78444
-PRJEB71962	ET_BSI_TASH	sepsis_cohort	hospital	unclear	mixed	convenience	BioProject: MDR bloodstream infections Tikur Anbessa Specialized Hospital Ethiopia	medium
+PRJEB71962	ET_BSI_TASH	sepsis_cohort	hospital	unclear	mixed	convenience	BioProject: MDR bloodstream infections Tikur Anbessa Specialized Hospital Ethiopia	medium	
 PRJNA951629	UG_TZ_ORTHOPAEDIC_CARRIAGE	carriage_survey	hospital	ESBL_selected	adults	convenience	BioProject: ESBL Klebsiella from rectal swabs, orthopaedic wards Uganda and Tanzania	high	cited_by_supervisor_BMC_Microbiol_2025
-PRJNA1285986	KE_THIKA_CHILD_CARRIAGE	carriage_survey	hospital	ESBL_selected	children	convenience	BioProject: GI carriage beta-lactamase producing Enterobacteriaceae children under five Thika Level 5	high
-PRJNA636771	KE_CARBAPENEM_NONSUSC	routine_surveillance	hospital	carbapenem_selected	mixed	convenience	BioProject: carbapenem non-susceptible target Gram-negatives Kenya	high
-PRJNA777842	KE_AMR_VIRULENCE	routine_surveillance	hospital	unclear	mixed	convenience	BioProject: AMR and virulence characteristics of Klebsiella in Kenya	high
-PRJNA1369824	UG_CANCER_BACTERAEMIA	clinical_collection	hospital	unselected	adults	convenience	BioProject: Gram-negatives from cancer patients with bacteraemia, Uganda Cancer Institute	high
+PRJNA1285986	KE_THIKA_CHILD_CARRIAGE	carriage_survey	hospital	ESBL_selected	children	convenience	BioProject: GI carriage beta-lactamase producing Enterobacteriaceae children under five Thika Level 5	high	
+PRJNA636771	KE_CARBAPENEM_NONSUSC	routine_surveillance	hospital	carbapenem_selected	mixed	convenience	BioProject: carbapenem non-susceptible target Gram-negatives Kenya	high	
+PRJNA777842	KE_AMR_VIRULENCE	routine_surveillance	hospital	unclear	mixed	convenience	BioProject: AMR and virulence characteristics of Klebsiella in Kenya	high	
+PRJNA1369824	UG_CANCER_BACTERAEMIA	clinical_collection	hospital	unselected	adults	convenience	BioProject: Gram-negatives from cancer patients with bacteraemia, Uganda Cancer Institute	high	
 PRJNA1435017	UG_CANCER_BUILT_ENV	environmental	hospital_environment	unclear	not_applicable	convenience	BioProject: Gram-negatives from built environment, Uganda Cancer Institute	high	paired_with_PRJNA1369824
-PRJNA1426503	TZ_BUGANDO_ESBL	clinical_collection	hospital	ESBL_selected	mixed	convenience	BioProject: ESBL Klebsiella hospitalised patients Bugando Medical Centre Mwanza 2021	high
-PRJNA1416422	ET_ADAMA_CAP	clinical_collection	hospital	unclear	adults	convenience	BioProject: Klebsiella from community-acquired pneumonia, Adama Hospital Medical College	high
+PRJNA1426503	TZ_BUGANDO_ESBL	clinical_collection	hospital	ESBL_selected	mixed	convenience	BioProject: ESBL Klebsiella hospitalised patients Bugando Medical Centre Mwanza 2021	high	
+PRJNA1416422	ET_ADAMA_CAP	clinical_collection	hospital	unclear	adults	convenience	BioProject: Klebsiella from community-acquired pneumonia, Adama Hospital Medical College	high	
 PRJNA1154671	TZ_NEONATAL_GUT_BSI	sepsis_cohort	hospital	unselected	neonates	paired_blood_faeces	BioProject: K. quasipneumoniae from faeces of neonate with bloodstream infection, Tanzania fever study	medium	single_isolate_from_larger_study
-PRJNA1254181	TZ_PAIRED_BLOOD_FAECES	sepsis_cohort	hospital	unselected	neonates	paired_blood_faeces	BioProject: paired blood and faecal isolates same neonatal patients Dar es Salaam	high
+PRJNA1254181	TZ_PAIRED_BLOOD_FAECES	sepsis_cohort	hospital	unselected	neonates	paired_blood_faeces	BioProject: paired blood and faecal isolates same neonatal patients Dar es Salaam	high	
 PRJNA1552738	TZ_EXPERIMENTAL_EVOLUTION	experimental_evolution	laboratory	not_applicable	not_applicable	experimental	BioProject: experimentally evolved E. coli and K. pneumoniae from Tanzanian infant gut strains	high	EXCLUDE_not_natural_isolates
-PRJNA1234855	UG_ENVIRONMENTAL	environmental	environmental	unclear	not_applicable	convenience	BioProject: Klebsiella from environmental reservoirs in Uganda	high
-PRJNA1549350	TZ_WASTEWATER_ILALA	environmental	environmental	unclear	not_applicable	convenience	BioProject: antibiotic resistant bacteria from wastewater informal settlements Ilala Dar es Salaam	high
-PRJNA1435052	UG_RTE_SALAD	food	food	unclear	not_applicable	single_isolate	BioProject: K. pneumoniae KAB03 from ready-to-eat salads Kampala market	high
-PRJNA1439330	UG_PHAGE_ESKAPEE	methods_development	mixed	unclear	mixed	convenience	BioProject: environmental bacteriophages river and wastewater plus clinical ESKAPEE isolates Mbarara	medium
-PRJNA596383	TZ_PLASTIC_LITTER	environmental	environmental	unclear	not_applicable	convenience	BioProject: pathogens adhered to plastic litter collected in Zanzibar	high
+PRJNA1234855	UG_ENVIRONMENTAL	environmental	environmental	unclear	not_applicable	convenience	BioProject: Klebsiella from environmental reservoirs in Uganda	high	
+PRJNA1549350	TZ_WASTEWATER_ILALA	environmental	environmental	unclear	not_applicable	convenience	BioProject: antibiotic resistant bacteria from wastewater informal settlements Ilala Dar es Salaam	high	
+PRJNA1435052	UG_RTE_SALAD	food	food	unclear	not_applicable	single_isolate	BioProject: K. pneumoniae KAB03 from ready-to-eat salads Kampala market	high	
+PRJNA1439330	UG_PHAGE_ESKAPEE	methods_development	mixed	unclear	mixed	convenience	BioProject: environmental bacteriophages river and wastewater plus clinical ESKAPEE isolates Mbarara	medium	
+PRJNA596383	TZ_PLASTIC_LITTER	environmental	environmental	unclear	not_applicable	convenience	BioProject: pathogens adhered to plastic litter collected in Zanzibar	high	
 PRJNA579251	ZANZIBAR_CHICKEN	one_health	veterinary	MDR_selected	non_human	convenience	BioProject: MDR Enterobacterales chicken stools Zanzibar, One Health comparison	high	duplicate_of_PRJNA579261
 PRJNA579261	ZANZIBAR_CHICKEN	one_health	food	MDR_selected	non_human	convenience	BioProject: MDR Enterobacterales chicken meat Zanzibar, One Health comparison	high	duplicate_of_PRJNA579251
-PRJNA950594	RW_RUMINANTS	one_health	veterinary	unclear	non_human	convenience	BioProject: Staphylococcus Mammaliicoccus Enterobacterales associated with ruminants Rwanda	high
-PRJEB43637	UG_CHIMPANZEE	one_health	wildlife	ESBL_selected	non_human	convenience	BioProject: ESBL producers in Ugandan chimpanzees, wild and sanctuary locations	high
-PRJNA523709	TZ_HEALTHY_CARRIAGE	carriage_survey	community	MDR_selected	adults	convenience	BioProject: MDR E. coli and K. pneumoniae colonising healthy people from Tanzania	high
+PRJNA950594	RW_RUMINANTS	one_health	veterinary	unclear	non_human	convenience	BioProject: Staphylococcus Mammaliicoccus Enterobacterales associated with ruminants Rwanda	high	
+PRJEB43637	UG_CHIMPANZEE	one_health	wildlife	ESBL_selected	non_human	convenience	BioProject: ESBL producers in Ugandan chimpanzees, wild and sanctuary locations	high	
+PRJNA523709	TZ_HEALTHY_CARRIAGE	carriage_survey	community	MDR_selected	adults	convenience	BioProject: MDR E. coli and K. pneumoniae colonising healthy people from Tanzania	high	
 PRJNA603904	TZ_TRAVELLERS	carriage_survey	community	MDR_selected	adults	paired_pre_post_travel	BioProject: MDR Enterobacterales in travellers before and after visiting Tanzania	high	population_not_resident_check_geographic_attribution
 PRJNA904789	KE_BRITISH_SOLDIERS	carriage_survey	community_military	unselected	adults	convenience	BioProject: K. variicola from British soldiers deployed to Kenya	high	population_not_resident_check_geographic_attribution
 PRJNA719104	US_GENOMETRAKR_OHIO	routine_surveillance	veterinary	unclear	non_human	surveillance	BioProject: GenomeTrakr Ohio Animal Disease Diagnostic Laboratory	high	LIKELY_NOT_EAST_AFRICAN_verify_inclusion
@@ -62,9 +62,9 @@ PRJNA1045648	TZ_NDM5	clinical_collection	hospital	carbapenem_selected	mixed	conv
 PRJNA1045651	TZ_NDM5	clinical_collection	hospital	carbapenem_selected	mixed	convenience	BioProject: blaNDM-5 Klebsiella Tanzania, carbapenem resistance mechanisms	medium	duplicate_of_PRJNA1045648
 PRJEB47698	ONT_METHODS	methods_development	unclear	unclear	not_applicable	unclear	BioProject: AMR surveillance with long read assemblies and Oxford Nanopore	medium	duplicate_of_PRJNA769286
 PRJNA769286	ONT_METHODS	methods_development	unclear	unclear	not_applicable	unclear	BioProject: sequencing the mobilome, low cost low infrastructure ONT surveillance	medium	duplicate_of_PRJEB47698
-PRJEB26616	TZ_TERTIARY_CHARACTERISATION	clinical_collection	hospital	unclear	mixed	convenience	BioProject: molecular characterisation of Klebsiella, tertiary referral hospital Tanzania	medium
-PRJNA1015582	UG_TERTIARY_MDR	clinical_collection	hospital	MDR_selected	mixed	unclear	BioProject: whole genome analysis of MDR Klebsiella, tertiary healthcare settings Uganda	medium
-PRJNA508495	UG_CARBAPENEM	clinical_collection	hospital	carbapenem_selected	mixed	convenience	BioProject: carbapenem-resistant Gram-negative clinical isolates Uganda	medium
+PRJEB26616	TZ_TERTIARY_CHARACTERISATION	clinical_collection	hospital	unclear	mixed	convenience	BioProject: molecular characterisation of Klebsiella, tertiary referral hospital Tanzania	medium	
+PRJNA1015582	UG_TERTIARY_MDR	clinical_collection	hospital	MDR_selected	mixed	unclear	BioProject: whole genome analysis of MDR Klebsiella, tertiary healthcare settings Uganda	medium	
+PRJNA508495	UG_CARBAPENEM	clinical_collection	hospital	carbapenem_selected	mixed	convenience	BioProject: carbapenem-resistant Gram-negative clinical isolates Uganda	medium	
 PRJNA955428	UG_EXPEC	clinical_collection	hospital	MDR_selected	mixed	convenience	BioProject: MDR ExPEC tertiary healthcare settings Uganda, E. coli focused	medium	primarily_E_coli_study
 PRJNA911976	FQ_ESBL_CHILDREN	clinical_collection	hospital	ESBL_and_FQ_selected	children	convenience	BioProject: fluoroquinolone-resistant ESBL-producing K. pneumoniae among children	medium	needs_publication_for_country
 PRJNA555206	KE_XDR_ST147	case_report	hospital	carbapenem_selected	not_applicable	single_isolate	BioProject: first detection of XDR ST147 with OXA-181, clinical isolate Kenya	high	single_isolate_case_report
