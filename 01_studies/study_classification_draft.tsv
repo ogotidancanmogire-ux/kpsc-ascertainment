@@ -30,7 +30,7 @@ PRJNA1416422	ET_ADAMA_CAP	clinical_collection	hospital	unclear	adults	convenienc
 PRJNA1154671	TZ_NEONATAL_GUT_BSI	sepsis_cohort	hospital	unselected	neonates	paired_blood_faeces	BioProject: K. quasipneumoniae from faeces of neonate with bloodstream infection, Tanzania fever study	medium	single_isolate_from_larger_study
 PRJNA1254181	TZ_PAIRED_BLOOD_FAECES	sepsis_cohort	hospital	unselected	neonates	paired_blood_faeces	BioProject: paired blood and faecal isolates same neonatal patients Dar es Salaam	high	
 PRJNA1552738	TZ_EXPERIMENTAL_EVOLUTION	experimental_evolution	laboratory	not_applicable	not_applicable	experimental	BioProject: experimentally evolved E. coli and K. pneumoniae from Tanzanian infant gut strains	high	EXCLUDE_not_natural_isolates
-PRJNA1234855	UG_ENVIRONMENTAL	environmental	environmental	unclear	not_applicable	convenience	BioProject: Klebsiella from environmental reservoirs in Uganda	high	
+PRJNA1234855	UG_ENVIRONMENTAL	carriage_survey	environmental	unselected	not_applicable	convenience	PD genotypes: 38 records, 5.3% ESBL/carbapenemase, stool -> non-selective culture	medium	resolved_from_pd_genotypes
 PRJNA1549350	TZ_WASTEWATER_ILALA	environmental	environmental	unclear	not_applicable	convenience	BioProject: antibiotic resistant bacteria from wastewater informal settlements Ilala Dar es Salaam	high	
 PRJNA1435052	UG_RTE_SALAD	food	food	unclear	not_applicable	single_isolate	BioProject: K. pneumoniae KAB03 from ready-to-eat salads Kampala market	high	
 PRJNA1439330	UG_PHAGE_ESKAPEE	methods_development	mixed	unclear	mixed	convenience	BioProject: environmental bacteriophages river and wastewater plus clinical ESKAPEE isolates Mbarara	medium	
@@ -45,7 +45,7 @@ PRJNA904789	KE_BRITISH_SOLDIERS	carriage_survey	community_military	unselected	ad
 PRJNA719104	US_GENOMETRAKR_OHIO	routine_surveillance	veterinary	unclear	non_human	surveillance	BioProject: GenomeTrakr Ohio Animal Disease Diagnostic Laboratory	high	LIKELY_NOT_EAST_AFRICAN_verify_inclusion
 PRJNA915250	KE_TRAINING_WORKSHOP	capacity_building	hospital	MDR_selected	mixed	convenience	BioProject: isolates sequenced during genomics capacity building training, Nairobi October 2022	high	training_output_not_designed_study
 PRJNA1348583	CAFESEA	capacity_building	unclear	unclear	unclear	unclear	BioProject: CAFE-SEA female scientist capacity building programme, no sampling detail	low	needs_publication
-PRJNA1307811	UNKNOWN_1307811	unknown	unclear	unclear	unclear	unclear	No description returned by NCBI	low	no_metadata_needs_manual_lookup
+PRJNA1307811	UNKNOWN_1307811	carriage_survey	unclear	ESBL_selected	unclear	unclear	PD genotypes: 27 records, 92.6% ESBL, rectal/stool -> ESBL-selective culture	medium	resolved_from_pd_genotypes
 PRJNA717739	UNKNOWN_717739	unknown	unclear	unclear	unclear	unclear	BioProject description reads only Abstract of paper	low	needs_publication
 PRJNA1322377	MCR9_SILENT_SPREAD	clinical_collection	unclear	colistin_selected	unclear	unclear	BioProject: MCR-9, silent spread of mcr-9	low	needs_publication
 PRJNA981468	PATHOTYPE_DIFFERENTIATION	clinical_collection	unclear	MDR_selected	unclear	unclear	BioProject: pathotype differentiation of Klebsiella with acquired drug resistance	low	needs_publication
