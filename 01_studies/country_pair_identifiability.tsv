@@ -1,0 +1,11 @@
+pair	n_studies	identifiable	n_a	n_b	studies
+Ethiopia-Rwanda	2	True	114	27	BARNARDS;ONT_methods
+Kenya-Uganda	2	True	167	46	NeoOBS;global_convergence
+Tanzania-Uganda	1	True	18	7	UG_TZ_orthopaedic_carriage
+Ethiopia-Tanzania	1	True	113	185	MBIRA
+Ethiopia-Kenya	0	False	0	0	
+Ethiopia-Uganda	0	False	0	0	
+Kenya-Tanzania	0	False	0	0	
+Kenya-Rwanda	0	False	0	0	
+Rwanda-Tanzania	0	False	0	0	
+Rwanda-Uganda	0	False	0	0	
