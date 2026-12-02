@@ -125,7 +125,11 @@ both, deduplicated on BioSample (n = 2,636); S7 = S3 restricted to
 collection date, host and isolation source all populated (n = 2,146).
 **(b)** The five most frequent sequence types under each strategy, ranked by
 count; a gap means the lineage fell outside the top five under that strategy.
-Strategies S4 and S6 are not shown; they require retrieval not yet performed.
+S6 is built but not plotted here: Kleborate types only complex members, so the
+records S6 adds have no comparable marker calls and pooling them would give
+each marker a different denominator — the error this study exists to document.
+S6 is reported in figure 6 instead. S4 is absent because it requires manual
+accession harvesting from the source publications.
 
 ![Figure 3](01_studies/figure3.png)
 
@@ -173,6 +177,24 @@ same way, so a between-country difference has no sampling frame behind it.
 largest-two study groups: two depositors supply 47.7% of Kenya's genomes and
 80.3% of Ethiopia's. A country comparison here is a comparison of four
 laboratories.
+
+![Figure 6](01_studies/figure6.png)
+
+**Figure 6. Which archive you query decides which organisms you are looking
+at.** 180 East African records carry an ENA species name outside the complex.
+**(a)** Where they go once the genome is consulted: 48 are genuine complex
+members, 45 are genuinely outside it, 23 cannot be assigned a species by
+Kleborate at all, and 64 have no deposited assembly, so no one can check them.
+An ENA query filtered on the submitted name — the conventional approach, and
+this study's S1 — drops all 48. The union with Pathogen Detection (S3) recovers
+46 of them, because NCBI assigns taxonomy by ANI rather than accepting the
+submitted string; the remaining 2 were found only by genotyping here.
+**(b)** The same records by submitted name, for names with n ≥ 3. The
+misannotations are concentrated in *K. oxytoca*, the name most easily confused
+with *K. variicola*. Among records no archive had already corrected the rate is
+2 of 70, 2.9% (CI 0.3–9.9), so the 64 uncheckable records are expected to hide
+about two more — a small count, but one that no reanalyst could discover
+without assembling reads.
 
 ## The dataset, 2 December 2026
 
