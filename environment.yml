@@ -7,7 +7,7 @@ dependencies:
   - _openmp_mutex=4.5=20_gnu
   - _python_abi3_support=1.0=hd8ed1ab_3
   - bcftools=1.24=h487d631_1
-  - biopython=1.88=py315hb246bd9_2
+  - biopython=1.88=py311h0d48ccd_3
   - blast=2.17.0=hb02a186_1
   - bowtie2=2.5.5=h63e9258_2
   - brotli=1.2.1=h505cf86_1
@@ -20,8 +20,8 @@ dependencies:
   - certifi=2026.11.20=pyhd8ed1ab_0
   - charset-normalizer=3.5.3=h1114479_0
   - colorama=0.4.6=pyhd8ed1ab_1
-  - contourpy=1.4.0=py315h53fa5c0_2
-  - cpython=3.15.2=py315hd8ed1ab_103
+  - contourpy=1.3.3=py311h724c32c_4
+  - cpython=3.11.18=py311hd8ed1ab_0
   - curl=8.23.0=ha042cf0_0
   - cycler=0.12.1=pyhcf101f3_2
   - dna_features_viewer=3.1.5=pyh7e72e81_0
@@ -35,9 +35,10 @@ dependencies:
   - fontconfig=2.18.4=h4db4eae_0
   - fonts-conda-ecosystem=1=0
   - fonts-conda-forge=1=hc364b38_1
-  - fonttools=4.69.1=py315h4aa9e2b_0
+  - fonttools=4.69.1=py311h364832d_0
   - freetype=2.14.3=ha770c72_2
   - fribidi=1.0.18=h7cc23a3_0
+  - gb-io=0.4.0=py311h5e00ca1_0
   - graphite2=1.3.15=h54a6638_1
   - gsl=2.7=he838d99_0
   - hmmer=3.4=h7d74f8d_5
@@ -46,10 +47,10 @@ dependencies:
   - idna=3.20=pyh5ded981_0
   - iniconfig=2.3.1=pyhd8ed1ab_0
   - k8=1.2=he8db53b_6
-  - kaptive=3.2.2=pyhdfd78af_0
+  - kaptive=3.1.0=pyhdfd78af_0
   - kernel-headers_linux-64=6.12.0=he073ed8_6
   - keyutils=1.6.3=h7cc23a3_1
-  - kiwisolver=1.5.1=py315h53fa5c0_4
+  - kiwisolver=1.5.1=py311h4c6fd42_4
   - kleborate=3.2.4=pyhdfd78af_1
   - krb5=1.22.2=hbc21106_2
   - lcms2=2.20=h9073bf1_0
@@ -81,11 +82,12 @@ dependencies:
   - libjpeg-turbo=3.2.1=h7cc23a3_0
   - liblapack=3.11.0=12_h47877c9_openblas
   - liblzma=5.8.3=hb03c661_1
-  - libmpdec=4.0.0=hb03c661_2
   - libnghttp2=1.71.0=hc5e5977_0
+  - libnsl=2.0.1=hb9d3cd8_1
   - libopenblas=0.3.34=pthreads_hf13c14d_2
   - libpng=1.6.59=h922cc85_0
   - libpsl=0.23.1=h7fe8442_2
+  - libpython=3.11.18=ha57cdbe_0_cpython
   - libraqm=0.11.0=h6406941_0
   - libsqlite=3.54.1=hf739112_1
   - libssh2=1.11.1=h6154650_1
@@ -98,20 +100,24 @@ dependencies:
   - libxcb=1.17.0=hb83e432_3
   - libxcrypt=4.4.38=h280c20c_0
   - libzlib=1.3.2=h25fd6f3_3
+  - llvmlite=0.50.0=py311h1369f55_1
   - mash=2.3=hb105d93_9
-  - matplotlib-base=3.11.2=py315hc57e04a_1
+  - matplotlib-base=3.11.2=py311hfea5af0_1
   - minimap2=2.31=h118bc1c_0
   - mpi=1.0=openmpi
   - munkres=1.1.4=pyhd8ed1ab_1
+  - narwhals=2.30.0=pyh5ded981_0
   - ncbi-amrfinderplus=4.2.7=hf69ffd2_0
   - ncbi-vdb=3.4.1=hd63eeec_0
   - ncurses=6.6=hdb14827_1
-  - numpy=2.5.5=py315h50affdf_1
+  - numba=0.68.1=py311hdfc3925_1
+  - numpy=2.4.6=py311h2e04523_0
   - openjpeg=2.5.4=heb1ab33_2
   - openmpi=4.1.6=hc5af2df_101
   - openssl=3.6.5=h781a0a9_0
+  - orjson=3.13.0=py311h6b0c994_0
   - packaging=26.4=pyhc364b38_0
-  - pandas=3.1.2=np2py315h105398f_0
+  - pandas=3.1.2=np2py311h1e9b377_0
   - pcre2=10.47=h8b3dc9c_1
   - perl=5.32.1=10_h7cc23a3_perl5
   - perl-archive-tar=3.14=pl5321hcbfc158_0
@@ -134,32 +140,37 @@ dependencies:
   - perl-scalar-list-utils=1.70=pl5321hb03c661_0
   - perl-storable=3.15=pl5321hb9d3cd8_2
   - perl-types-serialiser=1.01=pl5321hdfd78af_0
-  - pillow=13.0.0=py315hf58cf56_1
-  - pip=26.2.2=pyh145f28c_2
+  - pillow=13.0.0=py311hf303fd3_1
+  - pip=26.2.2=pyh8b19718_2
   - pixman=0.46.4=h54a6638_3
+  - plotly=7.2.0=pyhd8ed1ab_0
   - pluggy=1.7.0=pyh5ded981_0
   - pthread-stubs=0.4=h7cc23a3_1004
   - pygments=2.21.0=pyhcf101f3_0
   - pyparsing=3.3.3=pyh5ded981_0
   - pytest=9.2.0=pyhc364b38_1
-  - python=3.15.2=h6e52b48_102_cp315
+  - python=3.11.18=h5f976f7_0_cpython
   - python-dateutil=4.0.0=pyh5ded981_0
-  - python-gil=3.15.2=h4df99d1_103
+  - python-gil=3.11.18=hd8ed1ab_0
   - python-tzdata=2026.6=pyh5ded981_0
-  - python_abi=3.15=9_cp315
+  - python_abi=3.11=9_cp311
   - qhull=2020.2=haf43d43_6
+  - rammappy=0.1.3=py311heb3b1e3_0
+  - readline=8.3=hd6e31c0_1
   - requests=2.34.2=pyhcf101f3_0
   - samtools=1.24=h9dcdb79_1
-  - scipy=1.18.1=py315h50affdf_4
   - seqtk=1.5=h577a1d6_1
+  - setuptools=84.2.1=pyhe730653_0
   - stxtyper=1.0.25=hdcf5f25_0
   - sysroot_linux-64=2.39=hc4b9eeb_6
   - tk=8.6.13=noxft_h1df4ec4_4
   - tomli=2.5.0=pyh5ded981_0
   - typing_extensions=4.16.0=pyhcf101f3_0
   - tzdata=2026e=h5d301ff_0
+  - unicodedata2=18.0.0=py311h0d48ccd_1
   - urllib3=2.8.0=pyh5ded981_1
   - wget=1.25.0=h653f8fd_1
+  - wheel=0.48.0=pyhd8ed1ab_0
   - xorg-libice=1.1.2=h280c20c_0
   - xorg-libsm=1.2.6=h0d788c3_1
   - xorg-libx11=1.8.14=hb83e432_0
