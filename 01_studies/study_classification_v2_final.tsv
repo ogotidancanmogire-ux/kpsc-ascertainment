@@ -79,7 +79,7 @@ PRJNA915250	KE_training_2022	capacity_building	MDR_selected	hospital	high		BioPr
 PRJNA950594	RW_ruminants	one_health	unselected	farm	high		BioProject: Staphylococcus Mammaliicoccus Enterobacterales associated with ruminants Rwanda
 PRJNA951629	UG_TZ_orthopaedic_carriage	carriage_survey	ESBL_selected	hospital	high	CROSS_BORDER	BioProject: ESBL Klebsiella from rectal swabs, orthopaedic wards Uganda and Tanzania
 PRJNA955428	UG_ExPEC	clinical_collection	MDR_selected	hospital	high		BioProject: MDR ExPEC tertiary healthcare settings Uganda, E. coli focused
-PRJNA962904	ARCH_CDC	carriage_survey	ESBL_selected	mixed_community_hospital	high	resolved_from_pd_metadata	PD metadata: 370 Kenya records all stool; 343/370 (92.7%) blaCTX-M, 1 carbapenemase -> ESBL-selective culture
+PRJNA962904	ARCH_CDC	carriage_survey	ESBL_selected	mixed_community_hospital	high	methods_verified_published	Published methods: stool/rectal swabs screened on HardyCHROM ESBL and CRE selective chromogenic agar with Vitek2 confirmation. Sci Rep 2025 s41598-025-94750-3; CID PMC10321691; CID PMC10321688
 PRJNA971772	BARNARDS_surfaces	environmental	ESBL_carbapenemase_selected	hospital	high		BioProject: BARNARDS hospital surface colonisation, neonatal wards, six countries
 PRJNA981468	Kp_pathotype	comparative_genomics	MDR_selected	hospital	medium		BioProject: pathotype differentiation of Klebsiella with acquired drug resistance
 PRJNA985059	UG_Mulago	case_report	MDR_selected	hospital	high		BioProject: identical text to PRJNA985213, Mulago Referral Hospital Uganda
