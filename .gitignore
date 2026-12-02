@@ -11,3 +11,5 @@ asm/
 *.zip
 04_reads/fastq/
 04_reads/asm/
+__pycache__/
+wget-log

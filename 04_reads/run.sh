@@ -8,7 +8,7 @@ while IFS=$'\t' read -r RUN SAMPLE FTP LAYOUT; do
   rm -rf fastq/$RUN && mkdir -p fastq/$RUN
   OK=1
   for U in $(echo "$FTP" | tr ';' ' '); do
-    wget -q -c -t 3 -T 120 -P fastq/$RUN "https://${U#ftp://}" || OK=0
+    wget -q -c -t 5 -T 300 -P fastq/$RUN "https://${U#ftp://}" || OK=0
   done
   if [ $OK -eq 0 ]; then
     printf "%s\t%s\tDOWNLOAD_FAILED\t%s\n" "$RUN" "$SAMPLE" "$(date -Is)" >> logs/failed.tsv
@@ -21,10 +21,10 @@ while IFS=$'\t' read -r RUN SAMPLE FTP LAYOUT; do
 
   rm -rf asm/$RUN
   if [ -n "$R1" ] && [ -n "$R2" ]; then
-    shovill --R1 "$R1" --R2 "$R2" --outdir asm/$RUN --cpus 8 --ram 12 \
+    shovill --R1 "$R1" --R2 "$R2" --outdir asm/$RUN --cpus 8 --ram 6 \
             --force > logs/${RUN}.log 2>&1
   else
-    shovill --se "$SE" --outdir asm/$RUN --cpus 8 --ram 12 \
+    shovill --se "$SE" --outdir asm/$RUN --cpus 8 --ram 6 \
             --force > logs/${RUN}.log 2>&1
   fi
 
