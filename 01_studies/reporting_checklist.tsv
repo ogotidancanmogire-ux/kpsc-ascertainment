@@ -1,0 +1,54 @@
+study_group	n_genomes	n_bioprojects	countries	design	selection	design_pure	selection_pure	date_pct	source_pct	host_pct	esbl_pct	carb_pct	confidence	flag
+ARCH_CDC	358	1	Kenya	carriage_survey	ESBL_selected	100.0	100.0	100.0	100.0	100.0	99.4	0.6	high	methods_verified_published
+KE_poultry_onehealth	288	1	Kenya	one_health	MDR_selected	100.0	100.0	100.0	100.0	57.6	84.7	0.7	high	no_publication_found_searched
+CHAMPS_Ethiopia	248	1	Ethiopia	sepsis_cohort	unselected	100.0	100.0	100.0	100.0	100.0	92.7	1.6	high	methods_verified_published
+KE_neonatal_invasive	227	1	Kenya	sepsis_cohort	unselected	100.0	100.0	100.0	100.0	96.0	83.7	0.0	high	methods_verified_published
+global_convergence	195	1	Kenya|Uganda	curated_global_collection	MDR_selected	100.0	100.0	100.0	92.8	100.0	77.9	21.0	high	methods_verified_published
+MBIRA	192	2	Ethiopia|Tanzania	sepsis_cohort	unselected	100.0	100.0	100.0	100.0	100.0	92.2	0.0	high	methods_verified_published
+ET_referral_sepsis	168	1	Ethiopia	sepsis_cohort	ESBL_carbapenemase_selected	100.0	100.0	100.0	100.0	100.0	83.9	9.5	low	CONFLICTING_PUBLICATIONS_sensitivity
+UG_decade_surveillance	136	1	Uganda	routine_surveillance	MDR_selected	100.0	100.0	100.0	100.0	100.0	83.8	4.4	medium	publication_match_uncertain
+KE_newborn_transmission	132	1	Kenya	outbreak_transmission	MDR_selected	100.0	100.0	100.0	0.0	100.0	98.5	19.7	high	methods_verified_published
+TZ_BSI	118	1	Tanzania	sepsis_cohort	unselected	100.0	100.0	100.0	0.0	100.0	48.3	0.0	high	methods_verified_published
+KE_MDR_clinical	97	1	Kenya	clinical_collection	MDR_selected	100.0	100.0	100.0	100.0	100.0	78.4	4.1	high	no_publication_found_searched
+UG_tertiary_MDR	69	1	Uganda	clinical_collection	MDR_selected	100.0	100.0	100.0	100.0	100.0	68.1	4.3	high	
+TZ_SeqAfrica_RRH	60	1	Tanzania	routine_surveillance	unselected	100.0	100.0	100.0	60.0	100.0	51.7	0.0	high	no_publication_found_searched
+TZ_Mwanza_WHOBPP	49	1	Tanzania	routine_surveillance	unselected	100.0	100.0	100.0	100.0	100.0	100.0	0.0	high	
+KE_Klebsiella_AMR_virulence	41	1	Kenya	clinical_collection	unselected	100.0	100.0	100.0	100.0	100.0	68.3	2.4	medium	publication_found_no_stated_frame
+TZ_referral_MLST	28	1	Tanzania	clinical_collection	unclear	100.0	100.0	100.0	100.0	100.0	50.0	0.0	low	no_stated_selection
+unknown_carriage	27	1	Uganda	carriage_survey	ESBL_selected	100.0	100.0	100.0	100.0	77.8	92.6	0.0	medium	no_bioproject_description
+NeoOBS	17	2	Kenya|Uganda	sepsis_cohort	unselected	100.0	100.0	100.0	100.0	100.0	76.5	0.0	high	methods_verified_published
+TZ_paired_blood_faeces	16	1	Tanzania	outbreak_transmission	unselected	100.0	100.0	100.0	100.0	100.0	100.0	0.0	high	
+FQ_ESBL_children	16	1	Tanzania	clinical_collection	ESBL_and_FQ_selected	100.0	100.0	100.0	100.0	100.0	100.0	0.0	high	
+ET_Adama_CAP	16	1	Ethiopia	clinical_collection	unselected	100.0	100.0	100.0	100.0	100.0	100.0	6.2	high	
+TZ_healthy_colonisation	15	1	Tanzania	carriage_survey	MDR_selected	100.0	100.0	100.0	0.0	100.0	53.3	0.0	high	
+KE_WesternKenya_CK	14	14	Kenya	clinical_collection	MDR_selected	100.0	100.0	100.0	100.0	100.0	92.9	78.6	high	methods_verified_published_CORRECTED
+KE_Thika_carriage	10	1	Kenya	carriage_survey	ESBL_selected	100.0	100.0	100.0	0.0	100.0	90.0	0.0	high	
+KE_NairobiRiver_CRE	9	1	Kenya	environmental	carbapenem_selected	100.0	100.0	100.0	100.0	0.0	77.8	100.0	high	
+ZNZ_chicken	9	2	Tanzania	one_health	MDR_selected	100.0	100.0	100.0	100.0	0.0	55.6	0.0	high	
+UG_TZ_orthopaedic_carriage	9	1	Tanzania|Uganda	carriage_survey	ESBL_selected	100.0	100.0	100.0	100.0	100.0	100.0	0.0	high	CROSS_BORDER
+unknown_717739	7	1	Kenya	unknown	unclear	100.0	100.0	100.0	85.7	100.0	85.7	57.1	low	description_is_placeholder
+CAFESEA	6	1	Tanzania	capacity_building	unclear	100.0	100.0	100.0	100.0	100.0	83.3	0.0	low	
+UG_Mulago	6	2	Uganda	case_report	MDR_selected	100.0	100.0	100.0	50.0	100.0	66.7	0.0	high	
+TZ_NDM5	6	2	Tanzania	clinical_collection	carbapenem_selected	100.0	100.0	100.0	100.0	100.0	100.0	100.0	high	
+TZ_Mwanza_ESBL	5	1	Tanzania	clinical_collection	ESBL_selected	100.0	100.0	100.0	100.0	100.0	100.0	20.0	high	
+TZ_DSM_carriage	5	1	Tanzania	carriage_survey	MDR_selected	100.0	100.0	100.0	100.0	100.0	100.0	0.0	medium	publication_probable_not_confirmed
+ET_TASH_BSI	5	1	Ethiopia	sepsis_cohort	MDR_selected	100.0	100.0	100.0	100.0	100.0	100.0	0.0	medium	title_states_MDR
+SSI_gram_negative	5	1	Ethiopia	clinical_collection	unselected	100.0	100.0	100.0	100.0	100.0	100.0	0.0	low	
+TZ_experimental_evolution	4	1	Tanzania	experimental_evolution	not_applicable	100.0	100.0	75.0	100.0	100.0	100.0	0.0	high	EXCLUDE_not_circulating
+ProRIDE	2	1	Tanzania	clinical_collection	ESBL_selected	100.0	100.0	100.0	100.0	100.0	100.0	0.0	high	
+UG_carbapenem_resistant	2	1	Uganda	clinical_collection	carbapenem_selected	100.0	100.0	0.0	0.0	0.0	50.0	0.0	high	
+UG_environmental	2	1	Uganda	environmental	unselected	100.0	100.0	100.0	100.0	100.0	0.0	0.0	high	no_publication_found_searched
+TZ_travellers	2	1	Tanzania	carriage_survey	MDR_selected	100.0	100.0	100.0	100.0	100.0	0.0	0.0	high	SENSITIVITY_non_resident
+ONT_methods	2	1	Ethiopia	methods_development	unclear	100.0	100.0	100.0	0.0	100.0	100.0	0.0	low	
+RW_ruminants	2	1	Rwanda	one_health	unselected	100.0	100.0	100.0	0.0	100.0	100.0	0.0	high	
+BARNARDS_surfaces	1	1	Rwanda	environmental	ESBL_carbapenemase_selected	100.0	100.0	100.0	100.0	0.0	0.0	100.0	high	
+GenomeTrakr_Ohio	1	1	Kenya	routine_surveillance	unclear	100.0	100.0	100.0	100.0	0.0	100.0	100.0	high	EXCLUDE_geography
+KE_mcr8_case	1	1	Kenya	case_report	colistin_selected	100.0	100.0	100.0	0.0	100.0	0.0	0.0	high	
+Kp_pathotype	1	1	Uganda	comparative_genomics	MDR_selected	100.0	100.0	100.0	100.0	100.0	0.0	0.0	medium	
+KE_british_soldiers	1	1	Kenya	carriage_survey	unselected	100.0	100.0	100.0	0.0	100.0	0.0	0.0	high	SENSITIVITY_non_resident
+KE_carbapenem_nonsusceptible	1	1	Kenya	routine_surveillance	carbapenem_selected	100.0	100.0	100.0	0.0	100.0	100.0	100.0	high	
+ST147_CRISPR	1	1	Kenya	comparative_genomics	lineage_selected_ST147	100.0	100.0	100.0	100.0	100.0	100.0	100.0	high	
+TZ_quasipneumoniae_case	1	1	Tanzania	case_report	not_applicable	100.0	100.0	100.0	100.0	100.0	100.0	0.0	high	
+UG_ExPEC	1	1	Uganda	clinical_collection	MDR_selected	100.0	100.0	100.0	100.0	100.0	0.0	0.0	high	
+UG_salad	1	1	Uganda	food	not_applicable	100.0	100.0	100.0	100.0	0.0	0.0	0.0	high	
+ZNZ_plastic_litter	1	1	Tanzania	environmental	unselected	100.0	100.0	100.0	100.0	0.0	100.0	0.0	high	
