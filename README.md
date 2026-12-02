@@ -3,88 +3,80 @@
 **How do retrieval strategy and study sampling influence conclusions drawn
 from public East African *Klebsiella pneumoniae* species complex genomes?**
 
-Duncan Ogoti · supervisor Dr Gerald Mboowa
-
----
+Ogoti Duncan Mogire · supervisor Dr Gerald Mboowa
 
 ## The question
 
 Published analyses of public KpSC genomes from East Africa report lineage
 distributions, resistance prevalence and virulence profiles without accounting
 for how those genomes entered the archives. This study treats retrieval as an
-exposure and the surveillance estimate as the outcome: the same estimates are
-recomputed under eight pre-specified retrieval strategies, and the range each
-estimate takes is reported.
+exposure and the surveillance estimate as the outcome.
 
-It makes no claim about the true prevalence of anything in East African
-*Klebsiella* populations. Every figure is a property of deposited genomes under
-a stated retrieval strategy.
+It makes no claim about true prevalence in East African *Klebsiella*
+populations. Every figure is a property of deposited genomes under a stated
+retrieval strategy.
 
-## Headline result so far
+## Headline results
 
-**The dominant lineage depends on which archive you queried.**
+**1. No dominant lineage is identifiable.** Union dataset (n = 2,636):
+ST17 156 (5.92%, CI 5.05-6.89), ST39 153 (5.80%, 4.94-6.77), ST147 145
+(5.50%, 4.66-6.44). Three genomes separate first from second, eleven separate
+first from third, and the intervals overlap almost entirely. Claims naming a
+predominant East African lineage are not supported under any strategy.
 
-| Rank | S1 (ENA only, n=1,587) | S3 (union, n=2,636) |
-| --- | --- | --- |
-| 1 | ST39 | ST17 |
-| 2 | ST147 | ST39 |
-| 3 | ST1741 | ST147 |
-| 4 | ST17 | ST307 |
-| 5 | ST397 | ST14 |
+**2. Which lineage appears to lead depends on the archive.** ENA alone gives
+ST39, ST147, ST1741, ST17, ST397. Pathogen Detection alone gives ST17, ST307,
+ST39, ST3296, ST14. Two of five are shared.
 
-Two of five sequence types are replaced and none holds the same rank. Capsule
-locus ranking shifts the same way (KL104 6.5% to 4.1%). Prevalence estimates
-are more robust: ESBL carriage moves 88.1% to 84.6%, while carbapenemase
-carriage, virulence loci and species composition are stable.
+**3. Prevalences move less but still move.** ESBL carriage 88.09% (ENA) versus
+79.31% (Pathogen Detection). Aerobactin 0.50% versus 1.62% - a 3.2-fold
+difference in the marker that defines hypervirulence.
 
-## The dataset, as of 2 December 2026
+**4. Convergence spans 579-fold across three defensible definitions.**
+ESBL/carbapenemase plus any of *ybt*, *clb*, *iuc*, *rmp*: 43.97%. Plus *iuc*
+or *rmpADC* only: 0.38%. Carbapenemase plus *iuc* or *rmpADC*: 0.08%, two
+genomes. The 116-fold step comes from excluding yersiniabactin alone, present
+in 47% of genomes and not a hypervirulence marker.
+
+**5. Quality filters act on studies, not records.** Assembly availability
+(Kenya 91.7%, Rwanda 10.0%), QC thresholds (18 of 23 failures from one
+submitter), metadata completeness (19% of genomes but 30% of study groups).
+Each is presented as a quality criterion; each is a sampling decision.
+
+**6. Effective sample size is study count, not genome count.** The ESBL 95%
+interval is 32.99 points wide at 10 contributing studies, 20.17 at 20, 10.27
+at 30. The dominant ST is recovered in 12-17% of resamples up to 35 studies.
+
+**7. No between-country comparison is valid.** Of ten pairs, eight have no
+study sampling both. Tanzania-Uganda has arms of 5 and 4. Ethiopia-Tanzania
+rests on one study clonal at both sites (Tanzania 78% ST1741, Ethiopia 77%
+ST3296). Kenya-Uganda rests mainly on an MDR-selected global collection.
+
+**8. Provenance is undeterminable for 23% of the dataset.** 805 genomes sit in
+studies with no publication, contradictory publications, or no matchable
+paper. These are disproportionately surveillance-programme and
+capacity-building deposits - the records a reanalyst would default to treating
+as unselected.
+
+## The dataset, 2 December 2026
 
 | | |
 | --- | --- |
 | Records retrieved, deduplicated on BioSample | 3,510 |
-| With a deposited assembly | 2,636 |
+| With a deposited assembly, genotyped | 2,636 |
 | Raw reads only | 874 (866 ENA, 8 Pathogen Detection) |
-| Passing QC | 2,613 of 2,636 (23 failed) |
-| Contributing BioProjects | 85 |
+| Passing QC | 2,613 of 2,636 |
+| BioProjects | 85 |
 | Distinct study groups | 65 |
-| Resistance-selected before sequencing | 55.6% (provisional) |
+| Resistance-selected before sequencing | 56.0% |
+| Selection verified against published methods | 1,963 genomes (55.9%) |
 
 Countries: Kenya 1,478 · Tanzania 819 · Ethiopia 768 · Uganda 415 · Rwanda 30.
 Burundi, Somalia, South Sudan and DRC returned no records in either archive.
 
-Species (Kleborate, 2,636 genotyped): *K. pneumoniae* 2,363 ·
-*K. variicola* 204 · *K. quasipneumoniae* 69. Concordance with archive
-metadata is 100%, but the two are not independent: NCBI assigns taxonomy by
-ANI from the same assemblies.
-
-## Other findings
-
-**Neither archive is a superset of the other.** 1,928 isolates appear in both,
-525 only in ENA, 1,057 only in Pathogen Detection.
-
-**BioProject counts overstate independence by 25%.** 85 BioProjects resolve to
-65 study groups; one Western Kenyan study is split across 15 projects.
-
-**Most between-country comparisons are not identifiable.** Six study groups
-sampled more than one country, covering four of the ten possible country
-pairs. For the other six pairs there is no within-study contrast, so country
-and study cannot be separated.
-
-**Assembly availability differs by country and study design.** It ranges from
-Kenya 91.7% to Rwanda 10.0%, and from routine surveillance 98.8% to methods
-development 9.5%. Restricting to deposited assemblies moves Kenya from 42.1%
-of the dataset to 51.4%. This association does not by itself establish a
-missing-not-at-random mechanism.
-
-**QC failures concentrate within one contributor.** Of 23 failures, all
-breached contig count and 14 also N50; length and GC excluded none. Eighteen
-come from one submitter (13.7% of its 131 genomes against 0.2% of the rest).
-That contributor sampled particular countries and studies, so contributor and
-geography cannot be separated here.
-
-**Free-text fields fragment.** Country, isolation source and species each
-carry optional extra detail that splits categories under exact matching —
-nine raw species labels collapse to four real species.
+Species (Kleborate): *K. pneumoniae* 2,363 · *K. variicola* 204 ·
+*K. quasipneumoniae* 69. Concordance with archive metadata is 100%, but the
+two are not independent: NCBI assigns taxonomy by ANI from the same assemblies.
 
 ## Layout
 
@@ -92,20 +84,19 @@ nine raw species labels collapse to four real species.
     inventory.py      dedup on BioSample, derive year and source
     clean.py          country normalisation, KpSC species filter
     ncbi_check/       Pathogen Detection comparison, union, species
-    01_studies/       classifications, master tables, checkpoint
+    01_studies/       classifications, master tables, analyses, figure 2
     03_genomes/       assemblies, QC, Kleborate output
+    04_reads/         read download and assembly pipeline
     environment.yml   pinned genotyping environment
 
-Assemblies (14 GB), raw reads and the Pathogen Detection metadata release are
-gitignored. Every script that produced a table is committed.
+Assemblies, raw reads and the Pathogen Detection metadata release are
+gitignored. Every script that produced a table or figure is committed.
 
 ## Reproducing
 
     conda env create -f environment.yml -n kleb
     conda activate kleb
     amrfinder -u
-
-Fixed parameters:
 
 - ENA Portal API, `result=read_run`, `tax_tree(570)`, per-country `country=`
 - NCBI Pathogen Detection release `PDG000000012.2588` (181,572 records)
@@ -115,8 +106,8 @@ Fixed parameters:
 
 **Environment note.** Kleborate 3.2.4 requires `kaptive<3.2`: Kaptive 3.2
 renamed its `database` module to `db`, breaking the import. Kleborate also
-needs `minimap2`, which its conda recipe does not pull in. Both constraints
-are undocumented upstream.
+needs `minimap2`, which its conda recipe does not pull in. Neither constraint
+is documented upstream.
 
 Because the archives grow, the release ID and retrieval dates are the
 reproducibility anchor. A rerun will return a different dataset, which is one
@@ -124,10 +115,12 @@ of the points this study makes.
 
 ## Status
 
-Phase 0 and 1 complete; genotyping done (11h35m, one workstation, no HPC).
-S1 vs S3 checkpoint passed. Outstanding: verify culture-selection
-classifications against documented methods, assess feasibility of assembling
-the 874 read-only records, build strategies S2 and S4-S8, leave-one-study-out
-and study-level rarefaction.
+Objectives 1 to 3 have results. Genotyping complete (11h35m, one workstation,
+no HPC). Strategies S1, S2, S3, S7 and S8 built; S4 and S6 need fresh
+retrieval. Leave-one-study-out, study-level rarefaction, country-pair
+decomposition and the clonality screen are done. Figure 2 is drafted.
 
-Selection percentages are provisional pending methods verification.
+Outstanding: build S4 and S6; assemble the 874 read-only records and re-run
+the panel on the full 3,505; write to the submitting authors of the four
+largest unverifiable collections; remaining figures and the reporting
+checklist.
