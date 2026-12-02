@@ -25,12 +25,12 @@ PRJNA1274034	MBIRA	sepsis_cohort	unselected	hospital	high	methods_verified_publi
 PRJNA1285986	KE_Thika_carriage	carriage_survey	ESBL_selected	hospital	high		BioProject: GI carriage beta-lactamase producing Enterobacteriaceae children under five Thika Level 5
 PRJNA1307811	unknown_carriage	carriage_survey	ESBL_selected	unknown	medium	no_bioproject_description	PD genotypes: 27 records, 92.6% ESBL, rectal/stool -> ESBL-selective culture
 PRJNA1322377	MCR9_spread	comparative_genomics	colistin_selected	mixed	high		BioProject: MCR-9, silent spread of mcr-9
-PRJNA1329013	KE_poultry_onehealth	one_health	MDR_selected	farm	high		BioProject: poultry, farm workers, farm environments, Nairobi
+PRJNA1329013	KE_poultry_onehealth	one_health	MDR_selected	farm	high	no_publication_found_searched	BioProject: poultry, farm workers, farm environments, Nairobi
 PRJNA1348583	CAFESEA	capacity_building	unclear	mixed	low		BioProject: CAFE-SEA female scientist capacity building programme, no sampling detail
 PRJNA1354878	global_convergence	curated_global_collection	MDR_selected	hospital	high		BioProject: 1468 MDR clinical isolates, eight countries, convergence analysis
 PRJNA1369824	UG_cancer_bacteraemia	sepsis_cohort	unselected	hospital	high		BioProject: Gram-negatives from cancer patients with bacteraemia, Uganda Cancer Institute
 PRJNA1370689	ProRIDE	clinical_collection	ESBL_selected	hospital	high		BioProject: ESBL Enterobacterales collected as part of the ProRIDE trial
-PRJNA1396916	CHAMPS_Ethiopia	sepsis_cohort	unselected	hospital_neonatal	high		BioProject: CHAMPS Ethiopia, MITS and IBD surveillance, Hiwot Fana Hospital, Harar
+PRJNA1396916	CHAMPS_Ethiopia	sepsis_cohort	unselected	hospital_neonatal	high	methods_verified_published	Published methods: CHAMPS active mortality surveillance with minimally invasive tissue sampling and blood/CSF culture; hospital arm cultures neonates meeting WHO possible-SBI definition. No resistance criterion. Lancet Microbe 2024 10.1016/S2666-5247(23)00290-2 (PMC10849973); PMID 42015615
 PRJNA1405348	TZ_BSI	sepsis_cohort	unselected	hospital	medium		BioProject: Klebsiella Escherichia Salmonella from bloodstream infections Tanzania
 PRJNA1416422	ET_Adama_CAP	clinical_collection	unselected	hospital	high		BioProject: Klebsiella from community-acquired pneumonia, Adama Hospital Medical College
 PRJNA1426503	TZ_Mwanza_ESBL	clinical_collection	ESBL_selected	hospital	high		BioProject: ESBL Klebsiella hospitalised patients Bugando Medical Centre Mwanza 2021
