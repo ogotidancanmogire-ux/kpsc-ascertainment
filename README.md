@@ -58,6 +58,22 @@ paper. These are disproportionately surveillance-programme and
 capacity-building deposits - the records a reanalyst would default to treating
 as unselected.
 
+![Figure 2](01_studies/figure2.png)
+
+**Figure 2. Retrieval strategy changes what the archives appear to show.**
+Estimates computed on 2,636 assembly-available East African KpSC genomes,
+genotyped identically with Kleborate 3.2.4 and AMRFinderPlus 4.2.7 (database
+2026-10-29.1). **(a)** Prevalence of four genomic markers under five retrieval
+strategies, with exact binomial 95% confidence intervals; S1 (blue) is the
+conventional single-archive approach used as reference. S1 = ENA country-field
+query (n = 1,587); S2 = NCBI Pathogen Detection only (n = 1,049); S3 = union of
+both, deduplicated on BioSample (n = 2,636); S7 = S3 restricted to
+*K. pneumoniae sensu stricto* (n = 2,363); S8 = S3 restricted to records with
+collection date, host and isolation source all populated (n = 2,146).
+**(b)** The five most frequent sequence types under each strategy, ranked by
+count; a gap means the lineage fell outside the top five under that strategy.
+Strategies S4 and S6 are not shown; they require retrieval not yet performed.
+
 ## The dataset, 2 December 2026
 
 | | |
