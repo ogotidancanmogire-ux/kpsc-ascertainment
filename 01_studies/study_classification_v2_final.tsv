@@ -1,18 +1,18 @@
 bioproject	study_group	design	selection	setting	confidence	flag	evidence
 PRJEB26616	TZ_referral_MLST	clinical_collection	unclear	hospital	low	no_stated_selection	BioProject: molecular characterisation of Klebsiella, tertiary referral hospital Tanzania
-PRJEB33565	BARNARDS	sepsis_cohort	unselected	hospital_neonatal	high		BioProject: BARNARDS neonatal sepsis, 12 sites seven countries, includes carriage component
+PRJEB33565	BARNARDS	sepsis_cohort	unselected	hospital_neonatal	high	methods_verified_published	Published methods: blood culture for all neonates with clinically suspected sepsis; all revivable Klebsiella isolates sequenced, no resistance criterion. PLOS Med 2025 10.1371/journal.pmed.1004879 (PMC12810917); 10.1371/journal.pmed.1005077 (PMC13186336)
 PRJEB43637	UG_chimpanzee	one_health	ESBL_selected	wildlife	high		BioProject: ESBL producers in Ugandan chimpanzees, wild and sanctuary locations
 PRJEB47698	ONT_methods	methods_development	unclear	mixed	low		BioProject: AMR surveillance with long read assemblies and Oxford Nanopore
 PRJEB65607	TZ_ESBL_carriage_UTI	carriage_survey	ESBL_selected	community	high		BioProject: fecal carriage ESBL Enterobacterales among UTI patients rural Tanzania
 PRJEB71962	ET_TASH_BSI	sepsis_cohort	MDR_selected	hospital	medium	title_states_MDR	BioProject: MDR bloodstream infections Tikur Anbessa Specialized Hospital Ethiopia
-PRJEB73973	MBIRA	sepsis_cohort	unselected	hospital	high		BioProject: MBIRA Tanzania arm, 2020-22, Fleming Fund SeqAfrica
+PRJEB73973	MBIRA	sepsis_cohort	unselected	hospital	high	methods_verified_published	Published methods: blood culture for all neonates with clinically suspected sepsis; all revivable Klebsiella isolates sequenced, no resistance criterion. PLOS Med 2025 10.1371/journal.pmed.1004879 (PMC12810917); 10.1371/journal.pmed.1005077 (PMC13186336); Lancet Infect Dis 2023 10.1016/S1473-3099(23)00233-5 (PMC7617135), consecutive patients of all ages
 PRJEB78367	TZ_SeqAfrica_RRH	routine_surveillance	unselected	hospital	high		BioProject: Klebsiella from six regional referral hospitals Tanzania 2020-2021, Fleming Fund
 PRJNA1015582	UG_tertiary_MDR	clinical_collection	MDR_selected	hospital	high		BioProject: whole genome analysis of MDR Klebsiella, tertiary healthcare settings Uganda
 PRJNA1045648	TZ_NDM5	clinical_collection	carbapenem_selected	hospital	high		BioProject: blaNDM-5 Klebsiella Tanzania, BSI isolates
 PRJNA1045651	TZ_NDM5	clinical_collection	carbapenem_selected	hospital	high		BioProject: blaNDM-5 Klebsiella Tanzania, carbapenem resistance mechanisms
-PRJNA1077801	NeoOBS	sepsis_cohort	unselected	hospital_neonatal	high		BioProject: NeoOBS combination antibiotic regimens neonatal sepsis LMICs
+PRJNA1077801	NeoOBS	sepsis_cohort	unselected	hospital_neonatal	high	methods_verified_published	Published methods: blood culture for all neonates with clinically suspected sepsis; all revivable Klebsiella isolates sequenced, no resistance criterion. PLOS Med 2025 10.1371/journal.pmed.1004879 (PMC12810917); 10.1371/journal.pmed.1005077 (PMC13186336)
 PRJNA1078230	KE_MDR_clinical	clinical_collection	MDR_selected	hospital	high		BioProject: MDR Klebsiella clinical isolates Kenya, title only
-PRJNA1087366	NeoOBS	sepsis_cohort	unselected	hospital_neonatal	high		BioProject: NeoOBS assessment of three antibiotic combination regimens neonatal sepsis
+PRJNA1087366	NeoOBS	sepsis_cohort	unselected	hospital_neonatal	high	methods_verified_published	Published methods: blood culture for all neonates with clinically suspected sepsis; all revivable Klebsiella isolates sequenced, no resistance criterion. PLOS Med 2025 10.1371/journal.pmed.1004879 (PMC12810917); 10.1371/journal.pmed.1005077 (PMC13186336)
 PRJNA1117753	SSI_gram_negative	clinical_collection	unselected	hospital	low		BioProject: Gram negative bacteria isolated from surgical site infections
 PRJNA1122522	KE_NairobiRiver_CRE	environmental	carbapenem_selected	environment	high		BioProject: carbapenem resistant Enterobacterales Nairobi River and nearby anthropogenic zoonotic sources
 PRJNA1154671	TZ_quasipneumoniae_case	case_report	not_applicable	hospital	high		BioProject: K. quasipneumoniae from faeces of neonate with bloodstream infection, Tanzania fever study
@@ -20,8 +20,8 @@ PRJNA1195329	TZ_MNH_BSI	sepsis_cohort	unselected	hospital	high		BioProject: Kleb
 PRJNA1234855	UG_environmental	environmental	unselected	environment	high	corrected_from_source_field	PD genotypes: 38 records, 5.3% ESBL/carbapenemase, stool -> non-selective culture
 PRJNA1241466	TZ_Mwanza_WHOBPP	routine_surveillance	unselected	hospital	high		BioProject: WHO priority pathogens BSI UTI SSTI during and after NAP-AMR, Mwanza
 PRJNA1254181	TZ_paired_blood_faeces	outbreak_transmission	unselected	hospital_neonatal	high		BioProject: paired blood and faecal isolates same neonatal patients Dar es Salaam
-PRJNA1265413	KE_neonatal_invasive	sepsis_cohort	unselected	hospital_neonatal	high		BioProject: invasive infections in neonates, three public Kenyan hospitals, longitudinal at one
-PRJNA1274034	MBIRA	sepsis_cohort	unselected	hospital	high		BioProject: MBIRA bloodstream infections, all ages, sub-Saharan Africa, 820 isolates
+PRJNA1265413	KE_neonatal_invasive	sepsis_cohort	unselected	hospital_neonatal	high	methods_verified_published	Published methods: NeoBAC prospective surveillance of neonatal sepsis, 3 Kenyan hospitals 2020-23, plus long-term paediatric IBD surveillance; bacteraemia at admission, no resistance criterion. medRxiv 2025.10.30.25339129
+PRJNA1274034	MBIRA	sepsis_cohort	unselected	hospital	high	methods_verified_published	Published methods: blood culture for all neonates with clinically suspected sepsis; all revivable Klebsiella isolates sequenced, no resistance criterion. PLOS Med 2025 10.1371/journal.pmed.1004879 (PMC12810917); 10.1371/journal.pmed.1005077 (PMC13186336); Lancet Infect Dis 2023 10.1016/S1473-3099(23)00233-5 (PMC7617135), consecutive patients of all ages
 PRJNA1285986	KE_Thika_carriage	carriage_survey	ESBL_selected	hospital	high		BioProject: GI carriage beta-lactamase producing Enterobacteriaceae children under five Thika Level 5
 PRJNA1307811	unknown_carriage	carriage_survey	ESBL_selected	unknown	medium	no_bioproject_description	PD genotypes: 27 records, 92.6% ESBL, rectal/stool -> ESBL-selective culture
 PRJNA1322377	MCR9_spread	comparative_genomics	colistin_selected	mixed	high		BioProject: MCR-9, silent spread of mcr-9
@@ -55,23 +55,23 @@ PRJNA636771	KE_carbapenem_nonsusceptible	routine_surveillance	carbapenem_selecte
 PRJNA717739	unknown_717739	unknown	unclear	unknown	low	description_is_placeholder	BioProject description reads only Abstract of paper
 PRJNA719104	GenomeTrakr_Ohio	routine_surveillance	unclear	unknown	high	EXCLUDE_geography	BioProject: GenomeTrakr Ohio Animal Disease Diagnostic Laboratory
 PRJNA769286	ONT_methods	methods_development	MDR_selected	mixed	high		BioProject: sequencing the mobilome, low cost low infrastructure ONT surveillance
-PRJNA777842	KE_Klebsiella_AMR_virulence	clinical_collection	unclear	hospital	low	genotype_mid_band_68pct	BioProject: AMR and virulence characteristics of Klebsiella in Kenya
+PRJNA777842	KE_Klebsiella_AMR_virulence	clinical_collection	unselected	hospital	medium	publication_found_no_stated_frame	Publication: 89 isolates over 6 years from 5 Kenyan counties, 42% MDR. No sampling frame stated; 42% MDR inconsistent with MDR selection. Pathogens 2022 11:545 (PMC9144577)
 PRJNA787062	ET_referral_sepsis	sepsis_cohort	ESBL_carbapenemase_selected	hospital	high		BioProject: sepsis surveillance, four Ethiopian referral hospitals, ESBL AmpC carbapenemase focus
-PRJNA791700	KE_WesternKenya_CK	clinical_collection	unclear	hospital	low	single_strain_project	BioProject: strain CK1, genetic analysis of Klebsiella clinical isolates Western Kenya
-PRJNA791929	KE_WesternKenya_CK	clinical_collection	unclear	hospital	low	single_strain_project	BioProject: strain CK4, Western Kenya
-PRJNA791933	KE_WesternKenya_CK	clinical_collection	unclear	hospital	low	single_strain_project	BioProject: strain CK5, Western Kenya
-PRJNA791937	KE_WesternKenya_CK	clinical_collection	unclear	hospital	low	single_strain_project	BioProject: strain CK6, Western Kenya
-PRJNA791940	KE_WesternKenya_CK	clinical_collection	unclear	hospital	low	single_strain_project	BioProject: strain CK7, Western Kenya
-PRJNA791951	KE_WesternKenya_CK	clinical_collection	unclear	hospital	low	single_strain_project	BioProject: strain CK8, Western Kenya
-PRJNA791957	KE_WesternKenya_CK	clinical_collection	unclear	hospital	low	single_strain_project	BioProject: strain CK9, Western Kenya
-PRJNA791958	KE_WesternKenya_CK	clinical_collection	unclear	hospital	low	single_strain_project	BioProject: strain CK10, Western Kenya
-PRJNA792094	KE_WesternKenya_CK	clinical_collection	unclear	hospital	low	single_strain_project	BioProject: strain K11, Western Kenya
-PRJNA792103	KE_WesternKenya_CK	clinical_collection	unclear	hospital	low	single_strain_project	BioProject: strain K12, Western Kenya
-PRJNA792129	KE_WesternKenya_CK	clinical_collection	unclear	hospital	low	single_strain_project	BioProject: strain K13, Western Kenya
-PRJNA792139	KE_WesternKenya_CK	clinical_collection	unclear	hospital	low	single_strain_project	BioProject: strain K14, Western Kenya
-PRJNA792142	KE_WesternKenya_CK	clinical_collection	unclear	hospital	low	single_strain_project	BioProject: strain K15, Western Kenya
-PRJNA896788	KE_WesternKenya_CK	clinical_collection	unclear	hospital	low	single_strain_project	BioProject: strain CK2, Western Kenya
-PRJNA896856	KE_WesternKenya_CK	clinical_collection	unclear	hospital	low	single_strain_project	BioProject: strain CK3, Western Kenya
+PRJNA791700	KE_WesternKenya_CK	clinical_collection	MDR_selected	hospital	high	methods_verified_published_CORRECTED	Published methods: isolates showing broad spectrum antimicrobial resistance were selected for sequencing. Was 'unclear' in draft. PMC10866029
+PRJNA791929	KE_WesternKenya_CK	clinical_collection	MDR_selected	hospital	high	methods_verified_published_CORRECTED	Published methods: isolates showing broad spectrum antimicrobial resistance were selected for sequencing. Was 'unclear' in draft. PMC10866029
+PRJNA791933	KE_WesternKenya_CK	clinical_collection	MDR_selected	hospital	high	methods_verified_published_CORRECTED	Published methods: isolates showing broad spectrum antimicrobial resistance were selected for sequencing. Was 'unclear' in draft. PMC10866029
+PRJNA791937	KE_WesternKenya_CK	clinical_collection	MDR_selected	hospital	high	methods_verified_published_CORRECTED	Published methods: isolates showing broad spectrum antimicrobial resistance were selected for sequencing. Was 'unclear' in draft. PMC10866029
+PRJNA791940	KE_WesternKenya_CK	clinical_collection	MDR_selected	hospital	high	methods_verified_published_CORRECTED	Published methods: isolates showing broad spectrum antimicrobial resistance were selected for sequencing. Was 'unclear' in draft. PMC10866029
+PRJNA791951	KE_WesternKenya_CK	clinical_collection	MDR_selected	hospital	high	methods_verified_published_CORRECTED	Published methods: isolates showing broad spectrum antimicrobial resistance were selected for sequencing. Was 'unclear' in draft. PMC10866029
+PRJNA791957	KE_WesternKenya_CK	clinical_collection	MDR_selected	hospital	high	methods_verified_published_CORRECTED	Published methods: isolates showing broad spectrum antimicrobial resistance were selected for sequencing. Was 'unclear' in draft. PMC10866029
+PRJNA791958	KE_WesternKenya_CK	clinical_collection	MDR_selected	hospital	high	methods_verified_published_CORRECTED	Published methods: isolates showing broad spectrum antimicrobial resistance were selected for sequencing. Was 'unclear' in draft. PMC10866029
+PRJNA792094	KE_WesternKenya_CK	clinical_collection	MDR_selected	hospital	high	methods_verified_published_CORRECTED	Published methods: isolates showing broad spectrum antimicrobial resistance were selected for sequencing. Was 'unclear' in draft. PMC10866029
+PRJNA792103	KE_WesternKenya_CK	clinical_collection	MDR_selected	hospital	high	methods_verified_published_CORRECTED	Published methods: isolates showing broad spectrum antimicrobial resistance were selected for sequencing. Was 'unclear' in draft. PMC10866029
+PRJNA792129	KE_WesternKenya_CK	clinical_collection	MDR_selected	hospital	high	methods_verified_published_CORRECTED	Published methods: isolates showing broad spectrum antimicrobial resistance were selected for sequencing. Was 'unclear' in draft. PMC10866029
+PRJNA792139	KE_WesternKenya_CK	clinical_collection	MDR_selected	hospital	high	methods_verified_published_CORRECTED	Published methods: isolates showing broad spectrum antimicrobial resistance were selected for sequencing. Was 'unclear' in draft. PMC10866029
+PRJNA792142	KE_WesternKenya_CK	clinical_collection	MDR_selected	hospital	high	methods_verified_published_CORRECTED	Published methods: isolates showing broad spectrum antimicrobial resistance were selected for sequencing. Was 'unclear' in draft. PMC10866029
+PRJNA896788	KE_WesternKenya_CK	clinical_collection	MDR_selected	hospital	high	methods_verified_published_CORRECTED	Published methods: isolates showing broad spectrum antimicrobial resistance were selected for sequencing. Was 'unclear' in draft. PMC10866029
+PRJNA896856	KE_WesternKenya_CK	clinical_collection	MDR_selected	hospital	high	methods_verified_published_CORRECTED	Published methods: isolates showing broad spectrum antimicrobial resistance were selected for sequencing. Was 'unclear' in draft. PMC10866029
 PRJNA804332	KE_newborn_transmission	outbreak_transmission	MDR_selected	hospital_neonatal	high		BioProject: transmission analysis, newborn unit, Kenyan tertiary hospital, 160 isolates over 4 months
 PRJNA904789	KE_british_soldiers	carriage_survey	unselected	community	high	SENSITIVITY_non_resident	BioProject: K. variicola from British soldiers deployed to Kenya
 PRJNA911976	FQ_ESBL_children	clinical_collection	ESBL_and_FQ_selected	hospital	high		BioProject: fluoroquinolone-resistant ESBL-producing K. pneumoniae among children
