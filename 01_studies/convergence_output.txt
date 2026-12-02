@@ -1,0 +1,26 @@
+=== S3 (union) ===
+loose: ESBL/carb + any virulence  1159/ 2636   43.97%  (42.06-45.89)
+strict: carb + iuc or rmpADC         2/ 2636    0.08%  ( 0.01- 0.27)
+
+=== S1 (ENA only) ===
+loose                              702/ 1587   44.23%  (41.77-46.72)
+strict                               1/ 1587    0.06%  ( 0.00- 0.35)
+
+=== strict, by selection stratum ===
+ESBL_carbapenemase_selected          0/  169    0.00%  ( 0.00- 2.16)
+ESBL_selected                        0/  411    0.00%  ( 0.00- 0.89)
+MDR_selected                         1/  963    0.10%  ( 0.00- 0.58)
+unclear                              1/   97    1.03%  ( 0.03- 5.61)
+unselected                           0/  954    0.00%  ( 0.00- 0.39)
+
+=== strict, by country ===
+Ethiopia                             0/  518    0.00%  ( 0.00- 0.71)
+Kenya                                2/ 1355    0.15%  ( 0.02- 0.53)
+Tanzania                             0/  466    0.00%  ( 0.00- 0.79)
+Uganda                               0/  294    0.00%  ( 0.00- 1.25)
+
+--- components ---
+carbapenemase                      141/ 2636    5.35%  ( 4.52- 6.28)
+aerobactin iuc                      25/ 2636    0.95%  ( 0.61- 1.40)
+rmpADC                              19/ 2636    0.72%  ( 0.43- 1.12)
+ybt                               1244/ 2636   47.19%  (45.27-49.12)
