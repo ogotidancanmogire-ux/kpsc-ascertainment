@@ -13,3 +13,4 @@ asm/
 04_reads/asm/
 __pycache__/
 wget-log
+ncbi_check/logs/chunk_*

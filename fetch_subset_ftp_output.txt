@@ -1,0 +1,39 @@
+fetching FASTQ paths for 36 study accessions covering 133 runs
+  [ 1/36] PRJEB33565     ok
+  [ 2/36] PRJEB36565     ok
+  [ 3/36] PRJEB43637     ok
+  [ 4/36] PRJEB47698     ok
+  [ 5/36] PRJEB65607     ok
+  [ 6/36] PRJEB71962     ok
+  [ 7/36] PRJEB73973     ok
+  [ 8/36] PRJEB78367     ok
+  [ 9/36] PRJNA1117753   ok
+  [10/36] PRJNA1122522   ok
+  [11/36] PRJNA1234855   ok
+  [12/36] PRJNA1254181   ok
+  [13/36] PRJNA1265413   ok
+  [14/36] PRJNA1274034   ok
+  [15/36] PRJNA1322377   ok
+  [16/36] PRJNA1329013   ok
+  [17/36] PRJNA1369824   ok
+  [18/36] PRJNA1392631   ok
+  [19/36] PRJNA1396916   ok
+  [20/36] PRJNA1426503   ok
+  [21/36] PRJNA1435017   ok
+  [22/36] PRJNA1549350   ok
+  [23/36] PRJNA233696    ok
+  [24/36] PRJNA233724    ok
+  [25/36] PRJNA503964    ok
+  [26/36] PRJNA549322    ok
+  [27/36] PRJNA555206    ok
+  [28/36] PRJNA596383    ok
+  [29/36] PRJNA600386    ok
+  [30/36] PRJNA791957    ok
+  [31/36] PRJNA804332    ok
+  [32/36] PRJNA874344    ok
+  [33/36] PRJNA915250    ok
+  [34/36] PRJNA951629    ok
+  [35/36] PRJNA962904    ok
+  [36/36] PRJNA992249    ok
+
+runs with a FASTQ path: 133 of 133

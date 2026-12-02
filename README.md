@@ -31,6 +31,43 @@ property rather than a neutral quality criterion. Nothing here establishes
 what the read-only records would show if assembled, and no result should be
 read as a statement about them.
 
+### The read-only records are not a random slice
+
+The 874 read-only BioSamples correspond to 1,006 sequencing runs, and they
+are concentrated rather than spread. Counts by country and study design
+(`subset_strata.tsv`):
+
+| Design | ET | KE | RW | TZ | UG |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| sepsis_cohort | 299 | 79 | 27 | 74 | 33 |
+| carriage_survey | 0 | 23 | 0 | 252 | 3 |
+| environmental | 0 | 3 | 0 | 3 | 80 |
+| capacity_building | 0 | 19 | 0 | 0 | 0 |
+| outbreak_transmission | 0 | 6 | 0 | 20 | 0 |
+| methods_development | 16 | 0 | 2 | 0 | 0 |
+| clinical_collection | 13 | 1 | 0 | 6 | 0 |
+| routine_surveillance | 0 | 1 | 0 | 14 | 0 |
+| one_health | 0 | 5 | 0 | 0 | 5 |
+| comparative_genomics | 2 | 0 | 0 | 0 | 0 |
+| case_report | 0 | 2 | 0 | 0 | 0 |
+| unknown | 0 | 0 | 4 | 6 | 8 |
+
+Ethiopian sepsis cohorts and Tanzanian carriage surveys dominate, and
+Uganda's environmental records barely exist elsewhere. So the assembly
+boundary is not noise: it removes particular kinds of study from particular
+countries.
+
+### Planned subset test
+
+Rather than infer feasibility from one network path, a sample stratified by
+country and design is drawn from the 1,006 runs — a fixed number per
+non-empty stratum rather than proportionally, so that every stratum carries
+a denominator (`subset_design.py`, `fetch_subset_ftp.py`). Download
+failures, assembly failures and unattempted records are logged separately
+and reported per stratum. At six runs per stratum the sample is 133 runs,
+94.9 Gbp and 54.2 GB of FASTQ. No claim is made beyond the sampled records,
+and no claim at all about research settings other than the one measured.
+
 ## Headline results
 
 **1. No dominant lineage is identifiable.** Union dataset (n = 2,636):
@@ -364,10 +401,12 @@ Outstanding:
   of the papers behind the 65 study groups. Manual; not automatable.
 - **The 874 read-only records.** Assembly is blocked by transfer throughput,
   not by compute. Whole-file requests to ENA run at roughly 1 KB/s from this
-  network while ranged requests run at 1.4 MB/s, which points to an inspection
-  layer between the client and EBI rather than bandwidth. Options are HPC or a
-  different network, a range-splitting downloader, or reporting assembly
-  availability as the finding it already is.
+  network while ranged requests to the same files run at 1.4 MB/s, and 70
+  assemblies from NCBI downloaded in 79 seconds — so the constraint is
+  specific to EBI's whole-file endpoint on this path, not to bandwidth and
+  not to the archives. The stratified subset test above is the next step; a
+  range-splitting downloader is being tested first, since it would make the
+  full sample an overnight job.
 - Write to the submitting authors of the four largest collections whose
   selection criteria are not determinable from the public record:
   KE_poultry_onehealth (288), UG_decade_surveillance (136), KE_MDR_clinical
