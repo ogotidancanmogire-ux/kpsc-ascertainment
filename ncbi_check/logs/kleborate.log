@@ -1,0 +1,139 @@
+strain	species	N50	ST	virulence_score	resistance_score	num_resistance_classes	num_resistance_genes
+Assembly s6_asm/GCA_000703465.1_ASM70346v1_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_000703465.1_ASM70346v1_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_000703485.1_ASM70348v1_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_000703485.1_ASM70348v1_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_009905335.1_ASM990533v1_genomic.fna failed in check is_kp_complex.
+GCA_009905335.1_ASM990533v1_genomic	Klebsiella grimontii	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_024473625.1_PDT001370503.1_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_024473625.1_PDT001370503.1_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_024473985.1_PDT001370473.1_genomic.fna failed in check is_kp_complex.
+GCA_024473985.1_PDT001370473.1_genomic	Klebsiella oxytoca	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_024480565.1_PDT001370345.1_genomic.fna failed in check is_kp_complex.
+GCA_024480565.1_PDT001370345.1_genomic	Klebsiella oxytoca	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_025308935.1_ASM2530893v1_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_025308935.1_ASM2530893v1_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_025308955.1_ASM2530895v1_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_025308955.1_ASM2530895v1_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_030506015.1_ASM3050601v1_genomic.fna failed in check is_kp_complex.
+GCA_030506015.1_ASM3050601v1_genomic	Klebsiella oxytoca	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_030506035.1_ASM3050603v1_genomic.fna failed in check is_kp_complex.
+GCA_030506035.1_ASM3050603v1_genomic	Klebsiella oxytoca	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_030518375.2_ASM3051837v2_genomic.fna failed in check is_kp_complex.
+GCA_030518375.2_ASM3051837v2_genomic	Klebsiella oxytoca	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_030544885.1_ASM3054488v1_genomic.fna failed in check is_kp_complex.
+GCA_030544885.1_ASM3054488v1_genomic	Klebsiella oxytoca	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_030717445.1_ASM3071744v1_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_030717445.1_ASM3071744v1_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_030717465.1_ASM3071746v1_genomic.fna failed in check is_kp_complex.
+GCA_030717465.1_ASM3071746v1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_049872665.1_PDT002727824.1_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_049872665.1_PDT002727824.1_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_049878395.1_PDT002727491.1_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_049878395.1_PDT002727491.1_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_053950555.1_PDT003023729.1_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_053950555.1_PDT003023729.1_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_054056995.1_PDT003023446.2_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_054056995.1_PDT003023446.2_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_054060615.1_PDT003023563.2_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_054060615.1_PDT003023563.2_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_054545065.1_PDT003055943.1_genomic.fna failed in check is_kp_complex.
+GCA_054545065.1_PDT003055943.1_genomic	Klebsiella oxytoca	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_054545255.1_PDT003055932.1_genomic.fna failed in check is_kp_complex.
+GCA_054545255.1_PDT003055932.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_054545755.1_PDT003055902.1_genomic.fna failed in check is_kp_complex.
+GCA_054545755.1_PDT003055902.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_054546015.1_PDT003055886.1_genomic.fna failed in check is_kp_complex.
+GCA_054546015.1_PDT003055886.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_054546355.1_PDT003055864.1_genomic.fna failed in check is_kp_complex.
+GCA_054546355.1_PDT003055864.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_054546695.2_PDT003055842.3_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_054546695.2_PDT003055842.3_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_054546915.1_PDT003055828.1_genomic.fna failed in check is_kp_complex.
+GCA_054546915.1_PDT003055828.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_054546935.1_PDT003055827.1_genomic.fna failed in check is_kp_complex.
+GCA_054546935.1_PDT003055827.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_054546955.2_PDT003055826.3_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_054546955.2_PDT003055826.3_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_054546995.2_PDT003055824.3_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_054546995.2_PDT003055824.3_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_054547715.1_PDT003055772.1_genomic.fna failed in check is_kp_complex.
+GCA_054547715.1_PDT003055772.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_054548135.1_PDT003055746.1_genomic.fna failed in check is_kp_complex.
+GCA_054548135.1_PDT003055746.1_genomic	Klebsiella oxytoca	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_054549195.1_PDT003055688.1_genomic.fna failed in check is_kp_complex.
+GCA_054549195.1_PDT003055688.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_054549235.1_PDT003055685.1_genomic.fna failed in check is_kp_complex.
+GCA_054549235.1_PDT003055685.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_054549395.1_PDT003055674.1_genomic.fna failed in check is_kp_complex.
+GCA_054549395.1_PDT003055674.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_054549735.1_PDT003055654.1_genomic.fna failed in check is_kp_complex.
+GCA_054549735.1_PDT003055654.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_054549875.1_PDT003055645.1_genomic.fna failed in check is_kp_complex.
+GCA_054549875.1_PDT003055645.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_054550035.1_PDT003055634.1_genomic.fna failed in check is_kp_complex.
+GCA_054550035.1_PDT003055634.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_054801775.1_PDT003055841.1_genomic.fna failed in check is_kp_complex.
+GCA_054801775.1_PDT003055841.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_058364975.1_PDT002779822.1_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_058364975.1_PDT002779822.1_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_058364995.1_PDT002779821.1_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_058364995.1_PDT002779821.1_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_058900965.1_PDT003055847.1_genomic.fna failed in check is_kp_complex.
+GCA_058900965.1_PDT003055847.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_058901005.1_PDT003055805.1_genomic.fna failed in check is_kp_complex.
+GCA_058901005.1_PDT003055805.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_902807095.1_PBIO727_genomic.fna failed in check is_kp_complex.
+GCA_902807095.1_PBIO727_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_902807145.1_PBIO708_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_902807145.1_PBIO708_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_902807185.1_PBIO713_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_902807185.1_PBIO713_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_902807195.1_PBIO703_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_902807195.1_PBIO703_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_964001965.1_FF02_3825.1_genomic.fna failed in check is_kp_complex.
+GCA_964001965.1_FF02_3825.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_964002035.1_FF02_5221.1_genomic.fna failed in check is_kp_complex.
+GCA_964002035.1_FF02_5221.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_964002355.1_FF02_5807.1_genomic.fna failed in check is_kp_complex.
+GCA_964002355.1_FF02_5807.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_964002665.1_FF02_1872.1_genomic.fna failed in check is_kp_complex.
+GCA_964002665.1_FF02_1872.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_964002795.1_FF02_1647.1_genomic.fna failed in check is_kp_complex.
+GCA_964002795.1_FF02_1647.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_964002985.1_FF02_1743.1_genomic.fna failed in check is_kp_complex.
+GCA_964002985.1_FF02_1743.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_964003675.1_FF02_3870.1_genomic.fna failed in check is_kp_complex.
+GCA_964003675.1_FF02_3870.1_genomic	Klebsiella oxytoca	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_964004025.1_FF02_3573.1_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_964004025.1_FF02_3573.1_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_964004355.1_FF02_2686.1_genomic.fna failed in check is_kp_complex.
+GCA_964004355.1_FF02_2686.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_964004865.1_FF02_2697.1_genomic.fna failed in check is_kp_complex.
+GCA_964004865.1_FF02_2697.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_964005525.1_FF02_5262.1_genomic.fna failed in check is_kp_complex.
+GCA_964005525.1_FF02_5262.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+GCA_964009385.1_FFKC_003KP.1_genomic	Klebsiella variicola subsp. variicola	189756	ST2645	0	0	0	0
+Assembly s6_asm/GCA_964207135.1_FFZB_125.1_genomic.fna failed in check is_kp_complex.
+GCA_964207135.1_FFZB_125.1_genomic	Klebsiella oxytoca	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_964207155.1_FFZB_195.1_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_964207155.1_FFZB_195.1_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_964207165.1_FFZB_183-B.2_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_964207165.1_FFZB_183-B.2_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_964207175.1_FFMG_1326-6-21.2_genomic.fna failed in check is_kp_complex.
+GCA_964207175.1_FFMG_1326-6-21.2_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_964207205.1_FFDD_1141.1_genomic.fna failed in check is_kp_complex.
+GCA_964207205.1_FFDD_1141.1_genomic	Klebsiella oxytoca	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_964207235.1_FFMG_1053-12-21.2_genomic.fna failed in check is_kp_complex.
+GCA_964207235.1_FFMG_1053-12-21.2_genomic	Klebsiella oxytoca	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_964207295.1_FFSG_66-A-Q20.1_genomic.fna failed in check is_kp_complex.
+GCA_964207295.1_FFSG_66-A-Q20.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_964207385.1_FFDD_390A.1_genomic.fna failed in check is_kp_complex.
+Assembly s6_asm/GCA_964207385.1_FFDD_390A.1_genomic.fna does not match any specified species. Skipping to next assembly.
+Assembly s6_asm/GCA_964207445.1_FFDD_3748.1_genomic.fna failed in check is_kp_complex.
+GCA_964207445.1_FFDD_3748.1_genomic	Klebsiella oxytoca	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+Assembly s6_asm/GCA_964207475.1_FFMG_2228-3-21.2_genomic.fna failed in check is_kp_complex.
+GCA_964207475.1_FFMG_2228-3-21.2_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
+GCA_964207715.1_FFMG_697-3-21-ME.2_genomic	Klebsiella variicola subsp. variicola	93652	ST2738-4LV	0	0	0	0
+Assembly s6_asm/GCA_964207735.1_FFDD_533336-L504.1_genomic.fna failed in check is_kp_complex.
+GCA_964207735.1_FFDD_533336-L504.1_genomic	Klebsiella michiganensis	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested	Not Tested
