@@ -13,29 +13,41 @@ m["selection"] = m.selection.fillna("unclear")
 m["country"] = m.country.fillna("unknown")
 
 fig = plt.figure(figsize=(7.2, 6.0))
-gs = fig.add_gridspec(3, 1, height_ratios=[0.85, 1.05, 1.0], hspace=0.85)
+gs = fig.add_gridspec(3, 1, height_ratios=[1.0, 1.05, 1.0], hspace=0.85)
 
 # ---- a. convergence definitions --------------------------------------
+# master_table_v4 carries only `conv` (the narrowest definition), so the
+# three published readings are computed here from their components.
 axa = fig.add_subplot(gs[0])
-defs = [c for c in ["conv_A", "conv_B", "conv_C", "conv"]
-        if c in m.columns]
+for c in ["esbl", "carb", "ybt", "clb", "iuc", "rmp"]:
+    m[c] = m[c].fillna(0).astype(float).astype(bool)
+DEFS = [
+    ("D1  ESBL/carb + ybt/clb/iuc/rmp",
+     (m.esbl | m.carb) & (m.ybt | m.clb | m.iuc | m.rmp)),
+    ("D2  ESBL/carb + iuc/rmpADC",
+     (m.esbl | m.carb) & (m.iuc | m.rmp)),
+    ("D3  carbapenemase + iuc/rmpADC",
+     m.carb & (m.iuc | m.rmp)),
+]
+n = len(m)
 rows = []
-for c in defs:
-    n = len(m)
-    k = int(m[c].fillna(0).astype(float).sum())
+for lab, mask in DEFS:
+    k = int(mask.sum())
     lo, hi = ci(k, n)
-    rows.append((c, 100.0 * k / n, lo, hi, k))
+    rows.append((lab, 100.0 * k / n, lo, hi, k))
 r = pd.DataFrame(rows, columns=["d", "pct", "lo", "hi", "k"])
-r = r.sort_values("pct")
-forest(axa, ["%s (k=%d)" % (d, k) for d, k in zip(r.d, r.k)],
+forest(axa, ["%s  (k=%d)" % (d, k) for d, k in zip(r.d, r.k)],
        r.pct.values, r.lo.values, r.hi.values,
        colors=[FOCAL] * len(r), xlabel="% of genomes convergent")
-axa.set_xscale("symlog", linthresh=0.05)
-axa.set_xlim(0, 100)
-axa.set_title("a  Convergence prevalence under competing definitions")
-if len(r) > 1 and r.pct.min() > 0:
-    print("convergence spans %.3f%% to %.2f%% (%.0f-fold)"
-          % (r.pct.min(), r.pct.max(), r.pct.max() / r.pct.min()))
+axa.set_xscale("log")
+axa.set_xlim(0.03, 100)
+axa.tick_params(axis="y", labelsize=6.5)
+axa.set_title("a  Convergence under three published definitions, "
+              "same %d genomes" % n)
+print("convergence: " + "; ".join("%s k=%d (%.3f%%)"
+      % (d.split()[0], k, p) for d, k, p in zip(r.d, r.k, r.pct)))
+if r.k.iloc[0] and r.k.iloc[-1]:
+    print("span D1/D3: %.0f-fold" % (r.k.iloc[0] / r.k.iloc[-1]))
 
 # ---- b. selection composition by country -----------------------------
 axb = fig.add_subplot(gs[1])

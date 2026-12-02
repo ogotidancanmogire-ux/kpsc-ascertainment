@@ -16,6 +16,21 @@ It makes no claim about true prevalence in East African *Klebsiella*
 populations. Every figure is a property of deposited genomes under a stated
 retrieval strategy.
 
+## Scope of the genomic findings
+
+Every genomic result below is computed on the **assembly-available subset**:
+the 2,636 of 3,510 retrieved records that carry a deposited or
+archive-generated assembly. This is treated as an explicitly defined
+retrieval strategy in its own right, not as a complete corpus.
+
+The remaining 874 records are deposited as reads only and have not been
+assembled. **The effect of including them is unresolved.** Assembly
+availability is reported separately, as results 5 and 13, because it is
+itself structured by country and by depositor and is therefore a sampling
+property rather than a neutral quality criterion. Nothing here establishes
+what the read-only records would show if assembled, and no result should be
+read as a statement about them.
+
 ## Headline results
 
 **1. No dominant lineage is identifiable.** Union dataset (n = 2,636):
@@ -32,11 +47,18 @@ ST39, ST3296, ST14. Two of five are shared.
 79.31% (Pathogen Detection). Aerobactin 0.50% versus 1.62% — a 3.2-fold
 difference in the marker that defines hypervirulence.
 
-**4. Convergence spans 579-fold across three defensible definitions.**
-ESBL/carbapenemase plus any of *ybt*, *clb*, *iuc*, *rmp*: 43.97%. Plus *iuc*
-or *rmpADC* only: 0.38%. Carbapenemase plus *iuc* or *rmpADC*: 0.08%, two
-genomes. The 116-fold step comes from excluding yersiniabactin alone, present
-in 47% of genomes and not a hypervirulence marker.
+**4. Convergence spans three orders of magnitude across three defensible
+definitions of the same genomes.** On a shared denominator of 2,636
+assembly-available genomes: D1, ESBL or carbapenemase plus any of *ybt*,
+*clb*, *iuc*, *rmp* — 43.97%; D2, ESBL or carbapenemase plus *iuc* or
+*rmpADC* — 0.38%; D3, carbapenemase plus *iuc* or *rmpADC* — 0.08%, two
+genomes. Component prevalences on the same denominator: ESBL 2,230 (84.60%),
+carbapenemase 141 (5.35%), *ybt* 1,244 (47.19%), *clb* 5 (0.19%), *iuc* 25
+(0.95%), *rmpADC* 19 (0.72%). The step from D1 to D2 comes from excluding
+yersiniabactin, carried by 47% of genomes and not a hypervirulence marker on
+its own. These are three published readings of one dataset, not three
+estimates of one quantity; no definition is canonical, and a paper citing any
+one of them is reporting its own definition as much as its data.
 
 **5. Quality filters act on studies, not records.** Assembly availability
 (Kenya 91.7%, Rwanda 10.0%), QC thresholds (all 23 failures are
@@ -70,15 +92,22 @@ regional carbapenemase estimate is a statement about who deposited.
 contrast is not identifiable.** Cramer's V = 0.661 (χ² = 10,377, df = 126).
 94.6% of carriage-survey genomes are ESBL-selected; 82.3% of sepsis-cohort
 genomes are unselected. A Fisher test of ESBL between the two designs gives
-OR = 0.18, p = 1.1e-13 — but that is the screening protocol, not the design.
+OR = 0.18, p = 1.1e-13, but that difference cannot be attributed to design
+rather than to screening, because the two are not separable here. This is a
+limit on what these data can measure. It is not evidence that carriage and
+invasive isolates do not differ biologically — a question this corpus cannot
+address either way.
 
 **11. Conditioning on everything the public record discloses removes none of
 the disagreement between studies.** Within the five unscreened neonatal and
 paediatric sepsis cohorts (n = 802, identical design and identical selection),
 ESBL ranges 48.3% (TZ_BSI) to 92.7% (CHAMPS_Ethiopia); χ² = 130.4, df = 4,
 p = 3.15e-27. Leave-one-study-out over the full corpus yields three different
-rank-1 sequence types across 54 leave-outs. Better reporting of design and
-selection would not fix this.
+rank-1 sequence types across 54 leave-outs. Design and selection as recorded
+therefore do not account for the spread, so better reporting of those two
+variables would not resolve it. What does account for it is not established
+here: unmeasured study-level factors, genuine epidemiological differences
+between the settings, or both remain compatible with these data.
 
 **12. A name-based retrieval discards 48 confirmed complex members, and the
 union recovers 46 of them.** ENA holds 179 East African *Klebsiella* records
@@ -163,8 +192,10 @@ not a finding. **(c)** Design × selection composition, each row scaled to that
 design's genomes. The near-block structure is the problem: 94.6% of
 carriage-survey genomes are ESBL-selected and 82.3% of sepsis-cohort genomes
 are unselected, so the two variables cannot be separated (Cramer's V = 0.661,
-χ² = 10,377, df = 126). Any reported carriage-versus-invasive difference in
-these data is the screening protocol.
+χ² = 10,377, df = 126). A carriage-versus-invasive difference measured in
+these data cannot be attributed to design rather than to screening; whether
+such a difference exists biologically is a question this corpus cannot
+address.
 
 ![Figure 4](01_studies/figure4.png)
 
@@ -172,9 +203,10 @@ these data is the screening protocol.
 studies still disagreeing.** **(a)** Five neonatal and paediatric sepsis
 cohorts, all unscreened, all the same design: ESBL ranges 48.3% to 92.7%
 (n = 802; χ² = 130.4, df = 4, p = 3.15e-27). Exact binomial intervals; the
-dashed line is the pooled estimate, which describes none of them. Better
-reporting of design and selection cannot close this gap, because design and
-selection are already held fixed. **(b)** Leave-one-study-out over the full
+dashed line is the pooled estimate, which describes none of them. Design and
+selection are held fixed here, so better reporting of those two variables
+would not close the gap; the figure establishes that the variation exists,
+not what causes it. **(b)** Leave-one-study-out over the full
 corpus: each point is one study group removed, coloured by which sequence type
 then ranks first. Three different lineages take first place across 54
 leave-outs — the identity of the region's leading clone is decided by which

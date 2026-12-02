@@ -1,0 +1,23 @@
+Denominator: 2636 assembly-available union genomes
+
+Components
+  esbl   k= 2230   84.60%  (CI 83.16-85.96)
+  carb   k=  141    5.35%  (CI 4.52-6.28)
+  ybt    k= 1244   47.19%  (CI 45.27-49.12)
+  clb    k=    5    0.19%  (CI 0.06-0.44)
+  iuc    k=   25    0.95%  (CI 0.61-1.40)
+  rmp    k=   19    0.72%  (CI 0.43-1.12)
+
+Convergence definitions
+  D1  k= 1159 / 2636 = 43.968%  (CI 42.062-45.888)
+      (ESBL or carbapenemase) and any of ybt, clb, iuc, rmp
+  D2  k=   10 / 2636 =  0.379%  (CI 0.182-0.697)
+      (ESBL or carbapenemase) and (iuc or rmpADC)
+  D3  k=    2 / 2636 =  0.076%  (CI 0.009-0.274)
+      carbapenemase and (iuc or rmpADC)
+
+Span D1/D3: 580-fold
+Span D1/D2: 116-fold  (the step from dropping ybt and clb)
+
+These are three published readings of the same genomes, not
+three estimates of one quantity. No definition is canonical.
