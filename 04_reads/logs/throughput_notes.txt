@@ -1,0 +1,7 @@
+ENA throughput, 2026-12-02 evening (ftp.sra.ebi.ac.uk, SRR29773166_1):
+  aria2c -x4 -s4 -k5M, 22:00-22:53: 298 MB / 53m06s = 94 KB/s, incomplete
+  aria2c -x4 -s4 -k5M, 23:14 (verbose): 17 KiB/s avg, aborted on timeout
+  cf. single 20 MB ranged curl = 1.4 MB/s; plain wget whole-file = 1 KB/s
+  Throughput is variable (17-94 KB/s), not a fixed rate.
+  aria2c resumes on restart, so a multi-day run can be interrupted safely.
+  Implication: 54.2 GB at 50 KB/s = ~12 days; PER_STRATUM=2 (~20 GB) = ~4.5 days.
