@@ -1,0 +1,6 @@
+strategy	n	studies	ESBL_%	carb_%	ybt_%	iuc_%	conv_%	top_ST
+S1 ENA only	1587	25	88.09	4.66	45.87	0.5	0.06	ST39
+S2 PD only	1049	32	79.31	6.39	49.19	1.62	0.1	ST17
+S3 union	2636	53	84.6	5.35	47.19	0.95	0.08	ST17
+S7 K. pneumoniae only	2363	51	85.61	5.92	52.56	1.06	0.08	ST17
+S8 complete metadata	2146	37	85.93	4.47	47.81	0.98	0.09	ST17
