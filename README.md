@@ -79,15 +79,20 @@ p = 3.15e-27. Leave-one-study-out over the full corpus yields three different
 rank-1 sequence types across 54 leave-outs. Better reporting of design and
 selection would not fix this.
 
-**12. The archive's species label is wrong often enough to change the corpus.**
-ENA holds 179 East African *Klebsiella* records whose submitted name falls
-outside the complex, 120 of them *K. oxytoca*. Forty-six of those *oxytoca*
-records entered this corpus through the Pathogen Detection route and were
-genotyped: Kleborate calls **all 46** *K. variicola*, a complex member. A
-study that assembles its corpus by filtering ENA on the species name — the
-conventional approach, and this study's S1 — drops them without trace. The
-label is submitter-supplied and is not revisited when the genome says
-otherwise.
+**12. A name-based retrieval discards 48 confirmed complex members, and the
+union recovers 46 of them.** ENA holds 179 East African *Klebsiella* records
+whose submitted species name falls outside the complex — 120 *K. oxytoca*, 36
+*K. michiganensis*, the rest scattered. Genotyping all 116 of those that have a
+deposited assembly gives 48 genuine KpSC, 45 genuinely outside the complex and
+23 that Kleborate cannot place at all. S1, an ENA query filtered on the species
+name, drops all 48; S3, the union with Pathogen Detection, recovers 46 because
+NCBI assigns taxonomy by ANI rather than accepting the submitted string. The
+remaining 64 records have no assembly in either archive, so no one can check
+them — and among records that no archive had already corrected, the
+misannotation rate is 2 of 70, 2.9% (CI 0.3–9.9), which puts about two more
+complex members in that uncheckable set. The effect is modest in count and
+exact in kind: the archive you query decides which organisms you are looking at
+before any analysis begins.
 
 ## Figures
 
@@ -197,8 +202,9 @@ Species concordance depends on which archive you ask. Agreement with NCBI is
 100%, but the two are not independent: NCBI assigns taxonomy by ANI from the
 same assemblies Kleborate reads. Agreement with ENA, whose names are
 submitter-supplied, is not: 46 genomes in this corpus are filed in ENA as
-*K. oxytoca* and genotype as *K. variicola* (result 12). Those 46 are every
-ENA-*oxytoca* record we have been able to genotype.
+*K. oxytoca* and genotype as *K. variicola*. Two further complex members sit
+among the ENA-noncomplex records that Pathogen Detection never corrected
+(result 12).
 
 **Twelve of the 65 study groups have no assembly at all**, so they are absent
 from every analysis in this repository. That is the same mechanism as result 5,
@@ -270,20 +276,17 @@ Figures are regenerated from `01_studies/master_table_v4.tsv`:
 ## Status
 
 Objectives 1 to 3 have results. Genotyping complete (11h35m, one workstation,
-no HPC). Strategies S1, S2, S3, S7 and S8 built; S4 and S6 need fresh
-retrieval. Leave-one-study-out, study-level rarefaction, country-pair
+no HPC). Strategies S1, S2, S3, S6, S7 and S8 built; S4 needs manual
+accession harvesting. Leave-one-study-out, study-level rarefaction, country-pair
 decomposition, the clonality screen, the design–selection confounding analysis
 and the within-stratum heterogeneity test are done. Figures 1 to 5 and the
 reporting checklist are drafted.
 
 Outstanding:
 
-- **S6** — genotype the 180 records whose archive name falls outside the
-  complex (`ncbi_check/s6_noncomplex_accessions.tsv`). Composition is computed
-  and 46 are already genotyped, all misannotated (result 12). The remaining
-  134 resolve to ENA assembly accessions via the portal API, so this needs no
-  read assembly. The question S6 answers is how many genomes a name-based
-  retrieval silently discards.
+- **S6** — done for the 116 records that can be checked (result 12). The
+  64 without a deposited assembly cannot be genotyped by anyone and are
+  reported as a bucket of their own rather than assumed correct.
 - **S4** — harvest accessions from the methods and data-availability sections
   of the papers behind the 65 study groups. Manual; not automatable.
 - **The 874 read-only records.** Assembly is blocked by transfer throughput,
