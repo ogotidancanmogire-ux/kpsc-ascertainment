@@ -79,15 +79,32 @@ p = 3.15e-27. Leave-one-study-out over the full corpus yields three different
 rank-1 sequence types across 54 leave-outs. Better reporting of design and
 selection would not fix this.
 
+**12. The archive's species label is wrong often enough to change the corpus.**
+ENA holds 179 East African *Klebsiella* records whose submitted name falls
+outside the complex, 120 of them *K. oxytoca*. Forty-six of those *oxytoca*
+records entered this corpus through the Pathogen Detection route and were
+genotyped: Kleborate calls **all 46** *K. variicola*, a complex member. A
+study that assembles its corpus by filtering ENA on the species name — the
+conventional approach, and this study's S1 — drops them without trace. The
+label is submitter-supplied and is not revisited when the genome says
+otherwise.
+
 ## Figures
 
 ![Figure 1](01_studies/figure1.png)
 
-**Figure 1. What the public East African KpSC corpus is made of.**
-**(a)** Genomes per country with the number of contributing study groups.
-**(b)** Genomes per study design (n ≥ 5). **(c)** Collection year, for the
-genomes resolvable to a year. **(d)** Metadata completeness, counting a field
-as populated only where it holds a usable value rather than a null marker.
+**Figure 1. The corpus is small, concentrated and unevenly documented.**
+2,636 genomes from five countries, but Kenya supplies 1,355 of them and
+Rwanda supplies 3. Rwanda has 30 deposited records; only 10% carry an
+assembly, so a country drops out of every analysis here through a filter
+presented as a quality criterion. The number of contributing studies, not
+the number of genomes, is what limits every estimate that follows. **(a)** Genomes per country, with
+the count of contributing study groups beside each bar. **(b)** Genomes per
+study design (n ≥ 5). **(c)** Collection year, for the genomes resolvable to
+one; the field is present for every record but resolves to a full date for
+1,805 of 2,636. **(d)** Metadata completeness, counting a field as populated
+only where it holds a usable value rather than a null marker — the difference
+between this and a simple non-empty test is 14 percentage points on host.
 
 ![Figure 2](01_studies/figure2.png)
 
@@ -107,31 +124,50 @@ Strategies S4 and S6 are not shown; they require retrieval not yet performed.
 
 ![Figure 3](01_studies/figure3.png)
 
-**Figure 3. Resistance prevalence is a property of the selection criterion.**
-**(a)** Carbapenemase and **(b)** ESBL prevalence by selection stratum, with
-exact binomial 95% intervals; strata with n ≥ 10 shown. ESBL-selected genomes
-at ~100% in panel b is true by construction and serves as a positive control on
-the classification. **(c)** Design × selection composition, each row scaled to
-that design's genomes. The near-block structure is the aliasing quantified by
-Cramer's V.
+**Figure 3. Resistance prevalence measures the selection criterion, and the
+design contrast that would test this is unavailable.** Carbapenemase runs from
+0.6% in unselected genomes to 88.9% in carbapenem-selected ones — a 147-fold
+range across non-zero strata, with no epidemiological content. **(a)**
+Carbapenemase and **(b)** ESBL prevalence by selection stratum, exact binomial
+95% intervals, strata with n ≥ 10. ESBL-selected genomes sit at ~100% in panel
+b by construction; that stratum is a positive control on the classification,
+not a finding. **(c)** Design × selection composition, each row scaled to that
+design's genomes. The near-block structure is the problem: 94.6% of
+carriage-survey genomes are ESBL-selected and 82.3% of sepsis-cohort genomes
+are unselected, so the two variables cannot be separated (Cramer's V = 0.661,
+χ² = 10,377, df = 126). Any reported carriage-versus-invasive difference in
+these data is the screening protocol.
 
 ![Figure 4](01_studies/figure4.png)
 
-**Figure 4. Study identity explains what design and selection cannot.**
-**(a)** ESBL prevalence across the five study groups inside the
-sepsis_cohort + unselected stratum, with exact intervals; dashed line is the
-pooled estimate. **(b)** Leave-one-study-out over the full corpus: each point
-is one study group removed, coloured by which sequence type then ranks first.
-**(c)** Study-level rarefaction of sequence-type richness, 200 permutations,
-with a 95% envelope.
+**Figure 4. Conditioning on everything the public record discloses leaves the
+studies still disagreeing.** **(a)** Five neonatal and paediatric sepsis
+cohorts, all unscreened, all the same design: ESBL ranges 48.3% to 92.7%
+(n = 802; χ² = 130.4, df = 4, p = 3.15e-27). Exact binomial intervals; the
+dashed line is the pooled estimate, which describes none of them. Better
+reporting of design and selection cannot close this gap, because design and
+selection are already held fixed. **(b)** Leave-one-study-out over the full
+corpus: each point is one study group removed, coloured by which sequence type
+then ranks first. Three different lineages take first place across 54
+leave-outs — the identity of the region's leading clone is decided by which
+laboratories happened to deposit. **(c)** Study-level rarefaction of
+sequence-type richness, 200 permutations with a 95% envelope: the curve is
+still climbing at 53 studies, so richness is governed by how many groups
+contributed, not by how many genomes they sent.
 
 ![Figure 5](01_studies/figure5.png)
 
-**Figure 5. Headline quantities are definition- and composition-driven.**
-**(a)** Convergence prevalence under competing published definitions, log axis,
-with exact intervals. **(b)** Selection composition by country. **(c)** Share
-of each country's genomes contributed by its largest and largest-two study
-groups.
+**Figure 5. The region's headline quantities are set by definitions and by
+depositors, not by epidemiology.** **(a)** Convergence of resistance and
+virulence under competing published definitions, log axis with exact
+intervals: the same genomes support figures three orders of magnitude apart
+depending on whether yersiniabactin counts, and no definition is canonical.
+**(b)** Selection composition by country — no two countries were sampled the
+same way, so a between-country difference has no sampling frame behind it.
+**(c)** Share of each country's genomes contributed by its largest and
+largest-two study groups: two depositors supply 47.7% of Kenya's genomes and
+80.3% of Ethiopia's. A country comparison here is a comparison of four
+laboratories.
 
 ## The dataset, 2 December 2026
 
@@ -146,12 +182,23 @@ groups.
 | Resistance-selected before sequencing | 56.0% |
 | Selection verified against published methods | 1,963 genomes (55.9%) |
 
-Countries: Kenya 1,478 · Tanzania 819 · Ethiopia 768 · Uganda 415 · Rwanda 30.
-Burundi, Somalia, South Sudan and DRC returned no records in either archive.
+Countries, all retrieved records: Kenya 1,478 · Tanzania 819 · Ethiopia 768 ·
+Uganda 415 · Rwanda 30. Burundi, Somalia, South Sudan and DRC returned no
+records in either archive.
+
+Countries, genomes that reach analysis: Kenya 1,355 · Ethiopia 518 ·
+Tanzania 466 · Uganda 294 · Rwanda 3. The gap between these two lists is
+result 5.
 
 Species (Kleborate): *K. pneumoniae* 2,363 · *K. variicola* 204 ·
-*K. quasipneumoniae* 69. Concordance with archive metadata is 100%, but the
-two are not independent: NCBI assigns taxonomy by ANI from the same assemblies.
+*K. quasipneumoniae* 69.
+
+Species concordance depends on which archive you ask. Agreement with NCBI is
+100%, but the two are not independent: NCBI assigns taxonomy by ANI from the
+same assemblies Kleborate reads. Agreement with ENA, whose names are
+submitter-supplied, is not: 46 genomes in this corpus are filed in ENA as
+*K. oxytoca* and genotype as *K. variicola* (result 12). Those 46 are every
+ENA-*oxytoca* record we have been able to genotype.
 
 **Twelve of the 65 study groups have no assembly at all**, so they are absent
 from every analysis in this repository. That is the same mechanism as result 5,
@@ -231,8 +278,12 @@ reporting checklist are drafted.
 
 Outstanding:
 
-- **S6** — genotype the 180 non-complex genomes listed in
-  `ncbi_check/s6_noncomplex_accessions.tsv`; composition is already computed.
+- **S6** — genotype the 180 records whose archive name falls outside the
+  complex (`ncbi_check/s6_noncomplex_accessions.tsv`). Composition is computed
+  and 46 are already genotyped, all misannotated (result 12). The remaining
+  134 resolve to ENA assembly accessions via the portal API, so this needs no
+  read assembly. The question S6 answers is how many genomes a name-based
+  retrieval silently discards.
 - **S4** — harvest accessions from the methods and data-availability sections
   of the papers behind the 65 study groups. Manual; not automatable.
 - **The 874 read-only records.** Assembly is blocked by transfer throughput,
