@@ -1,0 +1,13 @@
+design x selection: Cramer's V = 0.661  (chi2=10377, df=126, p=0)
+carriage_survey     427 genomes,  94.6% in modal selection 'ESBL_selected'
+sepsis_cohort       975 genomes,  82.3% in modal selection 'unselected'
+
+Within sepsis_cohort + unselected (n=802, 5 studies):
+study_group
+CHAMPS_Ethiopia         92.7
+KE_neonatal_invasive    83.7
+MBIRA                   92.2
+NeoOBS                  76.5
+TZ_BSI                  48.3
+heterogeneity chi2=130.4  df=4  p=3.15e-27
+range 48.3% to 92.7%
