@@ -1,0 +1,38 @@
+genotyped genomes: 2636, countries: ['Ethiopia', 'Kenya', 'Rwanda', 'Tanzania', 'Uganda']
+
+=== Ethiopia vs Kenya ===
+  not identifiable: cross-border arms 0 / 0  (studies: none)
+
+=== Ethiopia vs Rwanda ===
+  not identifiable: cross-border arms 0 / 0  (studies: none)
+
+=== Ethiopia vs Tanzania ===
+  cross-border studies: ['MBIRA']   arms 74 / 118
+  esbl  full-dataset diff  +17.41   within-study   -0.48   same sign: NO   CIs overlap: yes
+  carb  full-dataset diff   +2.55   within-study   +0.00   same sign: NO   CIs overlap: yes
+  ybt   full-dataset diff  -17.23   within-study  -78.33   same sign: yes   CIs overlap: no
+
+=== Ethiopia vs Uganda ===
+  not identifiable: cross-border arms 0 / 0  (studies: none)
+
+=== Kenya vs Rwanda ===
+  not identifiable: cross-border arms 0 / 0  (studies: none)
+
+=== Kenya vs Tanzania ===
+  not identifiable: cross-border arms 0 / 0  (studies: none)
+
+=== Kenya vs Uganda ===
+  cross-border studies: ['NeoOBS', 'global_convergence']   arms 167 / 45
+  esbl  full-dataset diff  +12.64   within-study  +19.81   same sign: yes   CIs overlap: yes
+  carb  full-dataset diff   +4.54   within-study  +24.55   same sign: yes   CIs overlap: no
+  ybt   full-dataset diff   -9.07   within-study   -5.08   same sign: yes   CIs overlap: yes
+
+=== Rwanda vs Tanzania ===
+  not identifiable: cross-border arms 0 / 0  (studies: none)
+
+=== Rwanda vs Uganda ===
+  not identifiable: cross-border arms 0 / 0  (studies: none)
+
+=== Tanzania vs Uganda ===
+  not identifiable: cross-border arms 5 / 4  (studies: ['UG_TZ_orthopaedic_carriage'])
+
