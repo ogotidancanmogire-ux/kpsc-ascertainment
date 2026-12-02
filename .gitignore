@@ -9,3 +9,5 @@ asm/
 03_genomes/batch_*
 *.fna
 *.zip
+04_reads/fastq/
+04_reads/asm/
