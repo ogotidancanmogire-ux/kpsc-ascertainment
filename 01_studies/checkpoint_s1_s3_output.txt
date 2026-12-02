@@ -1,0 +1,44 @@
+S1 (ENA only) n=1587   S3 (union) n=2636
+
+estimate                                   S1 %               S3 %    shift  sensitive
+------------------------------------------------------------------------------------------
+ESBL carriage                  88.09 (86.39-89.64)   84.60              -3.49  YES
+Carbapenemase carriage          4.66 ( 3.68- 5.82)    5.35              +0.69  no
+Yersiniabactin (ybt)           45.87 (43.40-48.36)   47.19              +1.32  no
+Colibactin (clb)                0.13 ( 0.02- 0.45)    0.19              +0.06  no
+Aerobactin (iuc)                0.50 ( 0.22- 0.99)    0.95              +0.44  YES
+RmpADC                          0.38 ( 0.14- 0.82)    0.72              +0.34  YES
+Any virulence locus            46.06 (43.59-48.55)   47.57              +1.51  no
+Resistance-virulence conv.     44.23 (41.77-46.72)   43.97              -0.27  no
+
+--- top 5 STs ---
+          S1    S3
+ST                
+ST17    5.48  5.92
+ST39    6.49  5.80
+ST147   6.49  5.50
+ST307   3.72  4.17
+ST14    3.84  4.06
+ST1741  6.36  3.95
+ST45    3.21  2.92
+ST397   4.35  2.81
+
+S1 rank order: ['ST39', 'ST147', 'ST1741', 'ST17', 'ST397']
+S3 rank order: ['ST17', 'ST39', 'ST147', 'ST307', 'ST14']
+
+--- top 5 K loci ---
+         S1    S3
+K                
+KL2    6.81  7.85
+KL25   6.43  7.17
+KL62   6.81  5.80
+KL102  4.66  4.93
+KL104  6.49  4.14
+KL23   2.58  3.95
+
+--- species composition ---
+                               S1     S3
+sp_kleborate                            
+Klebsiella pneumoniae       88.91  89.64
+Klebsiella variicola         8.82   7.74
+Klebsiella quasipneumoniae   2.27   2.62
