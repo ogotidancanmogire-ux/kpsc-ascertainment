@@ -1,0 +1,30 @@
+                study_group   n  n_ST top_ST  top_ST_n  top_ST_pct  simpson_D
+         KE_WesternKenya_CK  14     7  ST147         8        57.1      0.692
+                      MBIRA 192    26 ST1741        92        47.9      0.683
+       KE_poultry_onehealth 288    67  ST147        86        29.9      0.894
+               ET_Adama_CAP  16    10  ST695         4        25.0      0.925
+           TZ_Mwanza_WHOBPP  49    15 ST2390        12        24.5      0.885
+         ET_referral_sepsis 168    42 ST3924        40        23.8      0.902
+            CHAMPS_Ethiopia 248    58  ST397        57        23.0      0.908
+           unknown_carriage  27    15   ST17         6        22.2      0.932
+    KE_newborn_transmission 132    35   ST39        28        21.2      0.916
+    TZ_healthy_colonisation  15    10   ST11         3        20.0      0.943
+           FQ_ESBL_children  16    12  ST607         3        18.8      0.958
+     TZ_paired_blood_faeces  16    11   ST39         3        18.8      0.942
+                     TZ_BSI 118    47 ST2136        19        16.1      0.953
+       KE_neonatal_invasive 227    82   ST14        34        15.0      0.946
+           TZ_referral_MLST  28    19  ST392         4        14.3      0.963
+         global_convergence 195    70   ST15        25        12.8      0.954
+                     NeoOBS  17     9 ST1741         2        11.8      0.941
+           TZ_SeqAfrica_RRH  60    37   ST45         7        11.7      0.974
+                   ARCH_CDC 358    99   ST39        40        11.2      0.969
+            UG_tertiary_MDR  69    37   ST39         7        10.1      0.968
+          KE_Thika_carriage  10    10  ST219         1        10.0      1.000
+KE_Klebsiella_AMR_virulence  41    31   ST15         4         9.8      0.984
+            KE_MDR_clinical  97    54   ST15         9         9.3      0.977
+     UG_decade_surveillance 136    58   ST17        12         8.8      0.972
+
+study groups >=50% single ST: 1 of 24
+genomes in those groups: 14 of 2636 (0.5%)
+
+whole dataset Simpson diversity: 0.979
