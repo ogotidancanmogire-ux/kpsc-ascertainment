@@ -1,0 +1,36 @@
+=== Assembly provenance ===
+NCBI-generated : 1617 (61.3%)
+submitter      : 1019 (38.7%)
+study groups with any NCBI-generated assembly: 16 of 53
+
+=== By country ===
+src       NCBI  submitter  pct_NCBI
+country                            
+Ethiopia   495         23      95.6
+Kenya     1019        336      75.2
+Tanzania    93        373      20.0
+Uganda      10        284       3.4
+Rwanda       0          3       0.0
+
+=== Assembly statistics (medians) ===
+           contigs       N50   total_bp  GC_pct   Ns
+src                                                 
+NCBI          85.0  262226.0  5648057.0    57.2  0.0
+submitter    112.0  170835.0  5500753.0    57.2  0.0
+
+N50 ratio NCBI/submitter      : 1.53x
+contig ratio submitter/NCBI   : 1.32x
+
+=== QC outcome ===
+NCBI       1617 assemblies,  0 failures (0.00%, CI 0.00-0.23)
+submitter  1019 assemblies, 23 failures (2.26%, CI 1.44-3.37)
+Fisher exact: OR=0  p=2.75e-10
+A QC threshold cannot remove an NCBI-generated assembly; it can only remove a submitter one.
+
+=== Effect on genotyping (the thing that would matter) ===
+K locus typeable: NCBI 98.3%, submitter 98.3%
+O locus typeable: NCBI 99.6%, submitter 99.5%
+unassignable ST: NCBI 5.38%, submitter 5.99%
+
+Typing is indistinguishable between the two, so this bears on which genomes
+a filter retains, not on what the retained genomes carry.

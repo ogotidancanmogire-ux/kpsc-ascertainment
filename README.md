@@ -39,9 +39,10 @@ genomes. The 116-fold step comes from excluding yersiniabactin alone, present
 in 47% of genomes and not a hypervirulence marker.
 
 **5. Quality filters act on studies, not records.** Assembly availability
-(Kenya 91.7%, Rwanda 10.0%), QC thresholds (18 of 23 failures from one
-submitter), metadata completeness (19% of genomes but 30% of study groups).
-Each is presented as a quality criterion; each is a sampling decision.
+(Kenya 91.7%, Rwanda 10.0%), QC thresholds (all 23 failures are
+submitter-built assemblies, 18 of them from one submitter; see result 13),
+metadata completeness (19% of genomes but 30% of study groups). Each is
+presented as a quality criterion; each is a sampling decision.
 
 **6. Effective sample size is study count, not genome count.** The ESBL 95%
 interval is 32.99 points wide at 10 contributing studies, 20.17 at 20, 10.27
@@ -93,6 +94,24 @@ misannotation rate is 2 of 70, 2.9% (CI 0.3–9.9), which puts about two more
 complex members in that uncheckable set. The effect is modest in count and
 exact in kind: the archive you query decides which organisms you are looking at
 before any analysis begins.
+
+**13. Three fifths of the corpus was assembled by NCBI, not by the depositing
+group, and a QC filter can only remove the other two fifths.** Pathogen
+Detection assembles the reads it ingests, so 1,617 of 2,636 genomes (61.3%)
+are NCBI-built assemblies whose BioProject lineage names only the umbrella
+project PRJNA514245; the remaining 1,019 are assemblies the submitter built
+and deposited. The split is country-structured — 95.6% of Ethiopian genomes
+are NCBI-built against 3.4% of Ugandan — and the two pipelines do not produce
+equivalent output: NCBI's assemblies carry 1.53× the N50 and 1.32× fewer
+contigs, and **none of the 1,617 failed QC while 23 of 1,019 submitter
+assemblies did** (Fisher exact p = 2.75e-10; submitter failure rate 2.26%,
+CI 1.44–3.37). A QC threshold applied to these data therefore cannot remove
+an NCBI-assembled genome. It can only remove a submitter-assembled one, and
+so acts selectively on Uganda and Tanzania. Genotyping is unaffected — K
+locus typeable 98.3% in both, O locus 99.6% against 99.5%, unassignable ST
+5.38% against 5.99% — so this governs which genomes a filter retains, not what
+the retained genomes are found to carry. "Assembly availability" is in large
+part a record of which archive a submitter deposited to.
 
 ## Figures
 
