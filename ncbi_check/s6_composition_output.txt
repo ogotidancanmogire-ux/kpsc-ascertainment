@@ -1,0 +1,22 @@
+=== ENA, genus-level query ===
+total Klebsiella biosamples: 2632
+KpSC: 2453  non-complex: 179
+scientific_name
+Klebsiella oxytoca                           120
+Klebsiella michiganensis                      36
+Klebsiella aerogenes                          10
+Klebsiella ornithinolytica                     3
+Klebsiella terrigena                           3
+Klebsiella sp. P1CD1                           2
+Klebsiella sp. MPUS7                           1
+Klebsiella ornithinolytica 2-156-04_S1_C2      1
+Klebsiella ornithinolytica 2-156-04_S1_C1      1
+Klebsiella planticola                          1
+Klebsiella grimontii                           1
+
+=== Pathogen Detection, East Africa, all Klebsiella ===
+total: 2996  KpSC: 2985  non-complex: 11
+scientific_name
+Klebsiella aerogenes    11
+
+S6 adds 180 non-complex genomes to the 3,510 union (4.9% of S6)
