@@ -19,8 +19,8 @@ retrieval strategy.
 ## Headline results
 
 **1. No dominant lineage is identifiable.** Union dataset (n = 2,636):
-ST17 156 (5.92%, CI 5.05-6.89), ST39 153 (5.80%, 4.94-6.77), ST147 145
-(5.50%, 4.66-6.44). Three genomes separate first from second, eleven separate
+ST17 156 (5.92%, CI 5.05–6.89), ST39 153 (5.80%, 4.94–6.77), ST147 145
+(5.50%, 4.66–6.44). Three genomes separate first from second, eleven separate
 first from third, and the intervals overlap almost entirely. Claims naming a
 predominant East African lineage are not supported under any strategy.
 
@@ -29,7 +29,7 @@ ST39, ST147, ST1741, ST17, ST397. Pathogen Detection alone gives ST17, ST307,
 ST39, ST3296, ST14. Two of five are shared.
 
 **3. Prevalences move less but still move.** ESBL carriage 88.09% (ENA) versus
-79.31% (Pathogen Detection). Aerobactin 0.50% versus 1.62% - a 3.2-fold
+79.31% (Pathogen Detection). Aerobactin 0.50% versus 1.62% — a 3.2-fold
 difference in the marker that defines hypervirulence.
 
 **4. Convergence spans 579-fold across three defensible definitions.**
@@ -45,18 +45,49 @@ Each is presented as a quality criterion; each is a sampling decision.
 
 **6. Effective sample size is study count, not genome count.** The ESBL 95%
 interval is 32.99 points wide at 10 contributing studies, 20.17 at 20, 10.27
-at 30. The dominant ST is recovered in 12-17% of resamples up to 35 studies.
+at 30. The dominant ST is recovered in 12–17% of resamples up to 35 studies.
 
 **7. No between-country comparison is valid.** Of ten pairs, eight have no
-study sampling both. Tanzania-Uganda has arms of 5 and 4. Ethiopia-Tanzania
+study sampling both. Tanzania–Uganda has arms of 5 and 4. Ethiopia–Tanzania
 rests on one study clonal at both sites (Tanzania 78% ST1741, Ethiopia 77%
-ST3296). Kenya-Uganda rests mainly on an MDR-selected global collection.
+ST3296). Kenya–Uganda rests mainly on an MDR-selected global collection.
 
 **8. Provenance is undeterminable for 23% of the dataset.** 805 genomes sit in
 studies with no publication, contradictory publications, or no matchable
 paper. These are disproportionately surveillance-programme and
-capacity-building deposits - the records a reanalyst would default to treating
+capacity-building deposits — the records a reanalyst would default to treating
 as unselected.
+
+**9. Resistance prevalence is set by selection, not epidemiology.**
+Carbapenemase ranges 147-fold across non-zero selection strata: 0.6%
+(unselected, n = 995, CI 0.2–1.3), 0.7% (ESBL-selected, n = 411, 0.2–2.1),
+9.5% (MDR-selected, n = 975, 7.8–11.6), 10.1% (ESBL/carbapenemase-selected,
+n = 169, 6.0–15.6), 88.9% (carbapenem-selected, n = 18, 65.3–98.6). Any
+regional carbapenemase estimate is a statement about who deposited.
+
+**10. Design and selection are aliased, so the carriage-versus-invasive
+contrast is not identifiable.** Cramer's V = 0.661 (χ² = 10,377, df = 126).
+94.6% of carriage-survey genomes are ESBL-selected; 82.3% of sepsis-cohort
+genomes are unselected. A Fisher test of ESBL between the two designs gives
+OR = 0.18, p = 1.1e-13 — but that is the screening protocol, not the design.
+
+**11. Conditioning on everything the public record discloses removes none of
+the disagreement between studies.** Within the five unscreened neonatal and
+paediatric sepsis cohorts (n = 802, identical design and identical selection),
+ESBL ranges 48.3% (TZ_BSI) to 92.7% (CHAMPS_Ethiopia); χ² = 130.4, df = 4,
+p = 3.15e-27. Leave-one-study-out over the full corpus yields three different
+rank-1 sequence types across 54 leave-outs. Better reporting of design and
+selection would not fix this.
+
+## Figures
+
+![Figure 1](01_studies/figure1.png)
+
+**Figure 1. What the public East African KpSC corpus is made of.**
+**(a)** Genomes per country with the number of contributing study groups.
+**(b)** Genomes per study design (n ≥ 5). **(c)** Collection year, for the
+genomes resolvable to a year. **(d)** Metadata completeness, counting a field
+as populated only where it holds a usable value rather than a null marker.
 
 ![Figure 2](01_studies/figure2.png)
 
@@ -74,6 +105,34 @@ collection date, host and isolation source all populated (n = 2,146).
 count; a gap means the lineage fell outside the top five under that strategy.
 Strategies S4 and S6 are not shown; they require retrieval not yet performed.
 
+![Figure 3](01_studies/figure3.png)
+
+**Figure 3. Resistance prevalence is a property of the selection criterion.**
+**(a)** Carbapenemase and **(b)** ESBL prevalence by selection stratum, with
+exact binomial 95% intervals; strata with n ≥ 10 shown. ESBL-selected genomes
+at ~100% in panel b is true by construction and serves as a positive control on
+the classification. **(c)** Design × selection composition, each row scaled to
+that design's genomes. The near-block structure is the aliasing quantified by
+Cramer's V.
+
+![Figure 4](01_studies/figure4.png)
+
+**Figure 4. Study identity explains what design and selection cannot.**
+**(a)** ESBL prevalence across the five study groups inside the
+sepsis_cohort + unselected stratum, with exact intervals; dashed line is the
+pooled estimate. **(b)** Leave-one-study-out over the full corpus: each point
+is one study group removed, coloured by which sequence type then ranks first.
+**(c)** Study-level rarefaction of sequence-type richness, 200 permutations,
+with a 95% envelope.
+
+![Figure 5](01_studies/figure5.png)
+
+**Figure 5. Headline quantities are definition- and composition-driven.**
+**(a)** Convergence prevalence under competing published definitions, log axis,
+with exact intervals. **(b)** Selection composition by country. **(c)** Share
+of each country's genomes contributed by its largest and largest-two study
+groups.
+
 ## The dataset, 2 December 2026
 
 | | |
@@ -83,7 +142,7 @@ Strategies S4 and S6 are not shown; they require retrieval not yet performed.
 | Raw reads only | 874 (866 ENA, 8 Pathogen Detection) |
 | Passing QC | 2,613 of 2,636 |
 | BioProjects | 85 |
-| Distinct study groups | 65 |
+| Distinct study groups | 65 (53 with at least one assembly) |
 | Resistance-selected before sequencing | 56.0% |
 | Selection verified against published methods | 1,963 genomes (55.9%) |
 
@@ -94,16 +153,42 @@ Species (Kleborate): *K. pneumoniae* 2,363 · *K. variicola* 204 ·
 *K. quasipneumoniae* 69. Concordance with archive metadata is 100%, but the
 two are not independent: NCBI assigns taxonomy by ANI from the same assemblies.
 
+**Twelve of the 65 study groups have no assembly at all**, so they are absent
+from every analysis in this repository. That is the same mechanism as result 5,
+operating at the level of the study.
+
+## What "complete" metadata means here
+
+Completeness is usually reported as the share of records where a field is
+non-empty. On this corpus that overstates usability in three ways, all of them
+measured in `reporting_checklist.tsv`:
+
+- **Null markers vary.** Missing values appear as empty strings, `not
+  collected`, `missing`, `not applicable`, `unknown`, and as true nulls. A test
+  that catches only some of these reports a field as complete when it is not.
+  This repository's own checklist had that bug until 2 December; corrected,
+  mean completeness is 97.6% for collection date, 85.5% for host and 79.0% for
+  isolation source, each with study groups at 0%.
+- **Granularity varies.** `collection_date` is present for every genome but
+  resolves to a full date for only 1,805 of 2,636. 587 carry a year alone, 64 a
+  year and month, and 180 are ranges such as `2019-10/2020-09` or other formats
+  — those 180 have no single collection date.
+- **Vocabulary is uncontrolled.** `isolation_source` holds 57 distinct strings
+  for perhaps eight real categories: `blood` (547) and `Human blood sample`
+  (168); `stool` (371) and `feces` (178); `wound` (103), `wound swab` (35) and
+  `Wound/skin swab` (69). Source-stratified estimates depend on how a reanalyst
+  normalises these, and no normalisation is canonical.
+
 ## Layout
 
-    reads_*.tsv       ENA country queries
-    inventory.py      dedup on BioSample, derive year and source
-    clean.py          country normalisation, KpSC species filter
-    ncbi_check/       Pathogen Detection comparison, union, species
-    01_studies/       classifications, master tables, analyses, figure 2
-    03_genomes/       assemblies, QC, Kleborate output
-    04_reads/         read download and assembly pipeline
-    environment.yml   pinned genotyping environment
+    reads_*.tsv      ENA country queries
+    inventory.py     dedup on BioSample, derive year and source
+    clean.py         country normalisation, KpSC species filter
+    ncbi_check/      Pathogen Detection comparison, union, species
+    01_studies/      classifications, master tables, analyses, figures 1-5
+    03_genomes/      assemblies, QC, Kleborate output
+    04_reads/        read download and assembly pipeline
+    environment.yml  pinned genotyping environment
 
 Assemblies, raw reads and the Pathogen Detection metadata release are
 gitignored. Every script that produced a table or figure is committed.
@@ -116,7 +201,7 @@ gitignored. Every script that produced a table or figure is committed.
 
 - ENA Portal API, `result=read_run`, `tax_tree(570)`, per-country `country=`
 - NCBI Pathogen Detection release `PDG000000012.2588` (181,572 records)
-- Retrieval dates 24-25 November 2026
+- Retrieval dates 24–25 November 2026
 - Kleborate 3.2.4, kaptive 3.1.0, minimap2 2.31, AMRFinderPlus 4.2.7,
   AMRFinder database 2026-10-29.1, Python 3.11.18
 
@@ -129,14 +214,34 @@ Because the archives grow, the release ID and retrieval dates are the
 reproducibility anchor. A rerun will return a different dataset, which is one
 of the points this study makes.
 
+Figures are regenerated from `01_studies/master_table_v4.tsv`:
+
+    cd 01_studies
+    python3 figure1.py && python3 figure2.py && python3 figure3.py
+    python3 figure4.py && python3 figure5.py && python3 checklist.py
+
 ## Status
 
 Objectives 1 to 3 have results. Genotyping complete (11h35m, one workstation,
 no HPC). Strategies S1, S2, S3, S7 and S8 built; S4 and S6 need fresh
 retrieval. Leave-one-study-out, study-level rarefaction, country-pair
-decomposition and the clonality screen are done. Figure 2 is drafted.
+decomposition, the clonality screen, the design–selection confounding analysis
+and the within-stratum heterogeneity test are done. Figures 1 to 5 and the
+reporting checklist are drafted.
 
-Outstanding: build S4 and S6; assemble the 874 read-only records and re-run
-the panel on the full 3,505; write to the submitting authors of the four
-largest unverifiable collections; remaining figures and the reporting
-checklist.
+Outstanding:
+
+- **S6** — genotype the 180 non-complex genomes listed in
+  `ncbi_check/s6_noncomplex_accessions.tsv`; composition is already computed.
+- **S4** — harvest accessions from the methods and data-availability sections
+  of the papers behind the 65 study groups. Manual; not automatable.
+- **The 874 read-only records.** Assembly is blocked by transfer throughput,
+  not by compute. Whole-file requests to ENA run at roughly 1 KB/s from this
+  network while ranged requests run at 1.4 MB/s, which points to an inspection
+  layer between the client and EBI rather than bandwidth. Options are HPC or a
+  different network, a range-splitting downloader, or reporting assembly
+  availability as the finding it already is.
+- Write to the submitting authors of the four largest collections whose
+  selection criteria are not determinable from the public record:
+  KE_poultry_onehealth (288), UG_decade_surveillance (136), KE_MDR_clinical
+  (97), TZ_SeqAfrica_RRH (60).
