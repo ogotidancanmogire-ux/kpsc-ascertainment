@@ -1,0 +1,38 @@
+full dataset: {'esbl': np.float64(84.6), 'carb': np.float64(5.35), 'ybt': np.float64(47.19), 'iuc': np.float64(0.95), 'conv': np.float64(0.08)}
+top-5 ST: ['ST17', 'ST39', 'ST147', 'ST307', 'ST14'] 
+
+=== shift in each estimate when a study is removed (top 12 by size) ===
+            study_group   n  esbl  carb   ybt   iuc  conv
+               ARCH_CDC 358 -2.33  0.75 -0.92  0.15  0.01
+   KE_poultry_onehealth 288 -0.02  0.57  2.38  0.07  0.01
+        CHAMPS_Ethiopia 248 -0.85  0.39 -0.38  0.10  0.01
+   KE_neonatal_invasive 227  0.08  0.50  0.42  0.05  0.01
+     global_convergence 195  0.53 -1.25 -0.53 -0.13 -0.03
+                  MBIRA 192 -0.60  0.42 -0.71 -0.01  0.01
+     ET_referral_sepsis 168  0.05 -0.28  1.43  0.06  0.01
+ UG_decade_surveillance 136  0.04  0.05 -0.67 -0.07  0.00
+KE_newborn_transmission 132 -0.73 -0.76 -0.71  0.05  0.00
+                 TZ_BSI 118  1.70  0.25  0.31 -0.03  0.00
+        KE_MDR_clinical  97  0.24  0.05 -0.21 -0.04  0.00
+        UG_tertiary_MDR  69  0.44  0.03 -0.25 -0.05  0.00
+
+=== studies whose removal moves an estimate beyond its CI half-width ===
+         study_group   n  esbl  carb   ybt   iuc  conv
+            ARCH_CDC 358 -2.33  0.75 -0.92  0.15  0.01
+KE_poultry_onehealth 288 -0.02  0.57  2.38  0.07  0.01
+  global_convergence 195  0.53 -1.25 -0.53 -0.13 -0.03
+              TZ_BSI 118  1.70  0.25  0.31 -0.03  0.00
+
+=== studies whose removal changes the top-ranked ST ===
+            study_group   n
+               ARCH_CDC 358
+        CHAMPS_Ethiopia 248
+   KE_neonatal_invasive 227
+ UG_decade_surveillance 136
+KE_newborn_transmission 132
+                 TZ_BSI 118
+       TZ_Mwanza_WHOBPP  49
+       unknown_carriage  27
+            ZNZ_chicken   9
+
+studies changing any of the top-5 ranks: 16 of 53
