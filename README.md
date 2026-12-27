@@ -244,7 +244,10 @@ Carbapenemase and **(b)** ESBL prevalence by selection stratum, exact binomial
 95% intervals, strata with n ≥ 10. ESBL-selected genomes sit at ~100% in panel
 b by construction; that stratum is a positive control on the classification,
 not a finding. **(c)** Design × selection composition, each row scaled to that
-design's genomes. The near-block structure is the problem: 94.2% of
+design's genomes. Stratum names are abbreviated in all three panels and
+given in full in Methods: ESBL+4GC is ESBL and fourth-generation
+cephalosporin selected, ESBL+FQ is ESBL and fluoroquinolone selected. The
+near-block structure is the problem: 94.2% of
 carriage-survey genomes are ESBL-selected and 99.3% of sepsis-cohort genomes
 are unselected, so the two variables cannot be separated (Cramer's V = 0.637,
 χ² = 10,683, df = 150). A carriage-versus-invasive difference measured in
@@ -408,52 +411,71 @@ with four reclassifications applied from published methods read on
 
 ## Status
 
-Objectives 1 to 3 have results. Genotyping complete (11h35m, one workstation,
-no HPC). Strategies S1, S2, S3, S6, S7 and S8 built; S4 needs manual
-accession harvesting. Leave-one-study-out, study-level rarefaction, country-pair
-decomposition, the clonality screen, the design–selection confounding analysis
-and the within-stratum heterogeneity test are done. Figures 1 to 6 and the
-reporting checklist are drafted. Methods, Results, Discussion and
-Introduction are drafted in `05_manuscript/`; the Abstract is not written.
+*Updated 27 December 2026.*
 
-Results 9, 10 and 11 were revised on 27 December 2026 after four study
-groups were reclassified from published methods read in full. The published
-figures reproduced exactly before the change, so the before-and-after
-numbers are comparable; both are recorded in
-`05_manuscript/results_revision.md`.
+### Done
 
-Outstanding:
+| | |
+| --- | --- |
+| Retrieval and deduplication | 3,510 BioSamples from two archives, 24–25 November 2026 |
+| Genotyping | 2,636 assemblies, 11h35m on one workstation, no HPC |
+| Retrieval strategies built | S1, S2, S3, S6, S7, S8 |
+| Analyses | 13 results: lineage ranking, archive comparison, convergence definitions, filters, effective sample size, country pairs, provenance, selection gradient, design–selection aliasing, within-stratum heterogeneity, species-name retrieval, assembly provenance |
+| Figures | 1 to 6, plus the reporting checklist |
+| Manuscript | Methods, Results, Discussion and Introduction drafted in `05_manuscript/` |
+| References | 8 verified; every DOI resolved and checked against its record |
 
-- **S6** — done for the 116 records that can be checked (result 12). The
-  64 without a deposited assembly cannot be genotyped by anyone and are
+**S4 is part-done.** Every BioProject accession was searched against Europe
+PMC full text on 27 December 2026. 42 of 65 study groups have a citing
+paper; for 23 no indexed paper cites any of their accessions, which is a
+reproducible negative rather than a failed manual search. 538 of 2,636
+genomes (20.4%) sit in groups with no citing paper, dominated by
+KE_poultry_onehealth (288) and UG_decade_surveillance (136). Ten source
+papers have been read in full and their selection statements recorded.
+
+**Four reclassifications followed from that reading**, and Results 6, 9, 10
+and 11 were rerun. The published figures reproduced exactly before any
+change, so before and after are comparable. Both are in
+`05_manuscript/results_revision.md`. The selection gradient fell from
+147-fold to 114-fold; the design–selection aliasing strengthened; Result 11
+now rests on five genuinely comparable cohorts.
+
+### Not done
+
+| | |
+| --- | --- |
+| Abstract | Not started. Written last, once the subset test lands. |
+| S4, remainder | 26 groups have candidate papers needing a decision on which is the source. `selection_stated`, `selection_matches` and `date_read` are blank across all 65 rows. Only a handful can move a number. |
+| Subset read test | Stratified sample of the 1,006 read-only runs. Designed and scripted (`04_reads/subset_run.sh`); not yet run. The only remaining item with real wall-clock cost. |
+| Methods gaps | QC thresholds applied; definition of strategy S5. |
+| Tool citations | Six to add to `references.md`: Pathogen Detection and its release, ENA Portal API, AMRFinderPlus and database version, Kaptive, minimap2 and shovill, Clopper–Pearson. |
+| Author enquiries | Two remain. See below. |
+| Supervisor decision | Whether to keep the Discussion subsection "What this analysis got wrong". |
+
+### Notes on the outstanding items
+
+- **S6** is done for the 116 records that can be checked (result 12). The 64
+  without a deposited assembly cannot be genotyped by anyone and are
   reported as a bucket of their own rather than assumed correct.
-- **S4** — harvest accessions from the methods and data-availability sections
-  of the papers behind the 64 study groups. In progress. Every BioProject
-  accession was searched against Europe PMC full text on 27 December 2026:
-  42 of 65 groups have a citing paper, and for 23 no indexed paper cites any
-  of their accessions, which is a reproducible negative rather than a failed
-  manual search. 538 of 2,636 genomes (20.4%) sit in groups with no citing
-  paper, dominated by KE_poultry_onehealth (288) and UG_decade_surveillance
-  (136). Ten source papers have been read in full and their selection
-  statements recorded; four reclassifications followed (`s4_worksheet.tsv`,
-  `05_manuscript/results_revision.md`). Note that citing an accession is not
-  the same as being its source study, so candidate papers still require
-  reading before a row is closed.
+- **Citing an accession is not the same as being its source study.** Europe
+  PMC returns papers that reference a deposit, including software papers and
+  reanalyses. One retracted paper surfaced this way and is excluded. Candidate
+  papers still require reading before a row is closed.
 - **The 874 read-only records.** Assembly is blocked by transfer throughput,
   not by compute. Whole-file requests to ENA run at roughly 1 KB/s from this
   network while ranged requests to the same files run at 1.4 MB/s, and 70
   assemblies from NCBI downloaded in 79 seconds — so the constraint is
   specific to EBI's whole-file endpoint on this path, not to bandwidth and
-  not to the archives. The stratified subset test above is the next step; a
-  range-splitting downloader is being tested first, since it would make the
-  full sample an overnight job.
-- Write to the submitting authors of the two remaining collections whose
-  selection criteria are not determinable from the public record:
-  KE_poultry_onehealth (288, University of Liverpool) and
+  not to the archives.
+- **Two author enquiries remain**, and are the only route left for 424
+  genomes: KE_poultry_onehealth (288, University of Liverpool) and
   UG_decade_surveillance (136, Makerere University Walter Reed Program).
-  Europe PMC indexes no paper citing either accession, so correspondence is
-  the only route left. Two of the original four are now resolved:
-  TZ_SeqAfrica_RRH by the SeqAfrica programme paper
+  Europe PMC indexes no paper citing either accession. Two of the original
+  four are resolved: TZ_SeqAfrica_RRH by the SeqAfrica programme paper
   (10.3389/fpubh.2025.1716498) and KE_MDR_clinical by Emerging Infectious
   Diseases 2024 (10.3201/eid3014.240370), which cites its accession and that
   of UG_tertiary_MDR.
+- **Do not rerun `01_studies/add_metadata.py`** without checking it first. It
+  reads and writes `master_table_v5.tsv`, and if it rebuilds `design` or
+  `selection` from a classification file it will silently undo the four
+  reclassifications. Every figure would revert without erroring.
