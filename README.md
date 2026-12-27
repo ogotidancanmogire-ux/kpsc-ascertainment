@@ -422,8 +422,11 @@ with four reclassifications applied from published methods read on
 | Retrieval strategies built | S1, S2, S3, S5, S6, S7, S8 (all but S4) |
 | Analyses | 13 results: lineage ranking, archive comparison, convergence definitions, filters, effective sample size, country pairs, provenance, selection gradient, design–selection aliasing, within-stratum heterogeneity, species-name retrieval, assembly provenance |
 | Figures | 1 to 6, plus the reporting checklist |
-| Manuscript | Methods, Results, Discussion and Introduction drafted in `05_manuscript/` |
-| References | 8 verified; every DOI resolved and checked against its record |
+| Manuscript | Abstract, Introduction, Methods, Results and Discussion all drafted in `05_manuscript/` |
+| References | 18 entries in `kpsc_references.bib`; every DOI resolved and checked against its record |
+| S4 | Closed 27 December. Every row of `s4_worksheet.tsv` carries a selection statement and the basis for it |
+| Methods gaps | Closed 27 December. QC rule is 500 contigs or fewer; S5 is the QC-filtered union (n = 2,613) |
+| Author enquiries | Not sent. Reported as a finding rather than left pending |
 
 **S4 is closed.** Every BioProject accession was searched against Europe
 PMC full text on 27 December 2026. 42 of 65 study groups have a citing
@@ -444,13 +447,9 @@ now rests on five genuinely comparable cohorts.
 
 | | |
 | --- | --- |
-| Subset read test | Stratified sample of the 1,006 read-only runs. `subset_jobs.tsv` built: 54 runs, 35.5 Gbp, 20.0 GB. Not yet run. The only remaining item with real wall-clock cost, and at measured throughput it is days rather than hours. |
+| Subset read test | Stratified sample of the 1,006 read-only runs. `subset_jobs.tsv` is built: 54 runs, 35.5 Gbp, 20.0 GB. Not yet run; at measured throughput it is days rather than hours. Fills the Abstract's one gap and two open Results subsections. |
 | Supervisor decision | Whether to keep the Discussion subsection "What this analysis got wrong". Sent 27 December; awaiting reply. |
-| ~~Abstract~~ | Drafted 27 December, 293 words, one gap pending the subset result. |
-| ~~S4~~ | Closed 27 December. See below. |
-| ~~Methods gaps~~ | Closed 27 December. QC rule is 500 contigs or fewer; S5 is the QC-filtered union (n = 2,613). |
-| ~~Tool citations~~ | Closed 27 December. 18 entries in `05_manuscript/kpsc_references.bib`, every DOI verified. |
-| ~~Author enquiries~~ | Not sent, and reported as such rather than pending. See below. |
+| Two new findings to write up | The basis-of-classification split and the 14.2% misclassification rate, both below, are recorded here but not yet in the Results. |
 
 ### Notes on the outstanding items
 
@@ -493,7 +492,12 @@ now rests on five genuinely comparable cohorts.
   selection both wrong). That is 2 of 12 groups and 195 of 1,372 genomes,
   14.2%. Both errors were found only by reading, and neither was visible in
   any archive field.
-- **Do not rerun `01_studies/add_metadata.py`** without checking it first. It
-  reads and writes `master_table_v5.tsv`, and if it rebuilds `design` or
-  `selection` from a classification file it will silently undo the four
-  reclassifications. Every figure would revert without erroring.
+- **The four reclassifications are guarded in code, not by this note.**
+  `01_studies/check_table.py` asserts that each is present in
+  `master_table_v5.tsv`, and `_style.py`'s `load()` calls it, so any script
+  that reads a reverted table fails immediately with a named error instead of
+  silently redrawing the old numbers. Run it directly at any time:
+  `python3 01_studies/check_table.py`. The risk it guards against is
+  `add_metadata.py`, which reads and writes the same table and would undo the
+  reclassifications if it rebuilds `design` or `selection` from a
+  classification file.
