@@ -1,6 +1,6 @@
 import pandas as pd, numpy as np
 from scipy.stats import chi2_contingency
-m = pd.read_csv("master_table_v4.tsv", sep="\t")
+m = pd.read_csv("master_table_v5.tsv", sep="\t")
 t = pd.crosstab(m.design, m.selection)
 c2, p, dof, _ = chi2_contingency(t)
 n = t.values.sum()

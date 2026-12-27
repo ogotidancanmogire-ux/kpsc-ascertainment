@@ -1,6 +1,6 @@
 """Convergence under three published definitions, with components.
 
-master_table_v4 carries only `conv`, the narrowest definition, so the
+master_table_v5 carries only `conv`, the narrowest definition, so the
 three are computed here from their component genes and reported with
 numerators, the shared denominator, and exact intervals.
 Run from 01_studies/.
@@ -25,7 +25,7 @@ def ci(k, n):
     return 100.0 * lo, 100.0 * hi
 
 
-def load_bool(path="master_table_v4.tsv"):
+def load_bool(path="master_table_v5.tsv"):
     m = pd.read_csv(path, sep="\t", low_memory=False)
     for c in COMPONENTS:
         m[c] = m[c].fillna(0).astype(float).astype(bool)

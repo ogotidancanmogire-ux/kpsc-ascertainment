@@ -1,6 +1,6 @@
 import pandas as pd, glob
 
-m = pd.read_csv("master_table_v4.tsv", sep="\t", dtype=str, low_memory=False)
+m = pd.read_csv("master_table_v5.tsv", sep="\t", dtype=str, low_memory=False)
 print("rows:", len(m))
 
 # ENA side
@@ -30,4 +30,4 @@ for f in ["collection_date","isolation_source","host"]:
                       "not applicable": None, "NA": None, "unknown": None}).notna().sum()
     print(f"{f:20s} populated {n:5d} / {len(m)}  ({100*n/len(m):.1f}%)")
 
-m.to_csv("master_table_v4.tsv", sep="\t", index=False)
+m.to_csv("master_table_v5.tsv", sep="\t", index=False)

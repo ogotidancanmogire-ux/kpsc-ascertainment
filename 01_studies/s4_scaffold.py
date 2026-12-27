@@ -24,7 +24,7 @@ import sys
 import pandas as pd
 
 CLASS = "study_classification_v2_final.tsv"
-TABLE = "master_table_v4.tsv"
+TABLE = "master_table_v5.tsv"
 WORK = "s4_worksheet.tsv"
 ACC = "s4_accessions.tsv"
 

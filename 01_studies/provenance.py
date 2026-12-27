@@ -23,7 +23,7 @@ def ci(k, n):
     return 100.0 * lo, 100.0 * hi
 
 
-m = pd.read_csv("master_table_v4.tsv", sep="\t", low_memory=False)
+m = pd.read_csv("master_table_v5.tsv", sep="\t", low_memory=False)
 m["src"] = np.where(m.bioproject_asm.astype(str) == PD_UMBRELLA,
                     "NCBI", "submitter")
 

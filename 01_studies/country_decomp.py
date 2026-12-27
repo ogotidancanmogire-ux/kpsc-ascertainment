@@ -2,7 +2,7 @@ import pandas as pd
 from itertools import combinations
 from scipy.stats import beta
 
-m = pd.read_csv("master_table_v4.tsv", sep="\t", dtype=str, low_memory=False)
+m = pd.read_csv("master_table_v5.tsv", sep="\t", dtype=str, low_memory=False)
 for c in ["esbl","carb","ybt","iuc"]:
     m[c] = m[c].astype(str).str.lower().isin(["true","1"])
 EST = ["esbl","carb","ybt"]

@@ -15,7 +15,7 @@ import numpy as np
 import pandas as pd
 
 CLASS = "study_classification_v2_final.tsv"
-TABLE = "master_table_v4.tsv"
+TABLE = "master_table_v5.tsv"
 PD_UMBRELLA = "PRJNA514245"
 BAD = {"", "not collected", "missing", "not applicable", "na",
        "unknown", "none", "-", "nan", "<na>"}

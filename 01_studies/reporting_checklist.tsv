@@ -1,11 +1,11 @@
 study_group	n_genomes	bioprojects	n_bioprojects	countries	design	selection	design_pure	selection_pure	pct_ncbi_assembled	date_pct	source_pct	host_pct	esbl_pct	carb_pct	confidence	flag
 ARCH_CDC	358	PRJNA962904	1	Kenya	carriage_survey	ESBL_selected	100.0	100.0	100.0	100.0	100.0	100.0	99.4	0.6	high	methods_verified_published
 KE_poultry_onehealth	288	PRJNA1329013	1	Kenya	one_health	MDR_selected	100.0	100.0	100.0	100.0	100.0	57.6	84.7	0.7	high	no_publication_found_searched
-CHAMPS_Ethiopia	248	PRJNA1396916	1	Ethiopia	sepsis_cohort	unselected	100.0	100.0	100.0	100.0	100.0	100.0	92.7	1.6	high	methods_verified_published
+CHAMPS_Ethiopia	248	PRJNA1396916	1	Ethiopia	mortality_surveillance	unselected	100.0	100.0	100.0	100.0	100.0	100.0	92.7	1.6	high	methods_verified_published
 KE_neonatal_invasive	227	PRJNA1265413	1	Kenya	sepsis_cohort	unselected	100.0	100.0	100.0	100.0	100.0	96.0	83.7	0.0	high	methods_verified_published
 global_convergence	195	PRJNA1354878	1	Kenya|Uganda	curated_global_collection	MDR_selected	100.0	100.0	0.0	100.0	92.8	100.0	77.9	21.0	high	methods_verified_published
 MBIRA	192	PRJEB73973|PRJNA1274034	2	Ethiopia|Tanzania	sepsis_cohort	unselected	100.0	100.0	65.6	100.0	100.0	100.0	92.2	0.0	high	methods_verified_published
-ET_referral_sepsis	168	PRJNA787062	1	Ethiopia	sepsis_cohort	ESBL_carbapenemase_selected	100.0	100.0	100.0	100.0	100.0	100.0	83.9	9.5	low	CONFLICTING_PUBLICATIONS_sensitivity
+ET_referral_sepsis	168	PRJNA787062	1	Ethiopia	sepsis_cohort	unselected	100.0	100.0	100.0	100.0	100.0	100.0	83.9	9.5	low	CONFLICTING_PUBLICATIONS_sensitivity
 UG_decade_surveillance	136	PRJNA1491060	1	Uganda	routine_surveillance	MDR_selected	100.0	100.0	0.0	100.0	100.0	100.0	83.8	4.4	medium	publication_match_uncertain
 KE_newborn_transmission	132	PRJNA804332	1	Kenya	outbreak_transmission	MDR_selected	100.0	100.0	100.0	100.0	0.0	100.0	98.5	19.7	high	methods_verified_published
 TZ_BSI	118	PRJNA1405348	1	Tanzania	sepsis_cohort	unselected	100.0	100.0	0.0	100.0	0.0	100.0	48.3	0.0	high	methods_verified_published
@@ -15,7 +15,7 @@ TZ_SeqAfrica_RRH	60	PRJEB78367	1	Tanzania	routine_surveillance	unselected	100.0	
 TZ_Mwanza_WHOBPP	49	PRJNA1241466	1	Tanzania	routine_surveillance	unselected	100.0	100.0	0.0	100.0	100.0	100.0	100.0	0.0	high	
 KE_Klebsiella_AMR_virulence	41	PRJNA777842	1	Kenya	clinical_collection	unselected	100.0	100.0	0.0	100.0	100.0	100.0	68.3	2.4	medium	publication_found_no_stated_frame
 TZ_referral_MLST	28	PRJEB26616	1	Tanzania	clinical_collection	unclear	100.0	100.0	0.0	100.0	100.0	100.0	50.0	0.0	low	no_stated_selection
-unknown_carriage	27	PRJNA1307811	1	Uganda	carriage_survey	ESBL_selected	100.0	100.0	0.0	100.0	100.0	77.8	92.6	0.0	medium	no_bioproject_description
+unknown_carriage	27	PRJNA1307811	1	Uganda	one_health	ESBL_and_4GC_selected	100.0	100.0	0.0	100.0	100.0	77.8	92.6	0.0	medium	no_bioproject_description
 NeoOBS	17	PRJNA1077801|PRJNA1087366	2	Kenya|Uganda	sepsis_cohort	unselected	100.0	100.0	47.1	100.0	100.0	100.0	76.5	0.0	high	methods_verified_published
 TZ_paired_blood_faeces	16	PRJNA1254181	1	Tanzania	outbreak_transmission	unselected	100.0	100.0	100.0	100.0	100.0	100.0	100.0	0.0	high	
 FQ_ESBL_children	16	PRJNA911976	1	Tanzania	clinical_collection	ESBL_and_FQ_selected	100.0	100.0	0.0	100.0	100.0	100.0	100.0	0.0	high	

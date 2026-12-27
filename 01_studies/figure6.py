@@ -28,7 +28,7 @@ amap = amap[amap.accession.astype(str).str.match(r"GC[AF]_")]
 acc2bs = dict(zip(amap.accession.astype(str).str.split(".").str[0],
                   amap.biosample.astype(str)))
 
-mt = load("master_table_v4.tsv")
+mt = load("master_table_v5.tsv")
 prev = mt[mt.biosample.astype(str).isin(ALL)]
 B_prev = dict(zip(prev.biosample.astype(str), prev.sp_kleborate.astype(str)))
 

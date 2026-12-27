@@ -16,7 +16,7 @@ fig = plt.figure(figsize=(7.2, 6.0))
 gs = fig.add_gridspec(3, 1, height_ratios=[1.0, 1.05, 1.0], hspace=0.85)
 
 # ---- a. convergence definitions --------------------------------------
-# master_table_v4 carries only `conv` (the narrowest definition), so the
+# master_table_v5 carries only `conv` (the narrowest definition), so the
 # three published readings are computed here from their components.
 axa = fig.add_subplot(gs[0])
 for c in ["esbl", "carb", "ybt", "clb", "iuc", "rmp"]:

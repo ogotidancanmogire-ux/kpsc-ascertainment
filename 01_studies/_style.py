@@ -20,7 +20,7 @@ FOCAL, OTHER, META = "#1f4e79", "#9aa0a6", "#5f6368"
 OI = ["#0072B2", "#E69F00", "#009E73", "#CC79A7", "#56B4E9",
       "#D55E00", "#444444", "#8C6D31", "#7570B3"]
 
-TABLE = "master_table_v4.tsv"
+TABLE = "master_table_v5.tsv"
 
 
 def load(path=TABLE):

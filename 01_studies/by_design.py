@@ -1,6 +1,6 @@
 import pandas as pd
 from scipy.stats import beta, fisher_exact
-m = pd.read_csv("master_table_v4.tsv", sep="\t")
+m = pd.read_csv("master_table_v5.tsv", sep="\t")
 def ci(k, n):
     lo = beta.ppf(0.025, k, n - k + 1) if k else 0.0
     hi = beta.ppf(0.975, k + 1, n - k) if k < n else 1.0
