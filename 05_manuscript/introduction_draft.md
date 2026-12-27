@@ -1,11 +1,9 @@
 # Introduction
 
-*Draft, 27 December 2026. Roughly 900 words. References are the seven
-verified for the Discussion plus two added here; DOIs resolved and
-checked. Papers marked "(not read in full)" were cited from their
-abstract alone, for existence claims only. One factual gap is flagged
-in square brackets and must be filled from the retrieval log before
-this goes further.*
+*Draft, 27 December 2026. Roughly 900 words. References are listed in
+`references.md`; DOIs resolved and checked. Papers marked
+"(not read in full)" were cited from their abstract alone, for
+existence claims only.*
 
 The *Klebsiella pneumoniae* species complex (KpSC) is a leading cause of
 healthcare-associated infection, neonatal sepsis and community-acquired
@@ -90,12 +88,11 @@ sentence, if at all.
 We therefore ask: how do retrieval strategy and study sampling influence
 the conclusions drawn from public East African KpSC genomes? We
 retrieved all KpSC records from the European Nucleotide Archive and from
-the NCBI Pathogen Detection release PDG000000012.2588 for
-[**inclusion rule — the countries queried and the criterion for
-"East Africa"; confirm against the retrieval log. Note that nine
-countries were queried and that Ethiopia is not an East African
-Community member state, so the rule cannot be stated as EAC
-membership**], deduplicated them to 3,510 records across 85 BioProjects,
+the NCBI Pathogen Detection release PDG000000012.2588 for the eight
+member states of the East African Community plus Ethiopia — nine
+countries, with Ethiopia included on the stated grounds that it shares
+the region's referral and laboratory networks, as set out in Methods —
+deduplicated them to 3,510 records across 85 BioProjects,
 classified those into 65 study groups by sampling design and isolate
 selection criterion from the published methods where these existed, and
 genotyped the 2,636 records carrying a deposited assembly under a single

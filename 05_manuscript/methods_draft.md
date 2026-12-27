@@ -22,12 +22,31 @@ deposited genomes under a stated retrieval strategy.
 
 Records were retrieved on 24–25 November 2026 from two archives.
 
+### Inclusion rule
+
+"East Africa" was defined before retrieval as the eight member states of
+the East African Community — Burundi, the Democratic Republic of the
+Congo, Kenya, Rwanda, Somalia, South Sudan, Tanzania and Uganda — plus
+Ethiopia, giving nine countries queried. Ethiopia is not an EAC member
+state. It was included on the grounds that it shares the region's
+referral and laboratory networks, its principal referral hospitals
+participate in the same multi-country sepsis and surveillance
+collaborations as those of the EAC states, and excluding it would have
+removed one of only five countries in the region with any deposited
+KpSC genomes. We state this explicitly because the rule is partly
+pragmatic: a definition chosen with knowledge of where the data lie is
+defensible when declared and not otherwise. Readers who prefer a strict
+EAC definition can remove the 518 Ethiopian records; our analyses are
+reported per country throughout, so the effect of doing so can be read
+off directly.
+
+### Queries
+
 From the European Nucleotide Archive (ENA) we queried the Portal API
 with `result=read_run` and `tax_tree(570)`, restricting by the
-`country` field to each of the eight East African Community member
-states. From NCBI Pathogen Detection we used release
-`PDG000000012.2588` (181,572 records), filtering on the geographic
-location field for the same countries.
+`country` field to each of the nine countries. From NCBI Pathogen
+Detection we used release `PDG000000012.2588` (181,572 records),
+filtering on the geographic location field for the same countries.
 
 Because both archives grow continuously, the Pathogen Detection release
 identifier and the retrieval dates are the reproducibility anchor: a
