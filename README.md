@@ -425,7 +425,7 @@ with four reclassifications applied from published methods read on
 | Manuscript | Methods, Results, Discussion and Introduction drafted in `05_manuscript/` |
 | References | 8 verified; every DOI resolved and checked against its record |
 
-**S4 is part-done.** Every BioProject accession was searched against Europe
+**S4 is closed.** Every BioProject accession was searched against Europe
 PMC full text on 27 December 2026. 42 of 65 study groups have a citing
 paper; for 23 no indexed paper cites any of their accessions, which is a
 reproducible negative rather than a failed manual search. 538 of 2,636
@@ -444,13 +444,13 @@ now rests on five genuinely comparable cohorts.
 
 | | |
 | --- | --- |
-| Abstract | Not started. Written last, once the subset test lands. |
-| S4, remainder | 26 groups have candidate papers needing a decision on which is the source. `selection_stated`, `selection_matches` and `date_read` are blank across all 65 rows. Only a handful can move a number. |
-| Subset read test | Stratified sample of the 1,006 read-only runs. Designed and scripted (`04_reads/subset_run.sh`); not yet run. The only remaining item with real wall-clock cost. |
-| ~~Methods gaps~~ | Closed 27 December 2026. QC rule is 500 contigs or fewer; S5 is the QC-filtered union (n = 2,613). |
-| Tool citations | Six to add to `references.md`: Pathogen Detection and its release, ENA Portal API, AMRFinderPlus and database version, Kaptive, minimap2 and shovill, Clopper–Pearson. |
-| Author enquiries | Two remain. See below. |
-| Supervisor decision | Whether to keep the Discussion subsection "What this analysis got wrong". |
+| Subset read test | Stratified sample of the 1,006 read-only runs. `subset_jobs.tsv` built: 54 runs, 35.5 Gbp, 20.0 GB. Not yet run. The only remaining item with real wall-clock cost, and at measured throughput it is days rather than hours. |
+| Supervisor decision | Whether to keep the Discussion subsection "What this analysis got wrong". Sent 27 December; awaiting reply. |
+| ~~Abstract~~ | Drafted 27 December, 293 words, one gap pending the subset result. |
+| ~~S4~~ | Closed 27 December. See below. |
+| ~~Methods gaps~~ | Closed 27 December. QC rule is 500 contigs or fewer; S5 is the QC-filtered union (n = 2,613). |
+| ~~Tool citations~~ | Closed 27 December. 18 entries in `05_manuscript/kpsc_references.bib`, every DOI verified. |
+| ~~Author enquiries~~ | Not sent, and reported as such rather than pending. See below. |
 
 ### Notes on the outstanding items
 
@@ -467,14 +467,32 @@ now rests on five genuinely comparable cohorts.
   assemblies from NCBI downloaded in 79 seconds — so the constraint is
   specific to EBI's whole-file endpoint on this path, not to bandwidth and
   not to the archives.
-- **Two author enquiries remain**, and are the only route left for 424
-  genomes: KE_poultry_onehealth (288, University of Liverpool) and
-  UG_decade_surveillance (136, Makerere University Walter Reed Program).
-  Europe PMC indexes no paper citing either accession. Two of the original
-  four are resolved: TZ_SeqAfrica_RRH by the SeqAfrica programme paper
-  (10.3389/fpubh.2025.1716498) and KE_MDR_clinical by Emerging Infectious
-  Diseases 2024 (10.3201/eid3014.240370), which cites its accession and that
-  of UG_tertiary_MDR.
+- **No author enquiries were sent, and this is reported rather than left
+  pending.** Neither NCBI nor ENA publishes submitter contact details, and we
+  did not pursue institutional contacts. For four study groups totalling 305
+  genomes (11.6%) the selection criterion is therefore unverifiable from the
+  public record rather than merely unverified: KE_poultry_onehealth (288),
+  KE_NairobiRiver_CRE (9), TZ_NDM5 (6) and UG_carbapenem_resistant (2). Two
+  groups once on this list were resolved by reading instead: TZ_SeqAfrica_RRH
+  by the SeqAfrica programme paper (10.3389/fpubh.2025.1716498) and
+  KE_MDR_clinical by Emerging Infectious Diseases 2024
+  (10.3201/eid3014.240370), which cites its accession and that of
+  UG_tertiary_MDR.
+
+- **Basis of the selection classification, by genome.** From methods read in
+  full: 12 groups, 1,372 genomes (52.0%). Inferred from the BioProject
+  description: 49 groups, 959 genomes (36.4%). Unverifiable: 4 groups, 305
+  genomes (11.6%). `s4_worksheet.tsv` records which applies to every row.
+  `date_read` is a sign-off column, filled only where ODM has read the paper
+  personally; the `notes` field records assisted reads separately.
+
+- **Measured error rate of classification from archive records.** Of the 12
+  study groups whose published methods were read in full, two had been
+  misclassified from the archive record alone: ET_referral_sepsis (168
+  genomes, selection wrong) and unknown_carriage (27 genomes, design and
+  selection both wrong). That is 2 of 12 groups and 195 of 1,372 genomes,
+  14.2%. Both errors were found only by reading, and neither was visible in
+  any archive field.
 - **Do not rerun `01_studies/add_metadata.py`** without checking it first. It
   reads and writes `master_table_v5.tsv`, and if it rebuilds `design` or
   `selection` from a classification file it will silently undo the four
