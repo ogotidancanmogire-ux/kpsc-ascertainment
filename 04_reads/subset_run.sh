@@ -52,8 +52,8 @@ tail -n +2 "$JOBS" | while IFS=$'\t' read -r RUN SAMPLE FTP LAYOUT CTRY DESIGN; 
   for U in $(echo "$FTP" | tr ';' ' '); do
     F=$(basename "$U")
     timeout "${RUN_MAX_H}h" \
-      aria2c -q -x4 -s4 -k 5M -c --timeout=120 --max-tries=3 \
-             --retry-wait=10 --allow-overwrite=false --auto-file-renaming=false \
+      aria2c -q -x4 -s4 -k 5M -c --timeout=300 --max-tries=20 \
+             --retry-wait=30 --allow-overwrite=false --auto-file-renaming=false \
              -d "fastq/$RUN" -o "$F" "https://${U#ftp://}" || OK=0
   done
   BYTES=$(du -sb "fastq/$RUN" 2>/dev/null | cut -f1)

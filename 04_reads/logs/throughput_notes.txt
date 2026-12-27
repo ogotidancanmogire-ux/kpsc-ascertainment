@@ -42,3 +42,26 @@ At 27 KB/s, 20.0 GB = approximately 8.6 days of continuous transfer.
 
 This is one connection on one day. It is NOT evidence about throughput
 in other African research settings, and must not be reported as such.
+
+====================================================================
+Per-run measurements from the subset runner, 27 December 2026
+====================================================================
+Each row is a whole transfer attempt: total bytes moved divided by
+elapsed seconds, logged by subset_run.sh. These supersede the ad hoc
+single-file checks above, which were measured over short windows.
+
+  run           seconds   bytes/s      MB/s
+  SRR29773166       566   1,121,039    1.12
+  SRR29557474      1430     777,305    0.78
+  ERR8007836        535     216,959    0.22
+  SRR35321426      2381      80,903    0.08
+  SRR35321427      2947      74,115    0.07
+
+Spread: 15-fold across five runs in two hours on one connection.
+All five ended DOWNLOAD_FAILED under the original --max-tries=3: the
+transfers were progressing (116-218 MB each) when the connection
+dropped. Retries raised to 20 with a 30 s wait, and subset_loop.sh now
+repeats passes until the budget expires so aria2c -c can resume.
+
+This remains one connection on stated dates. It is NOT evidence about
+throughput in other African research settings.
