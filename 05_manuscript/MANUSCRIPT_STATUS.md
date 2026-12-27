@@ -41,14 +41,15 @@ script prints.
 
 ## Two findings that came out of closing S4
 
-**Basis of the classification, by genome.** From methods read in full: 12
-groups, 1,372 genomes (52.0%). Inferred from the BioProject description: 49
-groups, 959 (36.4%). Unverifiable: 4 groups, 305 (11.6%).
+**Basis of the classification, by genome.** From methods read in full: 17
+groups, 1,870 genomes (70.9%). Inferred from the BioProject description: 43
+groups, 461 (17.5%). No source identified: 4 groups, 305 (11.6%). Derived by
+`01_studies/make_supplementary.py`; quote what it prints.
 
-**Measured error rate of classifying from archive records.** Of the 12
+**Measured error rate of classifying from archive records.** Of the 17
 groups whose methods were read, two were misclassified: ET_referral_sepsis
 (168 genomes, selection wrong) and unknown_carriage (27, design and
-selection wrong). 2 of 12 groups, 195 of 1,372 genomes, 14.2%. Neither
+selection wrong). 2 of 17 groups, 195 of 1,870 genomes, 10.4%. Neither
 error was visible in any archive field.
 
 Both belong in the Results. The second in particular turns the paper's

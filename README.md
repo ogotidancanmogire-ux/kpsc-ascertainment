@@ -518,19 +518,26 @@ it. Nothing here is open-ended.
   UG_tertiary_MDR.
 
 - **Basis of the selection classification, by genome.** From methods read in
-  full: 12 groups, 1,372 genomes (52.0%). Inferred from the BioProject
-  description: 49 groups, 959 genomes (36.4%). Unverifiable: 4 groups, 305
-  genomes (11.6%). `s4_worksheet.tsv` records which applies to every row.
-  `date_read` is a sign-off column, filled only where ODM has read the paper
-  personally; the `notes` field records assisted reads separately.
+  full: 17 groups, 1,870 genomes (70.9%). Inferred from the BioProject
+  description: 43 groups, 461 genomes (17.5%). No source identified: 4
+  groups, 305 genomes (11.6%). These are derived in one place,
+  `01_studies/make_supplementary.py`, which writes Supplementary Table S1 and
+  prints the counts; the manuscript quotes what that script prints, so the
+  two cannot drift apart. An earlier version of this note gave 12 groups and
+  1,372 genomes (52.0%) from the worksheet's `flag` column, which had not
+  been updated after three groups were resolved by reading
+  (ET_referral_sepsis, TZ_SeqAfrica_RRH, KE_MDR_clinical); that figure could
+  not be reproduced from the repository and is withdrawn. `date_read` is a
+  sign-off column, filled only where ODM has read the paper personally.
 
-- **Measured error rate of classification from archive records.** Of the 12
+- **Measured error rate of classification from archive records.** Of the 17
   study groups whose published methods were read in full, two had been
   misclassified from the archive record alone: ET_referral_sepsis (168
   genomes, selection wrong) and unknown_carriage (27 genomes, design and
-  selection both wrong). That is 2 of 12 groups and 195 of 1,372 genomes,
-  14.2%. Both errors were found only by reading, and neither was visible in
-  any archive field.
+  selection both wrong). That is 2 of 17 groups and 195 of 1,870 genomes,
+  10.4%. Both errors were found only by reading, and neither was visible in
+  any archive field. The denominator is whatever `make_supplementary.py`
+  prints, so this rate can be regenerated rather than taken on trust.
 - **The four reclassifications are guarded in code, not by this note.**
   `01_studies/check_table.py` asserts that each is present in
   `master_table_v5.tsv`, and `_style.py`'s `load()` calls it, so any script

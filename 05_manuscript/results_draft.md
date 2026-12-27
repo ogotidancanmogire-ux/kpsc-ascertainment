@@ -210,10 +210,12 @@ approximately two further complex members.
 
 Classifying a study group by design and selection criterion requires a
 source. For the 64 groups in this corpus the source differs, and we
-record which applies to every row. For 12 groups and 1,372 genomes
-(52.0%) we read the published methods in full. For 49 groups and 959
-genomes (36.4%) we read no methods and classified from the BioProject
-description alone. For 4 groups and 305 genomes (11.6%) the isolate-selection criterion
+record which applies to every row, and the assignment is derived in a
+single script (`make_supplementary.py`) so that the manuscript and
+Supplementary Table S1 cannot drift apart. For 17 groups and 1,870
+genomes (70.9%) we read the published methods in full. For 43 groups and
+461 genomes (17.5%) we read no methods and classified from the
+BioProject description alone. For 4 groups and 305 genomes (11.6%) the isolate-selection criterion
 could not be verified from the public records examined using the search
 strategy documented above: no paper citing the accessions was identified
 in Europe PMC's indexed full text, and neither archive publishes a
@@ -223,25 +225,25 @@ considered and discontinued, since no contact address is published for
 these deposits and no corresponding author was identified.
 
 Reading the methods changed the classification more often than we
-expected. Of the 12 groups whose publications we read in full, 2 had
+expected. Of the 17 groups whose publications we read in full, 2 had
 been misclassified from the archive record: a four-hospital Ethiopian
 sepsis collection recorded as ESBL and carbapenemase-selected, whose
 publication states that all 301 Enterobacteriaceae isolated from 1,416
 patients were sequenced; and a Ugandan collection recorded as an
 ESBL-selected carriage survey, which is in fact a One Health collection
 under a double screen, ESBL-positive and then cefepime-resistant. That
-is 2 of 12 groups and 195 of 1,372 genomes, 14.2%. Neither error was
+is 2 of 17 groups and 195 of 1,870 genomes, 10.4%. Neither error was
 visible in any archive field, and the two ran in opposite directions:
 one made the corpus appear more selected than it was, the other less.
 
-This rate must be read with its own selection in mind. The 12 groups we
+This rate must be read with its own selection in mind. The 17 groups we
 read were not drawn at random. They were chosen because they carried the
 most weight — the largest contributors to each stratum, and the groups
 whose misclassification would move a published figure. The error rate
 among the groups most worth checking is therefore not an unbiased
 estimate of the error rate across all 64, and we do not offer it as one.
 What it establishes is narrower and still substantial: among the
-classifications that mattered most, roughly one in six was wrong, and
+classifications that mattered most, roughly one in nine was wrong, and
 every one of them was wrong in a way no archive field disclosed.
 
 ## A literature-first retrieval is the most incomplete of all

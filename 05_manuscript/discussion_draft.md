@@ -24,16 +24,16 @@ records, in ways structured by country.
 
 Underneath all of these sits a finding about the record itself. We
 classified every study group by sampling design and isolate selection
-criterion, as any reanalyst must. For just over half the genomes we were
-able to read the source publication; for a further 36% we classified
-from the BioProject description alone; and for 12% no source exists to
-read at all. Where we did read, the archive record had been wrong about
-2 of 12 study groups, 14.2% of those genomes. Those 12 were the groups
-whose classification carried the most weight rather than a random
-sample, so the figure is not an unbiased error rate. But it means that
-among the classifications on which our own headline numbers depended,
-roughly one in six was wrong, and none of the errors was visible in any
-archive field.
+criterion, as any reanalyst must. For 71% of the genomes we were able to
+read the source publication; for a further 17% we classified from the
+BioProject description alone; and for 12% we identified no source to
+read. Where we did read, the archive record had been wrong about 2 of 17
+study groups, 10.4% of those genomes. Those 17 were the groups whose
+classification carried the most weight rather than a random sample, so
+the figure is not an unbiased error rate. But it means that among the
+classifications on which our own headline numbers depended, roughly one
+in nine was wrong, and none of the errors was visible in any archive
+field.
 
 That public pathogen genome collections are selected rather than
 sampled is not a new observation. In the closest prior treatment we
@@ -224,10 +224,12 @@ those groups inverts its argument.
 
 ## What this analysis got wrong
 
-*[Optional subsection — see note below.]*
-
 During this analysis our own pipeline produced four plausible,
-internally consistent and wrong results. A metadata-completeness check
+internally consistent and wrong results. These are distinct from the
+four reclassifications reported in the Results, which concern how we
+classified published studies; the errors below are faults in our own
+code and intermediate data, found and corrected before any result was
+finalised. A metadata-completeness check
 reported 100% because the null marker in that field was not one we had
 tested for. A misannotation rate pooled two samples, one of which had
 been selected on the outcome being measured. A join between archives
