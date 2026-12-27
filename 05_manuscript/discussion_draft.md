@@ -14,7 +14,7 @@ claims most commonly drawn from it. No dominant *Klebsiella pneumoniae*
 species complex lineage is identifiable: the three leading sequence
 types are separated by three genomes, and which one leads depends on
 the archive queried and on which individual studies are included.
-Resistance prevalence varies 147-fold across isolate-selection strata
+Resistance prevalence varies 47-fold across isolate-selection strata
 and three orders of magnitude across competing definitions of
 convergence applied to the same genomes. Study design and isolate
 selection are so strongly associated that the carriage-versus-invasive
@@ -36,7 +36,7 @@ found trends robust to that distinction, with a mean absolute difference
 in resistance estimates of 3.16% between the full and non-selected sets.
 Our finding differs in magnitude rather than in kind, and the difference
 is instructive: for carbapenemase in this organism and region the
-selection gradient spans 147-fold, not 3%. We also depart from that
+selection gradient spans 47-fold, not 3%. We also depart from that
 study in keeping records of unknown selection status as their own
 stratum rather than folding them into the selected group, because 23% of
 this corpus falls there and the assumption made about it drives the
@@ -104,13 +104,34 @@ metadata would leave the contrast unidentifiable. Identifiability is a
 property of what was deposited, not of how it was described.
 
 Second, conditioning on everything the record discloses leaves the
-disagreement intact. Among five unscreened neonatal and paediatric
-sepsis cohorts — identical design, identical selection — ESBL prevalence
-ranges from 48.3% to 92.7%. We cannot say what drives that range.
+disagreement intact. Among five unscreened sepsis cohorts — all
+cohorts of living patients with clinically suspected sepsis, all
+depositing unscreened isolates — ESBL prevalence ranges from 48.3% to
+92.2%. We cannot say what drives that range.
 Unmeasured study-level factors, genuine epidemiological differences
 between these settings, or both are compatible with the data. But
 whatever the cause, it is not something fuller reporting of design and
-selection would have captured, because both were already held fixed.
+selection would have captured, because both were already held fixed
+across these five.
+
+Arriving at those five required a correction that makes the point more
+sharply than the result does. A sixth collection, which we had
+classified as a sepsis cohort and which carried the highest ESBL
+prevalence of the six, turned out on reading its methods to be
+post-mortem mortality surveillance: every isolate came from a child who
+died. Sampling on death is sampling on severity, and it does not belong
+beside cohorts of living patients. The source publication said so
+plainly. What hid it was not a gap in the record but our own controlled
+vocabulary, in which a single `sepsis_cohort` category was wide enough
+to hold two incompatible sampling frames.
+
+This sharpens the argument rather than weakening it. The remedy usually
+proposed for ascertainment problems is richer structured metadata drawn
+from controlled vocabularies. But a vocabulary is a set of categories
+chosen in advance, and any such set will be too coarse somewhere. Ours
+was. The information that would have prevented the error existed only
+in free-text methods, which no retrieval query reads and no archive
+field captures.
 
 ## Filters are sampling decisions
 
@@ -232,7 +253,7 @@ report the number of independent sources contributing to each summary
 statistic alongside the raw genome count
 ([Cerdeira et al. 2026](https://doi.org/10.1093/nar/gkaf1101)). Our
 results quantify why both matter — the first moves carbapenemase
-prevalence 147-fold, and the second is the quantity that actually sets
+prevalence 47-fold, and the second is the quantity that actually sets
 the width of a regional confidence interval. We would add assembly
 provenance as a third, on the evidence of Result 13.
 

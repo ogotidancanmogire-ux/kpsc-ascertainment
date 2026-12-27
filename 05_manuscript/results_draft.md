@@ -9,7 +9,7 @@ current numbering. Square brackets mark values to confirm.*
 Retrieval returned 3,510 deduplicated BioSamples from five East African
 countries, of which 2,636 (75.1%) carried a deposited assembly and were
 genotyped (Figure 1). These came from 85 BioProjects consolidated into
-65 study groups, of which 53 contributed at least one assembly; the
+64 study groups, of which 53 contributed at least one assembly; the
 remaining twelve deposited reads only and are therefore absent from
 every analysis below.
 
@@ -57,13 +57,22 @@ ten contributing studies, 20.17 at twenty and 10.27 at thirty.
 
 ## Prevalence estimates depend on selection, not epidemiology
 
-Carbapenemase prevalence ranges 147-fold across selection strata
-(Figure 3a): 0.6% among unselected genomes (n = 995, CI 0.2–1.3), 0.7%
-among ESBL-selected (n = 411), 9.5% among MDR-selected (n = 975,
-7.8–11.6), 10.1% among ESBL and carbapenemase-selected (n = 169) and
-88.9% among carbapenem-selected (n = 18, 65.3–98.6). The two largest and
-most precisely estimated strata, unselected and MDR-selected, differ
-16-fold. Across archives the same quantity moves less but still moves:
+Carbapenemase prevalence ranges 47-fold across selection strata with at
+least fifteen genomes (Figure 3a): 0.78% among ESBL-selected (n = 384,
+CI 0.16–2.27), 1.89% among unselected (n = 1,163, 1.19–2.85), 9.54%
+among MDR-selected (n = 975, 7.77–11.56) and 88.9% among
+carbapenem-selected (n = 18, 65.29–98.62). The two largest and most
+precisely estimated strata, unselected and MDR-selected, differ 5-fold.
+Two further strata contain a single genome each and are excluded from
+these comparisons.
+
+The upper stratum requires a caveat we state here rather than leave to
+a reader. It comprises eighteen genomes, so its interval spans 65.3% to
+98.6%; and of those eighteen, one has a source publication we were able
+to read, nine come from a deposit with no publication at all, and the
+remainder are classified from BioProject titles. The direction of the
+gradient is not in doubt, but its upper endpoint is neither precise nor
+independently verifiable. Across archives the same quantity moves less but still moves:
 ESBL carriage is 88.09% under S1 and 79.31% under S2, and aerobactin
 0.50% against 1.62% — a 3.2-fold difference in the marker that defines
 hypervirulence.
@@ -81,10 +90,10 @@ carbapenemase 141 (5.35%), *clb* 5 (0.19%), *iuc* 25 (0.95%) and
 ## Study design and isolate selection cannot be separated
 
 Design and selection are strongly associated in this corpus (Cramér's
-V = 0.661; χ² = 10,377, df = 126). 94.6% of carriage-survey genomes come
-from ESBL-screened collections and 82.3% of sepsis-cohort genomes from
+V = 0.637; χ² = 10,683, df = 150). 94.2% of carriage-survey genomes come
+from ESBL-screened collections and 99.3% of sepsis-cohort genomes from
 unscreened ones (Figure 3c). A comparison of ESBL carriage between the
-two designs gives an odds ratio of 0.18 (p = 1.1 × 10⁻¹³), but that
+two designs gives an odds ratio of 0.14 (p = 6.3 × 10⁻¹⁷), but that
 difference cannot be attributed to design rather than to screening,
 because no carriage survey deposited unscreened isolates and
 essentially no sepsis cohort deposited screened ones. This is a limit on
@@ -93,15 +102,24 @@ invasive isolates do not differ biologically — a question this corpus
 cannot address in either direction.
 
 Conditioning on both axes does not resolve the disagreement between
-studies. Within the five unscreened neonatal and paediatric sepsis
-cohorts — identical design, identical selection, n = 802 — ESBL
-prevalence ranges from 48.3% to 92.7% (χ² = 130.4, df = 4,
-p = 3.2 × 10⁻²⁷; Figure 4a). The pooled estimate describes none of the
+studies. Within the five unscreened sepsis cohorts — all cohorts of
+living patients with clinically suspected sepsis, all depositing
+unscreened isolates, n = 722 — ESBL prevalence ranges from 48.3%
+(CI 39.0–57.7) to 92.2% (87.4–95.6) (χ² = 95.8, df = 4,
+p = 7.7 × 10⁻²⁰; Figure 4a). The pooled estimate describes none of the
 five. Design and selection as recorded therefore do not account for the
-spread, so fuller reporting of those two variables would not resolve it;
-what does account for it is not established here, and unmeasured
-study-level factors, genuine epidemiological differences between
-settings, or both remain compatible with these data.
+spread; what does account for it is not established here, and
+unmeasured study-level factors, genuine epidemiological differences
+between settings, or both remain compatible with these data.
+
+Arriving at that comparison required a correction worth reporting. A
+sixth collection initially classified as a sepsis cohort is in fact
+post-mortem mortality surveillance, sampling only children who died,
+and it carried the highest ESBL prevalence of the original six at
+92.7%. Sampling on death is sampling on severity. The difference was
+stated plainly in the source publication; what obscured it was our own
+design vocabulary, in which one `sepsis_cohort` category admitted two
+incompatible sampling frames.
 
 No between-country comparison is identifiable either. Of ten country
 pairs, eight have no study sampling both. Tanzania–Uganda has arms of
