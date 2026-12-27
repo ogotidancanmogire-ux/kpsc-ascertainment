@@ -1,0 +1,175 @@
+# Results
+
+*Draft, 27 December 2026. Thirteen results in six subsections, ordered
+so each depends only on what precedes it. Figure callouts match the
+current numbering. Square brackets mark values to confirm.*
+
+## The corpus
+
+Retrieval returned 3,510 deduplicated BioSamples from five East African
+countries, of which 2,636 (75.1%) carried a deposited assembly and were
+genotyped (Figure 1). These came from 85 BioProjects consolidated into
+65 study groups, of which 53 contributed at least one assembly; the
+remaining twelve deposited reads only and are therefore absent from
+every analysis below.
+
+Sampling is heavily concentrated. Kenya contributes 1,355 of the 2,636
+analysed genomes and Rwanda contributes three, although Rwanda has 30
+deposited records — the difference is assembly availability, to which we
+return. Within each country, the largest two study groups supply between
+47.7% (Kenya) and 80.3% (Ethiopia) of that country's genomes
+(Figure 5c).
+
+Metadata completeness, counting a field as populated only where it holds
+a usable value rather than a null marker, averages 97.6% for collection
+date, 85.5% for host and 79.0% for isolation source across study groups,
+with groups at 0% on each. Completeness measured this way still
+overstates usability: `collection_date` is present for every genome but
+resolves to a full date for only 1,805 of 2,636, with 587 carrying a
+year alone and 180 given as ranges; and `isolation_source` holds 57
+distinct free-text strings for approximately eight real categories,
+including both `blood` (547) and `Human blood sample` (168), and both
+`stool` (371) and `feces` (178).
+
+## No dominant lineage is identifiable
+
+Across the union corpus the three most frequent sequence types are ST17
+(156 genomes, 5.92%, 95% CI 5.05–6.89), ST39 (153, 5.80%, 4.94–6.77) and
+ST147 (145, 5.50%, 4.66–6.44). Three genomes separate first place from
+second and eleven separate first from third; the intervals overlap
+almost entirely.
+
+Rank order is not stable under either of the two perturbations we
+applied. Across archives, ENA alone returns ST39, ST147, ST1741, ST17
+and ST397 as its five most frequent lineages, while Pathogen Detection
+alone returns ST17, ST307, ST39, ST3296 and ST14 — two of five are
+shared (Figure 2b). Under leave-one-study-out over the full corpus,
+three different sequence types take first place across 54 leave-outs
+(Figure 4b): the identity of the region's leading lineage is determined
+by which laboratories happened to deposit.
+
+Study-level rarefaction shows why. Sequence-type richness accumulates
+with contributing study groups rather than with genomes, and the curve
+is still climbing at 53 studies (Figure 4c). The effective sample size
+for these estimates is the number of studies, not the number of genomes:
+the 95% interval on ESBL prevalence is 32.99 percentage points wide at
+ten contributing studies, 20.17 at twenty and 10.27 at thirty.
+
+## Prevalence estimates depend on selection, not epidemiology
+
+Carbapenemase prevalence ranges 147-fold across selection strata
+(Figure 3a): 0.6% among unselected genomes (n = 995, CI 0.2–1.3), 0.7%
+among ESBL-selected (n = 411), 9.5% among MDR-selected (n = 975,
+7.8–11.6), 10.1% among ESBL and carbapenemase-selected (n = 169) and
+88.9% among carbapenem-selected (n = 18, 65.3–98.6). The two largest and
+most precisely estimated strata, unselected and MDR-selected, differ
+16-fold. Across archives the same quantity moves less but still moves:
+ESBL carriage is 88.09% under S1 and 79.31% under S2, and aerobactin
+0.50% against 1.62% — a 3.2-fold difference in the marker that defines
+hypervirulence.
+
+Convergence of resistance and virulence spans three orders of magnitude
+across three published definitions applied to the same 2,636 genomes
+(Figure 5a): 1,159 genomes (43.97%) under D1, 10 (0.38%) under D2 and 2
+(0.08%) under D3. The step from D1 to D2 is 116-fold and arises entirely
+from whether yersiniabactin counts, a determinant carried by 1,244
+genomes (47.19%) and not a hypervirulence marker on its own. Component
+prevalences on the same denominator are ESBL 2,230 (84.60%),
+carbapenemase 141 (5.35%), *clb* 5 (0.19%), *iuc* 25 (0.95%) and
+*rmpADC* 19 (0.72%).
+
+## Study design and isolate selection cannot be separated
+
+Design and selection are strongly associated in this corpus (Cramér's
+V = 0.661; χ² = 10,377, df = 126). 94.6% of carriage-survey genomes come
+from ESBL-screened collections and 82.3% of sepsis-cohort genomes from
+unscreened ones (Figure 3c). A comparison of ESBL carriage between the
+two designs gives an odds ratio of 0.18 (p = 1.1 × 10⁻¹³), but that
+difference cannot be attributed to design rather than to screening,
+because no carriage survey deposited unscreened isolates and
+essentially no sepsis cohort deposited screened ones. This is a limit on
+what these data can measure. It is not evidence that carriage and
+invasive isolates do not differ biologically — a question this corpus
+cannot address in either direction.
+
+Conditioning on both axes does not resolve the disagreement between
+studies. Within the five unscreened neonatal and paediatric sepsis
+cohorts — identical design, identical selection, n = 802 — ESBL
+prevalence ranges from 48.3% to 92.7% (χ² = 130.4, df = 4,
+p = 3.2 × 10⁻²⁷; Figure 4a). The pooled estimate describes none of the
+five. Design and selection as recorded therefore do not account for the
+spread, so fuller reporting of those two variables would not resolve it;
+what does account for it is not established here, and unmeasured
+study-level factors, genuine epidemiological differences between
+settings, or both remain compatible with these data.
+
+No between-country comparison is identifiable either. Of ten country
+pairs, eight have no study sampling both. Tanzania–Uganda has arms of
+five and four genomes. Ethiopia–Tanzania rests on a single study that is
+clonal at both sites (78% ST1741 in Tanzania, 77% ST3296 in Ethiopia),
+and Kenya–Uganda rests mainly on an MDR-selected global collection.
+
+## Quality filters act on studies, not records
+
+Three filters routinely presented as quality criteria each operate at
+the level of the study rather than the record.
+
+**Assembly availability** varies from 91.7% in Kenya to 10.0% in Rwanda.
+The 874 read-only records are not a random slice: they comprise 1,006
+runs concentrated in Ethiopian sepsis cohorts (299) and Tanzanian
+carriage surveys (252), and 80 of the 86 environmental runs are Ugandan.
+
+**Metadata completeness** removes 19% of genomes but 30% of study
+groups.
+
+**Quality control** cannot act neutrally because the corpus contains two
+kinds of object. Pathogen Detection assembles the reads it ingests, so
+1,617 of 2,636 assemblies (61.3%) were generated centrally by NCBI
+rather than by the depositing group, and the proportion is
+country-structured: 95.6% of Ethiopian genomes against 3.4% of Ugandan.
+The two routes do not produce equivalent output — NCBI assemblies carry
+1.53 times the N50 and a third fewer contigs — and none of the 1,617
+failed quality control while 23 of 1,019 submitter assemblies did
+(Fisher's exact p = 2.8 × 10⁻¹⁰; submitter failure rate 2.26%, CI
+1.44–3.37). A quality threshold applied to these data therefore cannot
+remove an NCBI-assembled genome; it can only remove a
+submitter-assembled one, and so acts selectively on Uganda and Tanzania.
+Genotyping is unaffected: K locus typeability is 98.3% in both groups, O
+locus 99.6% against 99.5%, and unassignable sequence types 5.38% against
+5.99%. The effect therefore governs which genomes a filter retains, not
+what the retained genomes are found to carry.
+
+## Provenance and species identity in the public record
+
+Provenance could not be determined for 805 genomes (23%), which sit in
+study groups with no publication, with contradictory publications, or
+with no matchable paper. These are disproportionately
+surveillance-programme and capacity-building deposits — precisely the
+records a reanalyst would default to treating as unselected.
+
+Species identity is also archive-dependent. ENA holds 180 East African
+*Klebsiella* records whose submitted species name falls outside the
+complex, 120 of them *K. oxytoca*. Of the 116 that carry a deposited
+assembly and could therefore be genotyped, 48 are genuine complex
+members, 45 are genuinely outside it and 23 cannot be assigned a species
+by Kleborate at all; the remaining 64 have no assembly in either archive
+and cannot be checked by anyone (Figure 6). An ENA query filtered on the
+submitted species name — the conventional approach, and this study's S1
+— discards all 48. The union with Pathogen Detection recovers 46 of
+them, because NCBI assigns taxonomy by average nucleotide identity
+rather than accepting the submitted string. Among records that no
+archive had already corrected, the misannotation rate is 2 of 70 (2.9%,
+CI 0.3–9.9), so the 64 uncheckable records are expected to contain
+approximately two further complex members.
+
+## [S4: publication-harvested retrieval]
+
+[In progress. Report the corpus S4 yields, how it differs from S1 and
+S3, and how often the source publication's stated selection criterion
+matches the classification assigned from the archive record.]
+
+## [Feasibility of the read-only records]
+
+[Subset test results: per-stratum download failures, assembly failures
+and unattempted records, with denominators. Claim nothing beyond the
+sampled records.]
