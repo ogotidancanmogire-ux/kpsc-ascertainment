@@ -99,9 +99,21 @@ in. Neither constraint is documented upstream. The full environment is
 pinned in `environment.yml`.
 
 Assembly quality was assessed from contig count, N50, total assembly
-length, GC content and ambiguous base count. [State the QC thresholds
-applied.] 2,613 of 2,636 assemblies passed; all 23 failures were
-assemblies deposited by the originating group, and none were
+length, GC content and ambiguous base count. A single exclusion rule was
+applied: assemblies of more than 500 contigs were failed. 2,613 of 2,636
+assemblies passed. All 23 failures were assemblies deposited by the
+originating group and none were NCBI-generated; 18 of the 23 came from a
+single submitter, and 21 of 23 were Tanzanian. No assembly was excluded on
+length, N50, GC content or ambiguous bases, and the highest contig count
+among retained assemblies is 500.
+
+We note separately that Kleborate's own `QC_warnings` field flags 193
+assemblies for ambiguous bases, and that this flag too is absent from all
+1,617 NCBI-generated assemblies and present in 193 of 1,019
+submitter-deposited ones. We did not use it as an exclusion criterion. It
+is reported here because it is a second, larger instance of the pattern
+documented in Result 13, and because an analyst who did adopt it as a
+filter would remove eight times as many genomes, again none of them
 NCBI-generated.
 
 ## Study classification
@@ -142,7 +154,8 @@ group, is provided as a supplementary table.
 - **S3** union of S1 and S2, deduplicated on BioSample (n = 2,636).
 - **S4** accessions harvested from the methods and data-availability
   sections of the source publications [in progress].
-- **S5** [state definition].
+- **S5** S3 restricted to assemblies passing quality control, defined as
+  500 contigs or fewer (n = 2,613).
 - **S6** S3 extended to records whose submitted species name falls
   outside the complex, genotyped to establish true membership.
 - **S7** S3 restricted to *K. pneumoniae sensu stricto* (n = 2,363).

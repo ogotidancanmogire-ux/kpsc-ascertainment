@@ -15,7 +15,7 @@ import glob
 import numpy as np
 import pandas as pd
 
-PER_STRATUM = 6          # records sampled per non-empty stratum
+PER_STRATUM = 2          # records sampled per non-empty stratum
 SEED = 20261202
 COUNTRIES = ["Kenya", "Uganda", "Tanzania", "Ethiopia", "Rwanda"]
 

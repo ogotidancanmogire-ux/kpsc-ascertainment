@@ -419,7 +419,7 @@ with four reclassifications applied from published methods read on
 | --- | --- |
 | Retrieval and deduplication | 3,510 BioSamples from two archives, 24–25 November 2026 |
 | Genotyping | 2,636 assemblies, 11h35m on one workstation, no HPC |
-| Retrieval strategies built | S1, S2, S3, S6, S7, S8 |
+| Retrieval strategies built | S1, S2, S3, S5, S6, S7, S8 (all but S4) |
 | Analyses | 13 results: lineage ranking, archive comparison, convergence definitions, filters, effective sample size, country pairs, provenance, selection gradient, design–selection aliasing, within-stratum heterogeneity, species-name retrieval, assembly provenance |
 | Figures | 1 to 6, plus the reporting checklist |
 | Manuscript | Methods, Results, Discussion and Introduction drafted in `05_manuscript/` |
@@ -447,7 +447,7 @@ now rests on five genuinely comparable cohorts.
 | Abstract | Not started. Written last, once the subset test lands. |
 | S4, remainder | 26 groups have candidate papers needing a decision on which is the source. `selection_stated`, `selection_matches` and `date_read` are blank across all 65 rows. Only a handful can move a number. |
 | Subset read test | Stratified sample of the 1,006 read-only runs. Designed and scripted (`04_reads/subset_run.sh`); not yet run. The only remaining item with real wall-clock cost. |
-| Methods gaps | QC thresholds applied; definition of strategy S5. |
+| ~~Methods gaps~~ | Closed 27 December 2026. QC rule is 500 contigs or fewer; S5 is the QC-filtered union (n = 2,613). |
 | Tool citations | Six to add to `references.md`: Pathogen Detection and its release, ENA Portal API, AMRFinderPlus and database version, Kaptive, minimap2 and shovill, Clopper–Pearson. |
 | Author enquiries | Two remain. See below. |
 | Supervisor decision | Whether to keep the Discussion subsection "What this analysis got wrong". |
