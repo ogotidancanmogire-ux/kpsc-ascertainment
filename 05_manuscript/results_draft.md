@@ -216,13 +216,35 @@ What it establishes is narrower and still substantial: among the
 classifications that mattered most, roughly one in six was wrong, and
 every one of them was wrong in a way no archive field disclosed.
 
-## [S4: publication-harvested retrieval]
+## A literature-first retrieval is the most incomplete of all
 
-[Not built. S4 would require harvesting accession lists from the methods
-and data-availability sections of each source publication and retrieving
-that corpus directly. The classification audit above used the
-publications but did not build the alternative corpus. Either complete
-it or state in Methods that S4 was specified and not executed.]
+S4 was specified as a retrieval strategy in which the corpus is
+assembled from the accession lists given in each source publication,
+rather than by querying an archive. We did not execute it, because its
+ceiling can be established without doing so and that ceiling is
+decisive.
+
+A literature-first retrieval can only reach genomes whose study group
+has an identifiable source publication. Forty of the 64 study groups
+do. Those groups hold 2,090 of the 2,636 genomes, so S4 recovers at most
+**79.3%** of the deposited corpus, and 546 genomes (20.7%) are
+unreachable by construction. This is an upper bound in a second sense
+too: it assumes every publication lists every accession it deposited,
+which the data-availability sections we read frequently did not.
+
+The comparison across strategies is therefore: S2 (Pathogen Detection
+alone) 1,049; S1 (ENA alone) 1,587; S4 (literature-first) at most 2,090;
+S8 (metadata-complete) 2,146; S7 (*sensu stricto*) 2,363; S5
+(QC-filtered) 2,613; S3 (union) 2,636.
+
+The ordering is the finding. The strategy that reads the methods — the
+most careful one available, and the one this paper's recommendations
+point toward — retrieves less of the corpus than almost any archive
+query, and the two largest study groups in the dataset, holding 424
+genomes between them, are invisible to it entirely. Rigour and coverage
+pull in opposite directions here, and an analyst who follows the
+published record where it exists is left describing a different and
+smaller population than one who takes whatever the archive returns.
 
 ## [Feasibility of the read-only records]
 

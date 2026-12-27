@@ -153,10 +153,12 @@ group, is provided as a supplementary table.
 - **S2** NCBI Pathogen Detection alone (n = 1,049).
 - **S3** union of S1 and S2, deduplicated on BioSample (n = 2,636).
 - **S4** accessions harvested from the methods and data-availability
-  sections of the source publications. Specified in advance but not
-  executed: the source publications were used to audit the study-group
-  classification (see Results) rather than to assemble an alternative
-  corpus, and no S4 retrieval was performed.
+  sections of the source publications. Specified in advance and not
+  executed as a retrieval: its ceiling is determined by how many study
+  groups have an identifiable source publication at all, which is 40 of
+  64, holding 2,090 genomes. We report that bound (n ≤ 2,090) rather
+  than the harvested corpus, and used the publications instead to audit
+  the study-group classification (see Results).
 - **S5** S3 restricted to assemblies passing quality control, defined as
   500 contigs or fewer (n = 2,613).
 - **S6** S3 extended to records whose submitted species name falls

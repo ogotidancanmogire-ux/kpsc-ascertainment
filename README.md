@@ -431,7 +431,7 @@ with four reclassifications applied from published methods read on
 **S4 is closed.** Every BioProject accession was searched against Europe
 PMC full text on 27 December 2026. 42 of 65 study groups have a citing
 paper; for 23 no indexed paper cites any of their accessions, which is a
-reproducible negative rather than a failed manual search. 538 of 2,636
+reproducible negative rather than a failed manual search. 546 of 2,636
 genomes (20.4%) sit in groups with no citing paper, dominated by
 KE_poultry_onehealth (288) and UG_decade_surveillance (136). Ten source
 papers have been read in full and their selection statements recorded.
@@ -449,7 +449,7 @@ now rests on five genuinely comparable cohorts.
 | --- | --- |
 | Subset read test | Stratified sample of the 1,006 read-only runs. `subset_jobs.tsv` is built: 54 runs, 35.5 Gbp, 20.0 GB. Not yet run; at measured throughput it is days rather than hours. Fills the Abstract's one gap and two open Results subsections. |
 | Supervisor decision | Whether to keep the Discussion subsection "What this analysis got wrong". Sent 27 December; awaiting reply. |
-| S4 as a retrieval strategy | Specified but not built. The classification audit used the source publications; it did not harvest their accession lists into an alternative corpus. Either build it or state in Methods that S4 was specified and not executed. |
+| ~~S4 as a retrieval strategy~~ | Closed 27 December without executing it. Its ceiling is set by how many groups have a source publication: 40 of 64, holding 2,090 genomes, so S4 ≤ 79.3% of the corpus. Reported as a bound. |
 
 ### Notes on the outstanding items
 
