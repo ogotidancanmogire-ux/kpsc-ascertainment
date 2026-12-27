@@ -22,6 +22,19 @@ contrast cannot be measured at all. And the quality filters an analyst
 would reach for to improve such a corpus act on studies rather than
 records, in ways structured by country.
 
+Underneath all of these sits a finding about the record itself. We
+classified every study group by sampling design and isolate selection
+criterion, as any reanalyst must. For just over half the genomes we were
+able to read the source publication; for a further 36% we classified
+from the BioProject description alone; and for 12% no source exists to
+read at all. Where we did read, the archive record had been wrong about
+2 of 12 study groups, 14.2% of those genomes. Those 12 were the groups
+whose classification carried the most weight rather than a random
+sample, so the figure is not an unbiased error rate. But it means that
+among the classifications on which our own headline numbers depended,
+roughly one in six was wrong, and none of the errors was visible in any
+archive field.
+
 That public pathogen genome collections are selected rather than
 sampled is not a new observation. In the closest prior treatment we
 found, resistance trends in *Escherichia coli* from food animals were
@@ -94,8 +107,8 @@ packages were built for this purpose
 [Eloe-Fadrosh et al. 2024](https://doi.org/10.1007/978-1-0716-3838-5_20),
 not read in full).
 These are worth doing, and our reporting checklist is offered in that
-spirit. But two of our results suggest reporting alone would not resolve
-the problem.
+spirit. But three of our results suggest reporting alone would not
+resolve the problem.
 
 First, design and selection are not separable in the deposited corpus.
 No carriage survey deposited unscreened isolates and essentially no
@@ -113,6 +126,17 @@ between these settings, or both are compatible with the data. But
 whatever the cause, it is not something fuller reporting of design and
 selection would have captured, because both were already held fixed
 across these five.
+
+Third, and most directly, reporting had already happened for the cases
+where we found errors. The two study groups we misclassified both had
+published methods, and those methods stated the sampling frame plainly.
+The information was reported; it simply was not in the archive, and
+nothing in the archive indicated that the archive was wrong. A
+reanalyst querying the archive and reading its fields — which is what
+retrieval at scale means — would have inherited both errors with no
+signal that anything was amiss. Fuller deposit metadata would help only
+if deposits were corrected when the methods paper appeared, which is
+not how either archive works.
 
 Arriving at those five required a correction that makes the point more
 sharply than the result does. A sixth collection, which we had

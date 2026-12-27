@@ -153,7 +153,10 @@ group, is provided as a supplementary table.
 - **S2** NCBI Pathogen Detection alone (n = 1,049).
 - **S3** union of S1 and S2, deduplicated on BioSample (n = 2,636).
 - **S4** accessions harvested from the methods and data-availability
-  sections of the source publications [in progress].
+  sections of the source publications. Specified in advance but not
+  executed: the source publications were used to audit the study-group
+  classification (see Results) rather than to assemble an alternative
+  corpus, and no S4 retrieval was performed.
 - **S5** S3 restricted to assemblies passing quality control, defined as
   500 contigs or fewer (n = 2,613).
 - **S6** S3 extended to records whose submitted species name falls

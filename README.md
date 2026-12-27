@@ -449,7 +449,7 @@ now rests on five genuinely comparable cohorts.
 | --- | --- |
 | Subset read test | Stratified sample of the 1,006 read-only runs. `subset_jobs.tsv` is built: 54 runs, 35.5 Gbp, 20.0 GB. Not yet run; at measured throughput it is days rather than hours. Fills the Abstract's one gap and two open Results subsections. |
 | Supervisor decision | Whether to keep the Discussion subsection "What this analysis got wrong". Sent 27 December; awaiting reply. |
-| Two new findings to write up | The basis-of-classification split and the 14.2% misclassification rate, both below, are recorded here but not yet in the Results. |
+| S4 as a retrieval strategy | Specified but not built. The classification audit used the source publications; it did not harvest their accession lists into an alternative corpus. Either build it or state in Methods that S4 was specified and not executed. |
 
 ### Notes on the outstanding items
 
