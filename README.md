@@ -467,11 +467,19 @@ now rests on five genuinely comparable cohorts.
   reanalyses. One retracted paper surfaced this way and is excluded. Candidate
   papers still require reading before a row is closed.
 - **The 874 read-only records.** Assembly is blocked by transfer throughput,
-  not by compute. Whole-file requests to ENA run at roughly 1 KB/s from this
-  network while ranged requests to the same files run at 1.4 MB/s, and 70
-  assemblies from NCBI downloaded in 79 seconds — so the constraint is
-  specific to EBI's whole-file endpoint on this path, not to bandwidth and
-  not to the archives.
+  not by compute. Measured 27 December 2026 on the same connection within one
+  afternoon: read data arrived at 27 KiB/s from EBI (aria2c, 4.7 MiB of a
+  297 MiB run in 3 min 13 s) and at 28 KB/s from NCBI (`prefetch`, 169 MB in
+  101 min), while 70 assemblies from NCBI downloaded in 79 s, about 4.9 MB/s.
+  Both major archives therefore deliver read data at the same rate, roughly
+  two orders of magnitude below the rate at which the same network delivers
+  assemblies. An earlier version of this note attributed the constraint to
+  EBI's whole-file endpoint; the NCBI measurement falsifies that, and the
+  claim is withdrawn. The cause of the assembly/read gap is not established
+  here. The practical consequence is that on this connection assemblies are
+  retrievable and reads are not, which is why the corpus is assembly-only.
+  This is a measurement from one connection on one day and is not evidence
+  about throughput in other settings.
 - **No author enquiries were sent, and this is reported rather than left
   pending.** Neither NCBI nor ENA publishes submitter contact details, and we
   did not pursue institutional contacts. For four study groups totalling 305

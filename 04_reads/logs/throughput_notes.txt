@@ -1,7 +1,44 @@
-ENA throughput, 2026-12-02 evening (ftp.sra.ebi.ac.uk, SRR29773166_1):
-  aria2c -x4 -s4 -k5M, 22:00-22:53: 298 MB / 53m06s = 94 KB/s, incomplete
-  aria2c -x4 -s4 -k5M, 23:14 (verbose): 17 KiB/s avg, aborted on timeout
-  cf. single 20 MB ranged curl = 1.4 MB/s; plain wget whole-file = 1 KB/s
-  Throughput is variable (17-94 KB/s), not a fixed rate.
-  aria2c resumes on restart, so a multi-day run can be interrupted safely.
-  Implication: 54.2 GB at 50 KB/s = ~12 days; PER_STRATUM=2 (~20 GB) = ~4.5 days.
+Transfer throughput measurements — Kericho, Kenya
+=================================================
+All measurements 2026-12-27, same connection, within one afternoon.
+Recorded by ODM.
+
+1. EBI / ENA, read data
+   Tool     : aria2c 1.37.0, -x4 -s4 -k 5M
+   Run      : one FASTQ from the stratified subset (297 MiB total)
+   Result   : 4.7 MiB transferred in 3 min 13 s
+   Rate     : 27 KiB/s
+
+2. NCBI / SRA, read data
+   Tool     : prefetch (sra-tools)
+   Run      : SRR29773166
+   Note     : initial stream aborted -- "timeout exhausted while reading
+              file within network system module - Failed to stream";
+              fell back to file mode and continued.
+   Result   : 169 MB written to SRR29773166.sra.tmp in ~101 min
+              (real 102m12.835s, interrupted by operator)
+   Rate     : ~28 KB/s
+
+3. NCBI, assembly data (measured earlier, same network)
+   Tool     : datasets / direct HTTPS
+   Result   : 70 assemblies in 79 s
+   Rate     : ~4.9 MB/s
+
+Interpretation
+--------------
+Read data moves at 27-28 KB/s from BOTH major archives. Assembly data
+moves at ~4.9 MB/s from NCBI on the same network. The gap is about two
+orders of magnitude and its cause is NOT established by these
+measurements.
+
+WITHDRAWN: an earlier note in the README attributed the bottleneck to
+EBI's whole-file endpoint. Measurement 2 falsifies this -- NCBI delivers
+read data at the same rate. That claim has been removed.
+
+Consequence for the subset test
+-------------------------------
+subset_jobs.tsv = 54 runs, 35.5 Gbp, 20.0 GB.
+At 27 KB/s, 20.0 GB = approximately 8.6 days of continuous transfer.
+
+This is one connection on one day. It is NOT evidence about throughput
+in other African research settings, and must not be reported as such.

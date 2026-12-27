@@ -107,8 +107,9 @@ packages were built for this purpose
 [Eloe-Fadrosh et al. 2024](https://doi.org/10.1007/978-1-0716-3838-5_20),
 not read in full).
 These are worth doing, and our reporting checklist is offered in that
-spirit. But three of our results suggest reporting alone would not
-resolve the problem.
+spirit. But two of our results suggest reporting alone would not
+resolve the problem, for reasons that concern identifiability rather
+than the quality of any investigator's reporting.
 
 First, design and selection are not separable in the deposited corpus.
 No carriage survey deposited unscreened isolates and essentially no
@@ -127,16 +128,30 @@ whatever the cause, it is not something fuller reporting of design and
 selection would have captured, because both were already held fixed
 across these five.
 
-Third, and most directly, reporting had already happened for the cases
-where we found errors. The two study groups we misclassified both had
-published methods, and those methods stated the sampling frame plainly.
-The information was reported; it simply was not in the archive, and
-nothing in the archive indicated that the archive was wrong. A
-reanalyst querying the archive and reading its fields — which is what
-retrieval at scale means — would have inherited both errors with no
-signal that anything was amiss. Fuller deposit metadata would help only
-if deposits were corrected when the methods paper appeared, which is
-not how either archive works.
+A third observation belongs here as a recommendation rather than as
+evidence, and it points at our own procedure rather than at anyone
+else's reporting. Where we misclassified study groups, the published
+methods stated the sampling frame plainly. The original investigators
+reported what they did; the fault was in our classification, whose
+categories were not fine-grained enough to separate post-mortem
+mortality surveillance from cohorts of living patients, or a single
+resistance screen from a double one. That is a limitation of the
+approach taken here, and the first recommendation we draw from it is
+for ourselves and for anyone reusing these data: design and selection
+should be read from the methods, not inferred from the archive record,
+wherever a source publication exists.
+
+The recommendation that follows for infrastructure is correspondingly
+narrow. An archive record is a snapshot taken at deposit and is not
+revised when the methods paper appears, so a reanalyst working from
+archive fields alone inherits whatever the record did not carry. The
+remedy is not a heavier deposit burden on depositors, who in these
+cases had already published the relevant detail, but a durable link
+from a deposit to its publication, and a controlled vocabulary for
+design and selection with enough resolution to record the distinctions
+that mattered here. We offer our categories as a starting point and not
+as an adequate scheme; their inadequacy is one of this study's
+findings.
 
 Arriving at those five required a correction that makes the point more
 sharply than the result does. A sixth collection, which we had

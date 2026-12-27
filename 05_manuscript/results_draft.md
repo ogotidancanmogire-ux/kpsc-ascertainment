@@ -68,12 +68,21 @@ Two further strata contain a single genome each and are excluded from
 these comparisons.
 
 The upper stratum requires a caveat we state here rather than leave to
-a reader. It comprises eighteen genomes, so its interval spans 65.3% to
-98.6%; and of those eighteen, one has a source publication we were able
-to read, nine come from a deposit with no publication at all, and the
-remainder are classified from BioProject titles. The direction of the
-gradient is not in doubt, but its upper endpoint is neither precise nor
-independently verifiable. Across archives the same quantity moves less but still moves:
+a reader, and it involves two distinct uncertainties that should not be
+conflated. The first is sampling error in the resistance estimate: the
+stratum comprises eighteen genomes, so its interval spans 65.3% to
+98.6%. The second is uncertainty in the selection classification
+itself, which no interval here captures. Of those eighteen genomes, one
+has a source publication we were able to read, nine come from a deposit
+with no publication at all, and the remainder are classified from
+BioProject titles; the possibility that some are not in fact
+carbapenem-selected is therefore real and unquantified. The confidence
+interval is conditional on the classification being correct and says
+nothing about whether it is. The direction of the gradient is not in
+doubt. Its magnitude rests on a classification we were able to verify
+against published methods for one genome in eighteen, and the 114-fold
+figure should be read as an upper bound on the true spread rather than
+as an estimate of it. Across archives the same quantity moves less but still moves:
 ESBL carriage is 88.09% under S1 and 79.31% under S2, and aerobactin
 0.50% against 1.62% — a 3.2-fold difference in the marker that defines
 hypervirulence.
@@ -91,7 +100,18 @@ carbapenemase 141 (5.35%), *clb* 5 (0.19%), *iuc* 25 (0.95%) and
 ## Study design and isolate selection cannot be separated
 
 Design and selection are strongly associated in this corpus (Cramér's
-V = 0.637; χ² = 10,683, df = 150). 94.2% of carriage-survey genomes come
+V = 0.637; χ² = 10,683, df = 150). Two quantities move in opposite
+directions under the reclassifications described in Methods and should
+be reported separately. The overall association weakens slightly:
+Cramér's V falls from 0.661 to 0.637, because moving one collection out
+of the sepsis-cohort category and another out of carriage-survey makes
+the design-by-selection table marginally less concentrated. The
+sepsis-specific finding strengthens: the proportion of sepsis-cohort
+genomes drawn from unscreened collections rises from 82.3% to 99.3%,
+because the collection removed was the only sepsis cohort contributing
+screened isolates. Neither movement changes the qualitative conclusion;
+only the second is a strengthening, and it concerns the sepsis category
+alone. 94.2% of carriage-survey genomes come
 from ESBL-screened collections and 99.3% of sepsis-cohort genomes from
 unscreened ones (Figure 3c). A comparison of ESBL carriage between the
 two designs gives an odds ratio of 0.14 (p = 6.3 × 10⁻¹⁷), but that
@@ -161,8 +181,13 @@ what the retained genomes are found to carry.
 ## Provenance and species identity in the public record
 
 Provenance could not be determined for 805 genomes (23%), which sit in
-study groups with no publication, with contradictory publications, or
-with no matchable paper. These are disproportionately
+study groups for which no publication citing the queried accessions was
+identified using the search strategy documented in Methods, or for
+which the candidate publications were contradictory or could not be
+matched to the deposit. We report the outcome of a defined search, not
+the non-existence of a source paper; a publication that does not cite
+its own accessions in indexed full text is invisible to this strategy
+and may well exist. These are disproportionately
 surveillance-programme and capacity-building deposits — precisely the
 records a reanalyst would default to treating as unselected.
 
@@ -188,11 +213,13 @@ source. For the 64 groups in this corpus the source differs, and we
 record which applies to every row. For 12 groups and 1,372 genomes
 (52.0%) we read the published methods in full. For 49 groups and 959
 genomes (36.4%) we read no methods and classified from the BioProject
-description alone. For 4 groups and 305 genomes (11.6%) no source exists
-to read: no publication, no paper citing the accession in Europe PMC's
-indexed full text, and no submitter contact published by either archive.
-For those the selection criterion is not merely unverified but
-unverifiable from the public record.
+description alone. For 4 groups and 305 genomes (11.6%) we found no source we could read:
+no paper citing the accessions in Europe PMC's indexed full text under
+the documented strategy, and no submitter contact published by either
+archive. We state this as the result of that search rather than as
+evidence that no source paper exists. For these groups the selection
+criterion is unverifiable from the public record as we were able to
+query it.
 
 Reading the methods changed the classification more often than we
 expected. Of the 12 groups whose publications we read in full, 2 had

@@ -134,7 +134,13 @@ and BioSample metadata:
 - **Selection** — whether isolates were chosen on a phenotypic or
   resistance criterion before sequencing: unselected, ESBL-selected,
   MDR-selected, carbapenem-selected, ESBL and carbapenemase-selected,
-  or unclear.
+  or unclear. Throughout, *unselected* means unselected with respect to
+  resistance within the study's own sampling frame. It does not mean
+  representative of any wider population: a collection of bloodstream
+  isolates from one referral hospital is unselected in this sense even
+  though referral and admission have already selected the patients. The
+  term constrains only the step between isolate collection and
+  sequencing.
 - **Setting** — the sampling frame as stated.
 
 Each classification carries a confidence level and a flag recording the
@@ -145,6 +151,17 @@ was verified against published methods for 1,963 genomes (55.9%); for
 805 genomes (23%) provenance could not be determined from the public
 record at all. The full classification, with evidence for each study
 group, is provided as a supplementary table.
+
+Where one publication deposits to more than one accession, the
+accessions are treated as one study group rather than as independent
+contributions. This applies to the two Kenyan carbapenem accessions
+PRJNA555206 and PRJNA636771, both named in the data-availability
+statement of the same paper (10.1371/journal.pone.0246937); they were
+merged into a single group, reducing the group count from 65 to 64. We
+checked for overlapping isolates before merging: the two accessions
+share no BioSample identifier, and only one of them (PRJNA636771)
+contributes an assembly to the corpus at all, so no genome was counted
+twice under either the merged or the unmerged treatment.
 
 ## Retrieval strategies
 
