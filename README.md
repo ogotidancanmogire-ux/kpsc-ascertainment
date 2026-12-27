@@ -424,11 +424,18 @@ with four reclassifications applied from published methods read on
 | Figures | 1 to 6, plus the reporting checklist |
 | Manuscript | Abstract, Introduction, Methods, Results and Discussion all drafted in `05_manuscript/` |
 | References | 18 entries in `kpsc_references.bib`; every DOI resolved and checked against its record |
-| S4 | Closed 27 December. Every row of `s4_worksheet.tsv` carries a selection statement and the basis for it |
+| S4, the manual extraction | Closed 27 December. Every row of `s4_worksheet.tsv` carries a selection statement and the basis for it. This is the task the supervisor assigned, not the retrieval strategy of the same name |
 | Methods gaps | Closed 27 December. QC rule is 500 contigs or fewer; S5 is the QC-filtered union (n = 2,613) |
 | Author enquiries | Not sent. Reported as a finding rather than left pending |
+| S4, the retrieval strategy | Closed 27 December as a bound rather than executed. 40 of 64 groups have a source publication, holding 2,090 genomes, so a literature-first retrieval reaches at most 79.3% of the corpus |
 
-**S4 is closed.** Every BioProject accession was searched against Europe
+**Two different things are called S4 in this project.** The *manual
+extraction* is the worksheet linking each accession to its source
+publication, assigned by the supervisor. The *retrieval strategy* is one of
+the eight pre-specified corpora, assembled from accession lists in the
+publications. Both are closed; they are described separately below.
+
+**S4, the manual extraction, is closed.** Every BioProject accession was searched against Europe
 PMC full text on 27 December 2026. 42 of 65 study groups have a citing
 paper; for 23 no indexed paper cites any of their accessions, which is a
 reproducible negative rather than a failed manual search. 546 of 2,636
@@ -449,7 +456,6 @@ now rests on five genuinely comparable cohorts.
 | --- | --- |
 | Subset read test | Stratified sample of the 1,006 read-only runs. `subset_jobs.tsv` is built: 54 runs, 35.5 Gbp, 20.0 GB. Not yet run; at measured throughput it is days rather than hours. Fills the Abstract's one gap and two open Results subsections. |
 | Supervisor decision | Whether to keep the Discussion subsection "What this analysis got wrong". Sent 27 December; awaiting reply. |
-| ~~S4 as a retrieval strategy~~ | Closed 27 December without executing it. Its ceiling is set by how many groups have a source publication: 40 of 64, holding 2,090 genomes, so S4 ≤ 79.3% of the corpus. Reported as a bound. |
 
 ### Notes on the outstanding items
 
