@@ -64,9 +64,16 @@ country and design is drawn from the 1,006 runs — a fixed number per
 non-empty stratum rather than proportionally, so that every stratum carries
 a denominator (`subset_design.py`, `fetch_subset_ftp.py`). Download
 failures, assembly failures and unattempted records are logged separately
-and reported per stratum. At six runs per stratum the sample is 133 runs,
-94.9 Gbp and 54.2 GB of FASTQ. No claim is made beyond the sampled records,
-and no claim at all about research settings other than the one measured.
+and reported per stratum. At two runs per stratum the sample is 54 runs,
+35.5 Gbp and 20.0 GB of FASTQ. At the measured 27 KiB/s that is about 8.6
+days of continuous transfer, so the test runs under a fixed wall-clock
+budget (`BUDGET_H`, default 120 h) with a four-hour cap on any single
+transfer. When the budget expires, every run never reached is written to
+`logs/subset_unattempted.tsv`, so the denominator is explicit rather than
+inferred from what is missing. The result is therefore "N of 54 runs
+completed in H hours at a measured rate", not a completed census. No claim
+is made beyond the sampled records, and no claim at all about research
+settings other than the one measured.
 
 ## Headline results
 
@@ -427,6 +434,10 @@ with four reclassifications applied from published methods read on
 | S4, the manual extraction | Closed 27 December. Every row of `s4_worksheet.tsv` carries a selection statement and the basis for it. This is the task the supervisor assigned, not the retrieval strategy of the same name |
 | Methods gaps | Closed 27 December. QC rule is 500 contigs or fewer; S5 is the QC-filtered union (n = 2,613) |
 | Author enquiries | Not sent. Reported as a finding rather than left pending |
+| Supervisor review applied | 27 December. Results 9 and 10 separate their uncertainties and directions of change; Result 11 re-verified; the two Kenyan accessions merged with a BioSample overlap check; "unselected" qualified as unselected with respect to resistance within the study's own sampling frame; publication searches reported as search outcomes; the Discussion reframed so the misclassification is a limitation of our classification scheme, not inadequate reporting by the original investigators |
+| Regression guard | `01_studies/check_table.py` asserts 2,636 rows and all four reclassifications, and is called from `_style.py`'s `load()`, so no script can run on a reverted table. Verified by `figure3.py` reproducing 114-fold and Cramér's V 0.637 |
+| Throughput measured | 27 December. Reads 27 KiB/s from EBI and 28 KB/s from NCBI; assemblies 4.9 MB/s on the same connection. The earlier claim that the bottleneck was specific to EBI's whole-file endpoint is withdrawn as falsified. Recorded in `04_reads/logs/throughput_notes.txt` |
+| Abstract | Gap closed 27 December with the measured transfer constraint. 307 words |
 | S4, the retrieval strategy | Closed 27 December as a bound rather than executed. 40 of 64 groups have a source publication, holding 2,090 genomes, so a literature-first retrieval reaches at most 79.3% of the corpus |
 
 **Two different things are called S4 in this project.** The *manual
@@ -436,9 +447,11 @@ the eight pre-specified corpora, assembled from accession lists in the
 publications. Both are closed; they are described separately below.
 
 **S4, the manual extraction, is closed.** Every BioProject accession was searched against Europe
-PMC full text on 27 December 2026. 42 of 65 study groups have a citing
-paper; for 23 no indexed paper cites any of their accessions, which is a
-reproducible negative rather than a failed manual search. 546 of 2,636
+PMC full text on 27 December 2026. 42 of 64 study groups have a citing
+paper; for the remaining 22, no publication citing the queried accessions
+was identified using this search strategy. That is the documented outcome
+of a defined search, not evidence that no source paper exists: a paper that
+does not cite its own accessions in indexed full text is invisible to it. 546 of 2,636
 genomes (20.4%) sit in groups with no citing paper, dominated by
 KE_poultry_onehealth (288) and UG_decade_surveillance (136). Ten source
 papers have been read in full and their selection statements recorded.
@@ -447,15 +460,22 @@ papers have been read in full and their selection statements recorded.
 and 11 were rerun. The published figures reproduced exactly before any
 change, so before and after are comparable. Both are in
 `05_manuscript/results_revision.md`. The selection gradient fell from
-147-fold to 114-fold; the design–selection aliasing strengthened; Result 11
-now rests on five genuinely comparable cohorts.
+147-fold to 114-fold. The design–selection association moved in two
+directions that are reported separately: overall Cramér's V fell slightly,
+0.661 to 0.637, while the proportion of sepsis-cohort genomes drawn from
+unscreened collections rose from 82.3% to 99.3%. Only the second is a
+strengthening, and it concerns the sepsis category alone. Result 11 now
+rests on five genuinely comparable cohorts, re-verified unchanged at n = 722.
 
 ### Not done
 
 | | |
 | --- | --- |
-| Subset read test | Stratified sample of the 1,006 read-only runs. `subset_jobs.tsv` is built: 54 runs, 35.5 Gbp, 20.0 GB. Not yet run; at measured throughput it is days rather than hours. Fills the Abstract's one gap and two open Results subsections. |
-| Supervisor decision | Whether to keep the Discussion subsection "What this analysis got wrong". Sent 27 December; awaiting reply. |
+| Subset read test | Running since 27 December under a 120-hour budget, closing 1 January. 54 runs, 35.5 Gbp, 20.0 GB. Completed, failed and unattempted records logged separately. Supplies the completed-run count for the Abstract and two open Results subsections; the transfer constraint itself is already measured and reported. |
+| Author enquiries | Reported as a finding: no submitter contacts are published by either archive and no citing paper was identified for the four groups concerned, so 305 genomes (11.6%) are unverifiable from the public record. The supervisor has asked for the enquiries to continue; his view on closing them is pending. |
+| Supervisor decision | Whether to keep the Discussion subsection "What this analysis got wrong". Raised 27 December; not addressed in the reply received. |
+| Repository release | Repo is private. Making it public and minting a Zenodo DOI for the data-availability statement is deferred until the supervisor approves. |
+| NCBI API key | To be rotated. |
 
 ### Notes on the outstanding items
 
