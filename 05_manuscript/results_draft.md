@@ -181,11 +181,48 @@ archive had already corrected, the misannotation rate is 2 of 70 (2.9%,
 CI 0.3–9.9), so the 64 uncheckable records are expected to contain
 approximately two further complex members.
 
+## What the classification rests on, and how often it is wrong
+
+Classifying a study group by design and selection criterion requires a
+source. For the 64 groups in this corpus the source differs, and we
+record which applies to every row. For 12 groups and 1,372 genomes
+(52.0%) we read the published methods in full. For 49 groups and 959
+genomes (36.4%) we read no methods and classified from the BioProject
+description alone. For 4 groups and 305 genomes (11.6%) no source exists
+to read: no publication, no paper citing the accession in Europe PMC's
+indexed full text, and no submitter contact published by either archive.
+For those the selection criterion is not merely unverified but
+unverifiable from the public record.
+
+Reading the methods changed the classification more often than we
+expected. Of the 12 groups whose publications we read in full, 2 had
+been misclassified from the archive record: a four-hospital Ethiopian
+sepsis collection recorded as ESBL and carbapenemase-selected, whose
+publication states that all 301 Enterobacteriaceae isolated from 1,416
+patients were sequenced; and a Ugandan collection recorded as an
+ESBL-selected carriage survey, which is in fact a One Health collection
+under a double screen, ESBL-positive and then cefepime-resistant. That
+is 2 of 12 groups and 195 of 1,372 genomes, 14.2%. Neither error was
+visible in any archive field, and the two ran in opposite directions:
+one made the corpus appear more selected than it was, the other less.
+
+This rate must be read with its own selection in mind. The 12 groups we
+read were not drawn at random. They were chosen because they carried the
+most weight — the largest contributors to each stratum, and the groups
+whose misclassification would move a published figure. The error rate
+among the groups most worth checking is therefore not an unbiased
+estimate of the error rate across all 64, and we do not offer it as one.
+What it establishes is narrower and still substantial: among the
+classifications that mattered most, roughly one in six was wrong, and
+every one of them was wrong in a way no archive field disclosed.
+
 ## [S4: publication-harvested retrieval]
 
-[In progress. Report the corpus S4 yields, how it differs from S1 and
-S3, and how often the source publication's stated selection criterion
-matches the classification assigned from the archive record.]
+[Not built. S4 would require harvesting accession lists from the methods
+and data-availability sections of each source publication and retrieving
+that corpus directly. The classification audit above used the
+publications but did not build the alternative corpus. Either complete
+it or state in Methods that S4 was specified and not executed.]
 
 ## [Feasibility of the read-only records]
 
