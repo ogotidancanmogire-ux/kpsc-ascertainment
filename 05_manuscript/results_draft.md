@@ -46,7 +46,10 @@ alone returns ST17, ST307, ST39, ST3296 and ST14 — two of five are
 shared (Figure 2b). Under leave-one-study-out over the full corpus,
 three different sequence types take first place across 54 leave-outs
 (Figure 4b): the identity of the region's leading lineage is determined
-by which laboratories happened to deposit.
+by which laboratories happened to deposit. Lineages reported as locally
+dominant elsewhere in sub-Saharan Africa, such as ST307 in South Africa
+[@lowe2019klebsiella], are not recoverable as such from a corpus
+assembled this way.
 
 Study-level rarefaction shows why. Sequence-type richness accumulates
 with contributing study groups rather than with genomes, and the curve
@@ -125,7 +128,8 @@ cannot address in either direction.
 Conditioning on both axes does not resolve the disagreement between
 studies. Within the five unscreened sepsis cohorts — all cohorts of
 living patients with clinically suspected sepsis, all depositing
-unscreened isolates, n = 722 — ESBL prevalence ranges from 48.3%
+unscreened isolates, n = 722, and including two multi-country neonatal
+sepsis studies [@sands2021barnards; @boceska2024assessment] — ESBL prevalence ranges from 48.3%
 (CI 39.0–57.7) to 92.2% (87.4–95.6) (χ² = 95.8, df = 4,
 p = 7.7 × 10⁻²⁰; Figure 4a). The pooled estimate describes none of the
 five. Design and selection as recorded therefore do not account for the
