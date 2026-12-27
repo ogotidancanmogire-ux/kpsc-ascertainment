@@ -13,9 +13,28 @@ m["selection"] = m.selection.fillna("unclear")
 m["design"] = m.design.fillna("unknown")
 
 MIN_N = 10
+
+# Short forms for the selection strata. The full names are long enough
+# that panel b's tick labels run into panel a's plot area.
+SHORT = {
+    "unselected":                  "unselected",
+    "unclear":                     "unclear",
+    "ESBL_selected":               "ESBL",
+    "MDR_selected":                "MDR",
+    "carbapenem_selected":         "carbapenem",
+    "colistin_selected":           "colistin",
+    "ESBL_and_FQ_selected":        "ESBL+FQ",
+    "ESBL_and_4GC_selected":       "ESBL+4GC",
+    "ESBL_carbapenemase_selected": "ESBL+carb",
+    "lineage_selected_ST147":      "ST147 lineage",
+    "not_applicable":              "n/a",
+}
+def short(s):
+    return SHORT.get(s, s.replace("_", " "))
+
 fig = plt.figure(figsize=(7.2, 5.6))
 gs = fig.add_gridspec(2, 2, height_ratios=[1, 1.25],
-                      hspace=0.5, wspace=0.55)
+                      hspace=0.5, wspace=0.70)
 
 # ---- a / b. prevalence by selection ----------------------------------
 for j, (outcome, title) in enumerate(
@@ -23,7 +42,7 @@ for j, (outcome, title) in enumerate(
          ("esbl", "b  ESBL by selection")]):
     ax = fig.add_subplot(gs[0, j])
     t = rate_table(m, "selection", outcome, min_n=MIN_N)
-    lab = ["%s (n=%d)" % (s.replace("_", " ")[:22], n)
+    lab = ["%s (n=%d)" % (short(s), n)
            for s, n in zip(t.selection, t.n)]
     cols = [FOCAL if s == "unselected" else OTHER for s in t.selection]
     forest(ax, lab, t.pct.values, t.lo.values, t.hi.values,
@@ -45,7 +64,7 @@ row = ct.div(ct.sum(axis=1), axis=0) * 100.0
 im = axc.imshow(row.values, cmap="Blues", vmin=0, vmax=100,
                 aspect="auto")
 axc.set_xticks(np.arange(row.shape[1]))
-axc.set_xticklabels([s.replace("_", "\n") for s in row.columns],
+axc.set_xticklabels([short(s).replace(" ", "\n") for s in row.columns],
                     fontsize=6)
 axc.set_yticks(np.arange(row.shape[0]))
 axc.set_yticklabels([s.replace("_", " ") for s in row.index], fontsize=7)

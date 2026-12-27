@@ -85,7 +85,10 @@ axb.set_xlabel("each point = one study group removed, "
                "ordered by resulting prevalence")
 axb.set_ylabel("prevalence of\nrank-1 ST (%)")
 for t_ in tops:
-    axb.plot([], [], "o", ms=5, color=cmap[t_], label="ST" + str(t_))
+    lbl = str(t_)
+    if not lbl.upper().startswith("ST"):
+        lbl = "ST" + lbl
+    axb.plot([], [], "o", ms=5, color=cmap[t_], label=lbl)
 axb.legend(frameon=False, ncol=min(3, len(tops)), fontsize=7,
            loc="upper left", handletextpad=0.3, columnspacing=1.0)
 axb.margins(y=0.22)
