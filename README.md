@@ -119,32 +119,47 @@ capacity-building deposits — the records a reanalyst would default to treating
 as unselected.
 
 **9. Resistance prevalence is set by selection, not epidemiology.**
-Carbapenemase ranges 147-fold across non-zero selection strata: 0.6%
-(unselected, n = 995, CI 0.2–1.3), 0.7% (ESBL-selected, n = 411, 0.2–2.1),
-9.5% (MDR-selected, n = 975, 7.8–11.6), 10.1% (ESBL/carbapenemase-selected,
-n = 169, 6.0–15.6), 88.9% (carbapenem-selected, n = 18, 65.3–98.6). Any
-regional carbapenemase estimate is a statement about who deposited.
+Carbapenemase ranges 47-fold across selection strata holding at least
+fifteen genomes: 0.78% (ESBL-selected, n = 384, CI 0.16–2.27), 1.89%
+(unselected, n = 1,163, 1.19–2.85), 9.54% (MDR-selected, n = 975,
+7.77–11.56), 88.9% (carbapenem-selected, n = 18, 65.29–98.62). Any regional
+carbapenemase estimate is a statement about who deposited.
+
+The upper stratum carries a caveat stated here rather than left to a reader.
+It is eighteen genomes, so its interval runs from 65.3% to 98.6%; and of
+those eighteen, one has a source publication we could read, nine come from a
+deposit with no publication at all, and the rest are classified from
+BioProject titles. The direction of the gradient is not in doubt. Its upper
+endpoint is neither precise nor independently verifiable.
 
 **10. Design and selection are aliased, so the carriage-versus-invasive
-contrast is not identifiable.** Cramer's V = 0.661 (χ² = 10,377, df = 126).
-94.6% of carriage-survey genomes are ESBL-selected; 82.3% of sepsis-cohort
+contrast is not identifiable.** Cramer's V = 0.637 (χ² = 10,683, df = 150).
+94.2% of carriage-survey genomes are ESBL-selected; 99.3% of sepsis-cohort
 genomes are unselected. A Fisher test of ESBL between the two designs gives
-OR = 0.18, p = 1.1e-13, but that difference cannot be attributed to design
+OR = 0.14, p = 6.3e-17, but that difference cannot be attributed to design
 rather than to screening, because the two are not separable here. This is a
 limit on what these data can measure. It is not evidence that carriage and
 invasive isolates do not differ biologically — a question this corpus cannot
 address either way.
 
 **11. Conditioning on everything the public record discloses removes none of
-the disagreement between studies.** Within the five unscreened neonatal and
-paediatric sepsis cohorts (n = 802, identical design and identical selection),
-ESBL ranges 48.3% (TZ_BSI) to 92.7% (CHAMPS_Ethiopia); χ² = 130.4, df = 4,
-p = 3.15e-27. Leave-one-study-out over the full corpus yields three different
-rank-1 sequence types across 54 leave-outs. Design and selection as recorded
-therefore do not account for the spread, so better reporting of those two
-variables would not resolve it. What does account for it is not established
-here: unmeasured study-level factors, genuine epidemiological differences
-between the settings, or both remain compatible with these data.
+the disagreement between studies.** Within the five unscreened sepsis cohorts
+(n = 722, all cohorts of living patients with clinically suspected sepsis, all
+depositing unscreened isolates), ESBL ranges 48.3% (TZ_BSI) to 92.2% (MBIRA);
+χ² = 95.8, df = 4, p = 7.68e-20. Leave-one-study-out over the full corpus
+yields three different rank-1 sequence types across 54 leave-outs. Design and
+selection as recorded therefore do not account for the spread. What does
+account for it is not established here: unmeasured study-level factors,
+genuine epidemiological differences between the settings, or both remain
+compatible with these data.
+
+Reaching those five required a correction worth recording. A sixth collection
+classified here as a sepsis cohort is in fact post-mortem mortality
+surveillance, sampling only children who died, and it carried the highest ESBL
+prevalence of the original six at 92.7%. Sampling on death is sampling on
+severity. Its own publication said so plainly; what hid it was this study's
+design vocabulary, in which one `sepsis_cohort` category was wide enough to
+hold two incompatible sampling frames.
 
 **12. A name-based retrieval discards 48 confirmed complex members, and the
 union recovers 46 of them.** ENA holds 179 East African *Klebsiella* records
@@ -220,16 +235,16 @@ accession harvesting from the source publications.
 
 **Figure 3. Resistance prevalence measures the selection criterion, and the
 design contrast that would test this is unavailable.** Carbapenemase runs from
-0.6% in unselected genomes to 88.9% in carbapenem-selected ones — a 147-fold
-range across non-zero strata, with no epidemiological content. **(a)**
+1.89% in unselected genomes to 88.9% in carbapenem-selected ones — a 47-fold
+range across strata with n ≥ 15, with no epidemiological content. **(a)**
 Carbapenemase and **(b)** ESBL prevalence by selection stratum, exact binomial
 95% intervals, strata with n ≥ 10. ESBL-selected genomes sit at ~100% in panel
 b by construction; that stratum is a positive control on the classification,
 not a finding. **(c)** Design × selection composition, each row scaled to that
-design's genomes. The near-block structure is the problem: 94.6% of
-carriage-survey genomes are ESBL-selected and 82.3% of sepsis-cohort genomes
-are unselected, so the two variables cannot be separated (Cramer's V = 0.661,
-χ² = 10,377, df = 126). A carriage-versus-invasive difference measured in
+design's genomes. The near-block structure is the problem: 94.2% of
+carriage-survey genomes are ESBL-selected and 99.3% of sepsis-cohort genomes
+are unselected, so the two variables cannot be separated (Cramer's V = 0.637,
+χ² = 10,683, df = 150). A carriage-versus-invasive difference measured in
 these data cannot be attributed to design rather than to screening; whether
 such a difference exists biologically is a question this corpus cannot
 address.
@@ -237,13 +252,16 @@ address.
 ![Figure 4](01_studies/figure4.png)
 
 **Figure 4. Conditioning on everything the public record discloses leaves the
-studies still disagreeing.** **(a)** Five neonatal and paediatric sepsis
-cohorts, all unscreened, all the same design: ESBL ranges 48.3% to 92.7%
-(n = 802; χ² = 130.4, df = 4, p = 3.15e-27). Exact binomial intervals; the
-dashed line is the pooled estimate, which describes none of them. Design and
-selection are held fixed here, so better reporting of those two variables
-would not close the gap; the figure establishes that the variation exists,
-not what causes it. **(b)** Leave-one-study-out over the full
+studies still disagreeing.** **(a)** Five sepsis cohorts, all cohorts of
+living patients with clinically suspected sepsis, all unscreened: ESBL ranges
+48.3% to 92.2% (n = 722; χ² = 95.8, df = 4, p = 7.68e-20). Exact binomial
+intervals; the dashed line is the pooled estimate, which describes none of
+them. Design and selection are held fixed across these five, so better
+reporting of those two variables would not close the gap; the figure
+establishes that the variation exists, not what causes it. A sixth collection
+was removed on reading its methods: it is post-mortem mortality surveillance,
+not a cohort of living patients, and it carried the highest ESBL prevalence of
+the six. **(b)** Leave-one-study-out over the full
 corpus: each point is one study group removed, coloured by which sequence type
 then ranks first. Three different lineages take first place across 54
 leave-outs — the identity of the region's leading clone is decided by which
@@ -293,7 +311,7 @@ without assembling reads.
 | Raw reads only | 874 (866 ENA, 8 Pathogen Detection) |
 | Passing QC | 2,613 of 2,636 |
 | BioProjects | 85 |
-| Distinct study groups | 65 (53 with at least one assembly) |
+| Distinct study groups | 64 (53 with at least one assembly) |
 | Resistance-selected before sequencing | 56.0% |
 | Selection verified against published methods | 1,963 genomes (55.9%) |
 
@@ -316,7 +334,7 @@ submitter-supplied, is not: 46 genomes in this corpus are filed in ENA as
 among the ENA-noncomplex records that Pathogen Detection never corrected
 (result 12).
 
-**Twelve of the 65 study groups have no assembly at all**, so they are absent
+**Eleven of the 64 study groups have no assembly at all**, so they are absent
 from every analysis in this repository. That is the same mechanism as result 5,
 operating at the level of the study.
 
@@ -377,7 +395,9 @@ Because the archives grow, the release ID and retrieval dates are the
 reproducibility anchor. A rerun will return a different dataset, which is one
 of the points this study makes.
 
-Figures are regenerated from `01_studies/master_table_v4.tsv`:
+Figures are regenerated from `01_studies/master_table_v5.tsv`, which is v4
+with four reclassifications applied from published methods read on
+27 December 2026 (see `05_manuscript/results_revision.md`):
 
     cd 01_studies
     python3 figure1.py && python3 figure2.py && python3 figure3.py
@@ -389,8 +409,15 @@ Objectives 1 to 3 have results. Genotyping complete (11h35m, one workstation,
 no HPC). Strategies S1, S2, S3, S6, S7 and S8 built; S4 needs manual
 accession harvesting. Leave-one-study-out, study-level rarefaction, country-pair
 decomposition, the clonality screen, the design–selection confounding analysis
-and the within-stratum heterogeneity test are done. Figures 1 to 5 and the
-reporting checklist are drafted.
+and the within-stratum heterogeneity test are done. Figures 1 to 6 and the
+reporting checklist are drafted. Methods, Results, Discussion and
+Introduction are drafted in `05_manuscript/`; the Abstract is not written.
+
+Results 9, 10 and 11 were revised on 27 December 2026 after four study
+groups were reclassified from published methods read in full. The published
+figures reproduced exactly before the change, so the before-and-after
+numbers are comparable; both are recorded in
+`05_manuscript/results_revision.md`.
 
 Outstanding:
 
@@ -398,7 +425,17 @@ Outstanding:
   64 without a deposited assembly cannot be genotyped by anyone and are
   reported as a bucket of their own rather than assumed correct.
 - **S4** — harvest accessions from the methods and data-availability sections
-  of the papers behind the 65 study groups. Manual; not automatable.
+  of the papers behind the 64 study groups. In progress. Every BioProject
+  accession was searched against Europe PMC full text on 27 December 2026:
+  42 of 65 groups have a citing paper, and for 23 no indexed paper cites any
+  of their accessions, which is a reproducible negative rather than a failed
+  manual search. 538 of 2,636 genomes (20.4%) sit in groups with no citing
+  paper, dominated by KE_poultry_onehealth (288) and UG_decade_surveillance
+  (136). Ten source papers have been read in full and their selection
+  statements recorded; four reclassifications followed (`s4_worksheet.tsv`,
+  `05_manuscript/results_revision.md`). Note that citing an accession is not
+  the same as being its source study, so candidate papers still require
+  reading before a row is closed.
 - **The 874 read-only records.** Assembly is blocked by transfer throughput,
   not by compute. Whole-file requests to ENA run at roughly 1 KB/s from this
   network while ranged requests to the same files run at 1.4 MB/s, and 70
@@ -407,7 +444,13 @@ Outstanding:
   not to the archives. The stratified subset test above is the next step; a
   range-splitting downloader is being tested first, since it would make the
   full sample an overnight job.
-- Write to the submitting authors of the four largest collections whose
+- Write to the submitting authors of the two remaining collections whose
   selection criteria are not determinable from the public record:
-  KE_poultry_onehealth (288), UG_decade_surveillance (136), KE_MDR_clinical
-  (97), TZ_SeqAfrica_RRH (60).
+  KE_poultry_onehealth (288, University of Liverpool) and
+  UG_decade_surveillance (136, Makerere University Walter Reed Program).
+  Europe PMC indexes no paper citing either accession, so correspondence is
+  the only route left. Two of the original four are now resolved:
+  TZ_SeqAfrica_RRH by the SeqAfrica programme paper
+  (10.3389/fpubh.2025.1716498) and KE_MDR_clinical by Emerging Infectious
+  Diseases 2024 (10.3201/eid3014.240370), which cites its accession and that
+  of UG_tertiary_MDR.
