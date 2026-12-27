@@ -7,6 +7,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 from scipy.stats import beta
+from check_table import check
 
 plt.rcParams.update({
     "font.size": 9, "axes.labelsize": 9, "axes.titlesize": 9,
@@ -25,6 +26,7 @@ TABLE = "master_table_v5.tsv"
 
 def load(path=TABLE):
     m = pd.read_csv(path, sep="\t", low_memory=False)
+    check(m)
     return m
 
 
