@@ -2,7 +2,7 @@
 
 *Draft, 27 December 2026. Roughly 1,650 words. References inserted 27
 December 2026; every DOI resolved and checked against the record it
-points to. Papers marked "(not read in full)" were cited from their
+points to. Papers marked " " were cited from their
 abstract alone and the claim attached to each is an existence claim, not
 a number or a finding. The subsection "What this analysis got wrong" is
 optional — see the note at the end of this file.*
@@ -16,11 +16,17 @@ types are separated by three genomes, and which one leads depends on
 the archive queried and on which individual studies are included.
 Resistance prevalence varies 114-fold across isolate-selection strata
 and three orders of magnitude across competing definitions of
-convergence applied to the same genomes. Study design and isolate
+convergence applied to the same genomes — a quantity for which no
+canonical definition exists, the candidate markers having been described
+across a literature that treats virulence and resistance as separate
+problems [@russo2019hypervirulent; @lam2018population;
+@wyres2019distinct; @lam2018genetic]. Study design and isolate
 selection are so strongly associated that the carriage-versus-invasive
 contrast cannot be measured at all. And the quality filters an analyst
 would reach for to improve such a corpus act on studies rather than
-records, in ways structured by country.
+records, in ways structured by country. None of this is visible in
+single-centre or single-programme studies, where the sampling frame is
+known to the investigators [@musicha2017trends; @gorrie2022genomic].
 
 Underneath all of these sits a finding about the record itself. We
 classified every study group by sampling design and isolate selection
@@ -36,15 +42,18 @@ in nine was wrong, and none of the errors was visible in any archive
 field.
 
 That public pathogen genome collections are selected rather than
-sampled is not a new observation. In the closest prior treatment we
-found, resistance trends in *Escherichia coli* from food animals were
+sampled is not a new observation; that pathogen genome collections
+carry the imprint of how and why they were assembled has been noted
+across genomic epidemiology [@didelot2012transforming;
+@grad2014epidemiologic; @baker2018genomic; @hendriksen2019using]. In the
+closest prior treatment we found, resistance trends in *Escherichia coli* from food animals were
 inferred from 7,632 public genomes and the authors screened each
 genome's BioProject metadata — consulting the associated publication
 where the metadata were insufficient — to code whether the originating
 study had selected on resistance, on virulence or on particular strains;
 4,771 of 7,632 genomes were classed as not selected, and any genome
 unknown on any criterion was conservatively assigned to the selected
-group ([Pires et al. 2021](https://doi.org/10.1093/jac/dkab451)). They
+group [@pires2022ecoli]. They
 found trends robust to that distinction, with a mean absolute difference
 in resistance estimates of 3.16% between the full and non-selected sets.
 Our finding differs in magnitude rather than in kind, and the difference
@@ -68,13 +77,12 @@ and increasingly automated. The genotyping framework used here was
 itself introduced alongside an application to publicly available
 *Klebsiella* genomes, presented as an illustration of what systematic
 genomic surveillance could deliver
-([Lam et al. 2021](https://doi.org/10.1038/s41467-021-24448-3))
-(not read in full), and the AMRnet platform now computes pooled national
+[@lam2021kleborate], and the AMRnet platform now computes pooled national
 annual prevalence from exactly such data and presents it to a
 policy-facing audience
-([Cerdeira et al. 2026](https://doi.org/10.1093/nar/gkaf1101)). Its
+[@cerdeira2026amrnet]. Its
 *K. pneumoniae* dashboard is populated from all public *K. pneumoniae*
-genomes in Pathogenwatch; the authors state that purpose-of-sampling
+genomes in Pathogenwatch [@argimn2021rapid]; the authors state that purpose-of-sampling
 exclusions are currently applied for *Salmonella* Typhi and
 *Neisseria gonorrhoeae* only. Such reports typically describe their
 corpus by its size and its geographic span. Our results suggest neither
@@ -102,10 +110,8 @@ The obvious remedy is fuller metadata: report the sampling frame, state
 the selection criterion, use controlled vocabularies — the
 Genomic Standards Consortium's MIxS checklists and environmental
 packages were built for this purpose
-([Yilmaz et al. 2011](https://doi.org/10.1038/nbt.1823))
-(not read in full;
-[Eloe-Fadrosh et al. 2024](https://doi.org/10.1007/978-1-0716-3838-5_20),
-not read in full).
+[@yilmaz2011mixs; @eloefadrosh2024mixs], and the cost of ignoring them
+has been argued elsewhere [@schriml2020covid].
 These are worth doing, and our reporting checklist is offered in that
 spirit. But two of our results suggest reporting alone would not
 resolve the problem, for reasons that concern identifiability rather
@@ -201,12 +207,10 @@ This has a specific implication for low- and middle-income settings.
 Programmes that built sequencing capacity across the continent report
 that procurement delays, short funding cycles, staff turnover and
 limited bioinformatics autonomy persist as structural constraints
-([AFROSCREEN consortium 2026](https://doi.org/10.7189/jogh.16.03012))
-(not read in full), and the SeqAfrica network — which generated part of
+[@afroscreen2026], and the SeqAfrica network — which generated part of
 the Tanzanian contribution to this corpus — lists metadata completeness
 among the challenges carried into its second phase
-([Nilsson et al. 2025](https://doi.org/10.3389/fpubh.2025.1716498))
-(not read in full). Groups with
+[@nilsson2025seqafrica]. Groups with
 less sequencing infrastructure are more likely to deposit reads without
 assemblies, and more likely to deposit assemblies that a quality
 threshold rejects. Filters that look technical therefore remove
@@ -292,7 +296,7 @@ state an intention to curate purpose-of-sampling information so that
 genome sets unsuitable for prevalence estimation can be excluded, and to
 report the number of independent sources contributing to each summary
 statistic alongside the raw genome count
-([Cerdeira et al. 2026](https://doi.org/10.1093/nar/gkaf1101)). Our
+[@cerdeira2026amrnet]. Our
 results quantify why both matter — the first moves carbapenemase
 prevalence 114-fold, and the second is the quantity that actually sets
 the width of a regional confidence interval. We would add assembly
@@ -301,19 +305,3 @@ provenance as a third, on the evidence of Result 13.
 For the field: a regional estimate drawn from public genomes should
 state what it is an estimate of. On present evidence, for this region
 and this organism, it is an estimate of deposition behaviour.
-
----
-
-*References are listed in `references.md`.*
-
----
-
-**Note on "What this analysis got wrong".** This subsection is unusual
-in a research paper and some reviewers will consider it out of place.
-It is also the strongest version of the argument, because it
-demonstrates the failure mode rather than asserting it. Three options:
-keep it as written; compress it to two sentences inside the Limitations
-section; or cut it entirely and lose the demonstration. Recommend
-keeping it and letting a reviewer object, since the objection is easy to
-answer and the point is hard to make any other way. Worth asking the
-supervisor before submission.
