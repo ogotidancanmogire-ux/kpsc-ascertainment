@@ -433,7 +433,7 @@ with four reclassifications applied from published methods read on
 | References | 18 entries in `kpsc_references.bib`; every DOI resolved and checked against its record |
 | S4, the manual extraction | Closed 27 December. Every row of `s4_worksheet.tsv` carries a selection statement and the basis for it. This is the task the supervisor assigned, not the retrieval strategy of the same name |
 | Methods gaps | Closed 27 December. QC rule is 500 contigs or fewer; S5 is the QC-filtered union (n = 2,613) |
-| Author enquiries | Not sent. Reported as a finding rather than left pending |
+| Author enquiries | Closed 27 December with supervisor approval. Discontinued and reported as a finding: for four study groups totalling 305 genomes (11.6%) the isolate-selection criterion could not be verified from the public records examined using the documented search strategy. Neither archive publishes submitter contacts and no corresponding author was identified |
 | Supervisor review applied | 27 December. Results 9 and 10 separate their uncertainties and directions of change; Result 11 re-verified; the two Kenyan accessions merged with a BioSample overlap check; "unselected" qualified as unselected with respect to resistance within the study's own sampling frame; publication searches reported as search outcomes; the Discussion reframed so the misclassification is a limitation of our classification scheme, not inadequate reporting by the original investigators |
 | Regression guard | `01_studies/check_table.py` asserts 2,636 rows and all four reclassifications, and is called from `_style.py`'s `load()`, so no script can run on a reverted table. Verified by `figure3.py` reproducing 114-fold and Cramér's V 0.637 |
 | Throughput measured | 27 December. Reads 27 KiB/s from EBI and 28 KB/s from NCBI; assemblies 4.9 MB/s on the same connection. The earlier claim that the bottleneck was specific to EBI's whole-file endpoint is withdrawn as falsified. Recorded in `04_reads/logs/throughput_notes.txt` |
@@ -469,13 +469,18 @@ rests on five genuinely comparable cohorts, re-verified unchanged at n = 722.
 
 ### Not done
 
-| | |
-| --- | --- |
-| Subset read test | Running since 27 December under a 120-hour budget, closing 1 January. 54 runs, 35.5 Gbp, 20.0 GB. Completed, failed and unattempted records logged separately. Supplies the completed-run count for the Abstract and two open Results subsections; the transfer constraint itself is already measured and reported. |
-| Author enquiries | Reported as a finding: no submitter contacts are published by either archive and no citing paper was identified for the four groups concerned, so 305 genomes (11.6%) are unverifiable from the public record. The supervisor has asked for the enquiries to continue; his view on closing them is pending. |
-| Supervisor decision | Whether to keep the Discussion subsection "What this analysis got wrong". Raised 27 December; not addressed in the reply received. |
-| Repository release | Repo is private. Making it public and minting a Zenodo DOI for the data-availability statement is deferred until the supervisor approves. |
-| NCBI API key | To be rotated. |
+Each row states where the item stands today and the single event that closes
+it. Nothing here is open-ended.
+
+| Item | Position on 27 December 2026 | What closes it |
+| --- | --- | --- |
+| Subset read test | Running since 27 December under a 120-hour budget. 54 runs, 35.5 Gbp, 20.0 GB. Completed, failed and unattempted records are logged separately to `04_reads/logs/`. The transfer constraint it was designed to measure is already measured and reported, so the test supplies a completed-run count rather than a load-bearing claim. | The budget expires 1 January 2027. Read the counts from `subset_outcomes.tsv` and `subset_unattempted.tsv`, add the completed-run count to the Abstract and the two open Results subsections. No decision required. |
+| "What this analysis got wrong" | Discussion subsection drafted and in place. Raised with the supervisor on 27 December; his reply addressed the other six points but not this one. | A yes or no from him. Keep or cut; no rewriting either way. |
+| Supplementary classification table | Promised in Methods: the full classification with the evidence for each study group. Source data exist in `01_studies/master_table_v5.tsv` and `s4_worksheet.tsv`. Not yet assembled. | Building it. This is the only remaining production task and it depends on nobody. |
+| Target journal | Not chosen. Determines abstract length, structure and figure count. | A decision with the supervisor. *Microbial Genomics* and *PLOS Global Public Health* are the obvious candidates. |
+| Repository release | Private. A submission needs a public archive with a citable DOI for the data-availability statement. | Supervisor approval, then make the repo public and tag `v1.0.0` to mint a Zenodo DOI. Not before. |
+| Ethics statement | Not written. Public archive data only; no human subjects were recruited or sampled for this work. | One sentence in the manuscript. |
+| NCBI API key | Key used during retrieval has been shared in working notes and should not persist. | Rotate at https://account.ncbi.nlm.nih.gov/settings/ under API Key Management. |
 
 ### Notes on the outstanding items
 

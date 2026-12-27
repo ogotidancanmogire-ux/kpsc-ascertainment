@@ -213,13 +213,14 @@ source. For the 64 groups in this corpus the source differs, and we
 record which applies to every row. For 12 groups and 1,372 genomes
 (52.0%) we read the published methods in full. For 49 groups and 959
 genomes (36.4%) we read no methods and classified from the BioProject
-description alone. For 4 groups and 305 genomes (11.6%) we found no source we could read:
-no paper citing the accessions in Europe PMC's indexed full text under
-the documented strategy, and no submitter contact published by either
-archive. We state this as the result of that search rather than as
-evidence that no source paper exists. For these groups the selection
-criterion is unverifiable from the public record as we were able to
-query it.
+description alone. For 4 groups and 305 genomes (11.6%) the isolate-selection criterion
+could not be verified from the public records examined using the search
+strategy documented above: no paper citing the accessions was identified
+in Europe PMC's indexed full text, and neither archive publishes a
+submitter contact. We state this as the outcome of that search rather
+than as evidence that no source paper exists. Author enquiries were
+considered and discontinued, since no contact address is published for
+these deposits and no corresponding author was identified.
 
 Reading the methods changed the classification more often than we
 expected. Of the 12 groups whose publications we read in full, 2 had
