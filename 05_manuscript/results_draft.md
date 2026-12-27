@@ -57,8 +57,9 @@ ten contributing studies, 20.17 at twenty and 10.27 at thirty.
 
 ## Prevalence estimates depend on selection, not epidemiology
 
-Carbapenemase prevalence ranges 47-fold across selection strata with at
-least fifteen genomes (Figure 3a): 0.78% among ESBL-selected (n = 384,
+Carbapenemase prevalence ranges 114-fold across non-zero selection strata,
+and 47-fold between unselected and carbapenem-selected, the two strata that
+bracket the question most directly (Figure 3a): 0.78% among ESBL-selected (n = 384,
 CI 0.16–2.27), 1.89% among unselected (n = 1,163, 1.19–2.85), 9.54%
 among MDR-selected (n = 975, 7.77–11.56) and 88.9% among
 carbapenem-selected (n = 18, 65.29–98.62). The two largest and most

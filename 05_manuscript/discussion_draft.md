@@ -14,7 +14,7 @@ claims most commonly drawn from it. No dominant *Klebsiella pneumoniae*
 species complex lineage is identifiable: the three leading sequence
 types are separated by three genomes, and which one leads depends on
 the archive queried and on which individual studies are included.
-Resistance prevalence varies 47-fold across isolate-selection strata
+Resistance prevalence varies 114-fold across isolate-selection strata
 and three orders of magnitude across competing definitions of
 convergence applied to the same genomes. Study design and isolate
 selection are so strongly associated that the carriage-versus-invasive
@@ -36,7 +36,7 @@ found trends robust to that distinction, with a mean absolute difference
 in resistance estimates of 3.16% between the full and non-selected sets.
 Our finding differs in magnitude rather than in kind, and the difference
 is instructive: for carbapenemase in this organism and region the
-selection gradient spans 47-fold, not 3%. We also depart from that
+selection gradient spans 114-fold, not 3%. We also depart from that
 study in keeping records of unknown selection status as their own
 stratum rather than folding them into the selected group, because 23% of
 this corpus falls there and the assumption made about it drives the
@@ -253,7 +253,7 @@ report the number of independent sources contributing to each summary
 statistic alongside the raw genome count
 ([Cerdeira et al. 2026](https://doi.org/10.1093/nar/gkaf1101)). Our
 results quantify why both matter — the first moves carbapenemase
-prevalence 47-fold, and the second is the quantity that actually sets
+prevalence 114-fold, and the second is the quantity that actually sets
 the width of a regional confidence interval. We would add assembly
 provenance as a third, on the evidence of Result 13.
 

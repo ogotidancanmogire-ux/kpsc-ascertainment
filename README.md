@@ -119,8 +119,9 @@ capacity-building deposits — the records a reanalyst would default to treating
 as unselected.
 
 **9. Resistance prevalence is set by selection, not epidemiology.**
-Carbapenemase ranges 47-fold across selection strata holding at least
-fifteen genomes: 0.78% (ESBL-selected, n = 384, CI 0.16–2.27), 1.89%
+Carbapenemase ranges 114-fold across non-zero selection strata, and 47-fold
+between the two strata that bracket the question most directly, unselected and
+carbapenem-selected: 0.78% (ESBL-selected, n = 384, CI 0.16–2.27), 1.89%
 (unselected, n = 1,163, 1.19–2.85), 9.54% (MDR-selected, n = 975,
 7.77–11.56), 88.9% (carbapenem-selected, n = 18, 65.29–98.62). Any regional
 carbapenemase estimate is a statement about who deposited.
@@ -235,8 +236,10 @@ accession harvesting from the source publications.
 
 **Figure 3. Resistance prevalence measures the selection criterion, and the
 design contrast that would test this is unavailable.** Carbapenemase runs from
-1.89% in unselected genomes to 88.9% in carbapenem-selected ones — a 47-fold
-range across strata with n ≥ 15, with no epidemiological content. **(a)**
+0.78% in ESBL-selected genomes to 88.9% in carbapenem-selected ones — a
+114-fold range across non-zero strata, 47-fold if the comparison is restricted
+to unselected against carbapenem-selected, and with no epidemiological content
+either way. **(a)**
 Carbapenemase and **(b)** ESBL prevalence by selection stratum, exact binomial
 95% intervals, strata with n ≥ 10. ESBL-selected genomes sit at ~100% in panel
 b by construction; that stratum is a positive control on the classification,
