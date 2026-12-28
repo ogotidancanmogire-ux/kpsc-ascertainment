@@ -29,11 +29,12 @@ selection were strongly aliased (Cramér's V = 0.637), so the
 carriage-versus-invasive contrast was not identifiable. Among five sepsis
 cohorts of identical design and selection, ESBL prevalence still ranged
 48.3% to 92.2% (p = 7.7 × 10⁻²⁰). Quality filters acted on studies rather
-than records: 61.3% of assemblies were generated centrally by NCBI, none
-of which could fail a contig threshold, while 23 of 1,019
-submitter-deposited assemblies did. Selection criteria were unrecoverable
-from the public record for 23% of genomes. [Insert subset read-test
-result.]
+than records: no centrally generated NCBI assembly could fail a contig
+threshold, against 23 of 1,019 submitter-deposited assemblies that did.
+Selection criteria were unrecoverable from the public record for 23% of
+genomes. Reads were retrievable but unreliable: 54 sampled
+runs transferred overnight at rates varying fifteen-fold, and six
+reported complete yielded unreadable files.
 
 **Conclusions.** For this region and organism, no regional estimate is
 currently identifiable from public genomes. Retrieval strategy should be

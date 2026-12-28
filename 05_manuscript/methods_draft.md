@@ -83,12 +83,32 @@ stratified by country and sampling design. A fixed number of runs was
 drawn per non-empty stratum rather than a proportional sample, so that
 every stratum carries a denominator; at two runs per stratum the sample
 is 54 runs, 35.5 Gbp and 20.0 GB of compressed FASTQ. Runs were
-retrieved from the ENA FTP endpoints over HTTPS with `aria2c` v1.37.0
-and assembled with `shovill` v1.1.0 [@shovill], which wraps SPAdes
-[@bankevich2012spades].
+retrieved from the ENA FTP endpoints over HTTPS with `aria2c` v1.37.0.
+Of the 54 runs, 47 were paired and were assembled with `shovill` v1.1.0
+[@shovill], which wraps SPAdes [@bankevich2012spades]; the remaining 7
+were single-end, which `shovill` does not accept, and were assembled
+with SPAdes v3.15.5 directly [@bankevich2012spades]. The two paths use
+the same assembler and differ in that the single-end runs bypass
+`shovill`'s read-stitching step; they are recorded distinctly in the
+outcome log.
+
+Transfers were verified before use. A connection that drops repeatedly
+forces `aria2c` to resume partial files, and a resumed transfer can
+complete to the client's satisfaction while leaving a truncated or
+otherwise unreadable archive. Each downloaded file is therefore tested
+with `gzip -t` before assembly is attempted; a file that fails is
+deleted, recorded as a download failure and refetched on a later pass.
+Without this check such files reach the assembler and are logged as
+assembly failures, which attributes a transfer fault to the data.
 
 Four outcomes are logged separately for every run and reported per
 stratum: assembled, download failed, assembly failed, and not attempted.
+Local compute, not only transfer, constrained what was possible: the
+assembler requires a minimum of 8 GB of addressable memory and the
+workstation made 7.6 GB available, so no assembly could run at all until
+the virtual machine's memory ceiling was raised. We note this because a
+reanalyst's capacity to use read-level data depends on local resources
+as well as on the archive, and the former is rarely reported.
 Because retrieval throughput on the available connection was found to
 vary by more than an order of magnitude within a single day, the test
 runs under a fixed wall-clock budget rather than to completion, and runs
