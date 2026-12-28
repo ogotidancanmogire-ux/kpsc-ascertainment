@@ -11,7 +11,11 @@
 set -u
 cd "$(dirname "$0")"
 JOBS="${1:-../subset_jobs.tsv}"
-RAM=6
+# shovill lives in a conda environment that a non-interactive shell does
+# not activate. Without this every run fails instantly as command-not-found.
+export PATH="$HOME/miniconda3/envs/asm/bin:$PATH"
+command -v shovill >/dev/null || { echo "shovill not on PATH - aborting"; exit 1; }
+RAM=9
 CPUS=6
 BUDGET_H="${BUDGET_H:-120}"
 RUN_MAX_H="${RUN_MAX_H:-4}"
@@ -48,6 +52,7 @@ tail -n +2 "$JOBS" | while IFS=$'\t' read -r RUN SAMPLE FTP LAYOUT CTRY DESIGN; 
 
   echo "[$(date +%H:%M:%S)] $RUN  ${CTRY:-?} / ${DESIGN:-?}"
   mkdir -p "fastq/$RUN"
+  BEFORE=$(du -sb "fastq/$RUN" 2>/dev/null | cut -f1); BEFORE=${BEFORE:-0}
   T0=$(date +%s); OK=1
   for U in $(echo "$FTP" | tr ';' ' '); do
     F=$(basename "$U")
@@ -58,7 +63,9 @@ tail -n +2 "$JOBS" | while IFS=$'\t' read -r RUN SAMPLE FTP LAYOUT CTRY DESIGN; 
   done
   BYTES=$(du -sb "fastq/$RUN" 2>/dev/null | cut -f1)
   SECS=$(( $(date +%s) - T0 )); [ "$SECS" -lt 1 ] && SECS=1
-  RATE=$(( ${BYTES:-0} / SECS ))
+  DELTA=$(( ${BYTES:-0} - BEFORE ))
+  [ "$DELTA" -lt 0 ] && DELTA=0
+  RATE=$(( DELTA / SECS ))   # bytes moved THIS pass, not total on disk
 
   if [ "$OK" -ne 1 ]; then
     echo "   incomplete (${BYTES:-0} B in ${SECS}s, ${RATE} B/s) - retry on rerun"
@@ -75,12 +82,19 @@ tail -n +2 "$JOBS" | while IFS=$'\t' read -r RUN SAMPLE FTP LAYOUT CTRY DESIGN; 
   if [ -n "$R1" ] && [ -n "$R2" ]; then
     shovill --R1 "$R1" --R2 "$R2" --outdir "asm/tmp_$RUN" --ram $RAM --cpus $CPUS --force > "logs/${RUN}.log" 2>&1
   else
-    shovill --se "$SE" --outdir "asm/tmp_$RUN" --ram $RAM --cpus $CPUS --force > "logs/${RUN}.log" 2>&1
+    # shovill is paired-end only - it has no --se option. Single-end runs go
+    # to SPAdes directly, which is the assembler shovill wraps, so the same
+    # engine without its stitching step. Logged as ASSEMBLED_SE.
+    spades.py -s "$SE" -o "asm/tmp_$RUN" --isolate -t $CPUS -m $RAM > "logs/${RUN}.log" 2>&1
   fi
 
-  if [ -s "asm/tmp_$RUN/contigs.fa" ]; then
-    mv "asm/tmp_$RUN/contigs.fa" "asm/${RUN}.fna"
-    rec "$RUN" "$SAMPLE" "$CTRY" "$DESIGN" ASSEMBLED "ok" "${BYTES:-0}"
+  CTG=""
+  [ -s "asm/tmp_$RUN/contigs.fa" ]    && CTG="asm/tmp_$RUN/contigs.fa"      # shovill
+  [ -s "asm/tmp_$RUN/contigs.fasta" ] && CTG="asm/tmp_$RUN/contigs.fasta"   # spades
+  if [ -n "$CTG" ]; then
+    mv "$CTG" "asm/${RUN}.fna"
+    OUTC=ASSEMBLED; [ -z "$R2" ] && OUTC=ASSEMBLED_SE
+    rec "$RUN" "$SAMPLE" "$CTRY" "$DESIGN" "$OUTC" "ok" "${BYTES:-0}"
     rm -rf "asm/tmp_$RUN" "fastq/$RUN"
   else
     rec "$RUN" "$SAMPLE" "$CTRY" "$DESIGN" ASSEMBLY_FAILED "see logs/${RUN}.log" "${BYTES:-0}"

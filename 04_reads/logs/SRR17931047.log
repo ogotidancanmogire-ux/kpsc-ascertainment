@@ -1,0 +1,9 @@
+[shovill] Hello OgotiDun
+[shovill] You ran: /home/OgotiDun/miniconda3/envs/asm/bin/shovill --R1 fastq/SRR17931047/SRR17931047_1.fastq.gz --R2 fastq/SRR17931047/SRR17931047_2.fastq.gz --outdir asm/tmp_SRR17931047 --ram 6 --cpus 6 --force
+[shovill] This is shovill 1.4.2
+[shovill] Written by Torsten Seemann
+[shovill] Homepage is https://github.com/tseemann/shovill
+[shovill] Operating system is linux
+[shovill] Perl version is v5.44.0
+[shovill] Machine has 8 CPU cores and 7.60 GB RAM
+[shovill] Invalid --ram 6 - need at least 8
