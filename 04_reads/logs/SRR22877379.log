@@ -1,1 +1,43 @@
-subset_run.sh: line 76: shovill: command not found
+[shovill] Hello OgotiDun
+[shovill] You ran: /home/OgotiDun/miniconda3/envs/asm/bin/shovill --R1 fastq/SRR22877379/SRR22877379_1.fastq.gz --R2 fastq/SRR22877379/SRR22877379_2.fastq.gz --outdir asm/tmp_SRR22877379 --ram 9 --cpus 6 --force
+[shovill] This is shovill 1.4.2
+[shovill] Written by Torsten Seemann
+[shovill] Homepage is https://github.com/tseemann/shovill
+[shovill] Operating system is linux
+[shovill] Perl version is v5.44.0
+[shovill] Machine has 8 CPU cores and 10.70 GB RAM
+[shovill] Using bwa - /home/OgotiDun/miniconda3/envs/asm/bin/bwa | Version: 0.7.19-r1273
+[shovill] Using csvtk - /home/OgotiDun/miniconda3/envs/asm/bin/csvtk | Error: unknown flag: --versiom
+[shovill] Using flash - /home/OgotiDun/miniconda3/envs/asm/bin/flash | FLASH v1.2.11
+[shovill] Using gfa_connector - /home/OgotiDun/miniconda3/envs/asm/bin/gfa_connector | gfa_connector --version 
+[shovill] Using java - /home/OgotiDun/miniconda3/envs/asm/bin/java | openjdk version "27.0.1.1-condaforge" 2026-11-17
+[shovill] Using kmc - /home/OgotiDun/miniconda3/envs/asm/bin/kmc | K-Mer Counter (KMC) ver. 3.2.4 (2024-02-09)
+[shovill] Using lighter - /home/OgotiDun/miniconda3/envs/asm/bin/lighter | Lighter v1.1.3
+[shovill] Using megahit - /home/OgotiDun/miniconda3/envs/asm/bin/megahit | MEGAHIT v1.2.9
+[shovill] Using megahit_toolkit - /home/OgotiDun/miniconda3/envs/asm/bin/megahit_toolkit | v1.2.9
+[shovill] Using pilon - /home/OgotiDun/miniconda3/envs/asm/bin/pilon | Pilon version 1.24 Thu Jan 28 13:00:45 2021 -0500
+[shovill] Using samclip - /home/OgotiDun/miniconda3/envs/asm/bin/samclip | samclip 0.4.0
+[shovill] Using samtools - /home/OgotiDun/miniconda3/envs/asm/bin/samtools | Version: 1.25 (using htslib 1.25)
+[shovill] Using seqkit - /home/OgotiDun/miniconda3/envs/asm/bin/seqkit | Error: unknown flag: --versiom
+[shovill] Using skesa - /home/OgotiDun/miniconda3/envs/asm/bin/skesa | SKESA 2.5.1
+[shovill] Using spades.py - /home/OgotiDun/miniconda3/envs/asm/bin/spades.py | SPAdes genome assembler v3.15.5
+[shovill] Using trimmomatic - /home/OgotiDun/miniconda3/envs/asm/bin/trimmomatic | 0.41
+[shovill] Using velvetg - /home/OgotiDun/miniconda3/envs/asm/bin/velvetg | Version 1.2.10
+[shovill] Using velveth - /home/OgotiDun/miniconda3/envs/asm/bin/velveth | Version 1.2.10
+[shovill] Found spades version: 003015000
+[shovill] Will use spades 003015000 options: --isolate and --merged
+[shovill] Using tempdir: /tmp/nmyu8gX2KU
+[shovill] Changing into folder: /home/OgotiDun/inventory/04_reads/asm/tmp_SRR22877379
+[shovill] Collection stats for --R1 and --R2
+[shovill] Running: (seqkit stats --quiet --threads 2  -T \/home\/OgotiDun\/inventory\/04_reads\/fastq\/SRR22877379\/SRR22877379_1\.fastq\.gz \/home\/OgotiDun\/inventory\/04_reads\/fastq\/SRR22877379\/SRR22877379_2\.fastq\.gz | csvtk csv2json -t > /tmp/tZuIu0_VuD ) 2>&1 | sed 's/^/[fastq] /' | tee -a shovill.log
+[fastq] [31m[ERRO][0m /home/OgotiDun/inventory/04_reads/fastq/SRR22877379/SRR22877379_1.fastq.gz: fastx: bad fastq format
+[fastq] [31m[ERRO][0m 
+[shovill] min_len = 
+[shovill] avg_len = 0
+[shovill] max_len = 
+[shovill] sum_Len = 0
+[shovill] Estimating genome size by counting unqiue 21-mers > frequency 10 
+[shovill] Running: kmc -sm -m4 -t6 -k21 -ci10 \/home\/OgotiDun\/inventory\/04_reads\/fastq\/SRR22877379\/SRR22877379_1\.fastq\.gz /tmp/7pwtBNjoxT/kmc /tmp/7pwtBNjoxT 2>&1 | sed 's/^/[kmc] /' | tee -a shovill.log
+[kmc] *********************************
+[kmc] Error: Some error while reading gzip file in (/opt/conda/conda-bld/kmc_1793148740900/work/kmc_core/fastq_reader.cpp: 1062)
+[shovill] Could not determine genome size from ''

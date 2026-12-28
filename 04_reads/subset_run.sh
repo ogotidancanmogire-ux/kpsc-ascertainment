@@ -72,6 +72,19 @@ tail -n +2 "$JOBS" | while IFS=$'\t' read -r RUN SAMPLE FTP LAYOUT CTRY DESIGN; 
     rec "$RUN" "$SAMPLE" "$CTRY" "$DESIGN" DOWNLOAD_FAILED "${SECS}s ${RATE}B/s" "${BYTES:-0}"
     continue
   fi
+  # A resumed transfer can leave a truncated or corrupt gzip that aria2c
+  # still reports as complete. Verify before trusting it, or the damage
+  # surfaces later as an assembly failure and gets misattributed.
+  BADGZ=0
+  for F in "fastq/$RUN"/*.fastq.gz; do
+    [ -e "$F" ] || continue
+    gzip -t "$F" 2>/dev/null || { echo "   corrupt: $F - removing"; rm -f "$F" "$F.aria2"; BADGZ=1; }
+  done
+  if [ "$BADGZ" -ne 0 ]; then
+    rec "$RUN" "$SAMPLE" "$CTRY" "$DESIGN" DOWNLOAD_FAILED "corrupt gzip, refetched next pass" "${BYTES:-0}"
+    continue
+  fi
+
   echo "   ${BYTES} B in ${SECS}s = ${RATE} B/s"
   rec "$RUN" "$SAMPLE" "$CTRY" "$DESIGN" DOWNLOADED "${SECS}s ${RATE}B/s" "${BYTES:-0}"
 
