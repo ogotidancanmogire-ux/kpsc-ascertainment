@@ -626,3 +626,21 @@ Default k-mer sizes were set to [21, 33, 55, 77, 99, 127] because estimated read
   0:17:26.747  1946M / 7248M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Tip clipper
   0:17:32.769  1940M / 7248M INFO   Simplification           (parallel_processing.hpp   : 170)   Tip clipper triggered 121581 times
   0:17:32.783  1940M / 7248M INFO   Simplification           (parallel_processing.hpp   : 167)   Running Bulge remover
+mimalloc: error: unable to allocate OS memory (268435456 bytes, error code: 12 [Cannot allocate memory], address: (nil), large only: 0, allow large: 1)
+mimalloc: process info:
+   elapsed:    1558.824 s
+   process: user: 5713.551 s, system: 543.159 s, faults: 8274
+       rss: current: 9378484224, peak: 8908541952
+    commit: current: 9378484224, peak: 9378484224
+
+
+== Error ==  system call for: "['/home/OgotiDun/miniconda3/envs/asm/bin/spades-core', '/home/OgotiDun/inventory/04_reads/asm/tmp_ERR8007866/K55/configs/config.info', '/home/OgotiDun/inventory/04_reads/asm/tmp_ERR8007866/K55/configs/isolate_mode.info']" finished abnormally, OS return value: -6
+None
+
+In case you have troubles running SPAdes, you can write to spades.support@cab.spbu.ru
+or report an issue on our GitHub repository github.com/ablab/spades
+Please provide us with params.txt and spades.log files from the output directory.
+
+SPAdes log can be found here: /home/OgotiDun/inventory/04_reads/asm/tmp_ERR8007866/spades.log
+
+Thank you for using SPAdes!

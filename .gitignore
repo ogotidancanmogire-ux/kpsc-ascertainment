@@ -14,3 +14,7 @@ asm/
 __pycache__/
 wget-log
 ncbi_check/logs/chunk_*
+.asmtmp/
+.asmtmp/
+*.bak_*
+logs/subset_outcomes_PRE_*.tsv
