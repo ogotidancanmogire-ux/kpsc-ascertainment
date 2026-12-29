@@ -506,7 +506,7 @@ own publications, the ethics statement, the corresponding author's affiliation,
 and Supplementary Table S2 and Figure 8, which did not exist when it was
 written.
 
-### Notes on the outstanding items
+### Notes on the data and its limits
 
 - **S6** is done for the 116 records that can be checked (result 12). The 64
   without a deposited assembly cannot be genotyped by anyone and are
