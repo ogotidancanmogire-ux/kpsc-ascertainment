@@ -1,7 +1,5 @@
 ## Attrition in a read-level reuse pipeline
 
-*Draft, 29 December 2026.*
-
 Results 1 to 11 concern genomes that reached assembly. A corpus assembled from
 reads rather than from submitted assemblies loses records before that point,
 and the losses are not random with respect to the quantities an estimate is
@@ -45,9 +43,9 @@ magnitude. Both mechanisms act on designs that a resistance-prevalence estimate
 most needs — transmission studies and an unselected clinical cohort — and
 neither is detectable before the reads are on disk.
 
-The attrition is concentrated rather than spread. Every sampling design that
-lost a run assembled at 75% or below, while all twelve designs that lost none
-assembled at 100%. The two most affected are methods development (2 of 4) and
+The attrition is concentrated rather than spread. Four of the twelve sampling designs
+represented lost a run, and each assembled at 75% or below; the remaining
+eight lost nothing, 30 runs in all. The two most affected are methods development (2 of 4) and
 outbreak transmission (2 of 4), and in both cases every failure is a long-read
 deposit; a sepsis cohort (9 of 10) and a group of unclassified design (5 of 6)
 account for the remainder. By country, Kenya (16 of 16) and Uganda (10 of 10)

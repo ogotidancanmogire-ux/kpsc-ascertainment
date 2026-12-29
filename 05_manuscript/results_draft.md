@@ -280,8 +280,42 @@ pull in opposite directions here, and an analyst who follows the
 published record where it exists is left describing a different and
 smaller population than one who takes whatever the archive returns.
 
-## [Feasibility of the read-only records]
+## Feasibility of read-level retrieval
 
-[Subset test results: per-stratum download failures, assembly failures
-and unattempted records, with denominators. Claim nothing beyond the
-sampled records.]
+874 records in this corpus carry reads but no deposited assembly, and are
+therefore absent from every result above. Whether they are recoverable is a
+question about infrastructure rather than about the archive, and it is
+answerable only by attempting it. We drew 54 runs across the sampling designs
+and countries represented in the corpus and attempted retrieval and assembly
+for each, under a fixed wall-clock budget rather than to completion, so that
+runs not reached within the budget are recorded explicitly rather than left
+implicit in what is missing.
+
+Retrieval is feasible. All 54 runs transferred, approximately 19 GB, over about
+fourteen hours on a domestic connection in Kericho, Kenya that dropped
+repeatedly; what this required was a resumable client and an overnight window
+rather than more bandwidth. We report this because the opposite assumption —
+that read-level reuse is closed to settings like ours — is easy to make and
+wrong.
+
+Retrieval is also slow and uneven, and the unevenness is the more useful
+finding. Per-run transfer rates measured over whole transfers spanned
+74 kB/s to 1.12 MB/s within a single evening, a fifteen-fold range on one
+connection, against 4.9 MB/s for assembly downloads over the same link. One
+1.3 GB run later stalled at 1–4 kB/s and did not complete within the budget at
+all. A planning figure drawn from any single measurement would therefore be
+wrong by an order of magnitude in one direction or the other, and we report the
+variance rather than a rate.
+
+Transfer completing is not the same as data arriving intact. Six of the 54
+transfers completed to the download client's satisfaction and produced
+unreadable gzip, which surfaced later as assembly failures and would have been
+attributed to the deposited data had the files not been tested. Integrity
+checking before assembly is therefore not optional in a reuse pipeline, and its
+absence converts a transfer fault into an apparent property of the archive.
+
+Of the 54 runs, 48 assembled (88.9%), including three assembled from single-end
+data. One did not complete its transfer. Five could not be assembled, and the
+reasons are the subject of the next subsection. Outcomes are reported per run
+and per stratum in Supplementary Table S2; we claim nothing about the remaining
+820 read-only records beyond what these 54 show.

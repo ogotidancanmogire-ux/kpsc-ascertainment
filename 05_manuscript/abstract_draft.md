@@ -30,7 +30,7 @@ Read-level retrieval lost records invisibly: 48 of 54 runs assembled, while
 four long-read deposits and one run at 7.3-fold coverage could not be, neither
 platform nor depth being selectable in an archive query. Those losses fell on
 the designs that use long reads — outbreak transmission and methods
-development, each 2 of 4 — while twelve other designs lost none.
+development, each 2 of 4 — while eight other designs lost none.
 
 **Conclusions.** For this region and organism, no regional estimate is
 currently identifiable from public genomes. Retrieval strategy should be
