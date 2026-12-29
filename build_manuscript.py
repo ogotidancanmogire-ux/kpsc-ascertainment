@@ -203,7 +203,7 @@ def main():
         print("MISSING FIGURES  :", ", ".join(absent))
         print("  placeholders inserted; rerun once the PNGs are present")
     else:
-        print("all seven figures embedded")
+        print(f"all {len(FIGURES)} figures embedded")
 
 
 if __name__ == "__main__":
