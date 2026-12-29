@@ -135,7 +135,7 @@ implicit in what is missing. The result is therefore the number of runs
 completed within a stated period at a measured transfer rate, not a
 census. Transfer rates are reported as measured on one connection on
 stated dates and are not offered as evidence about throughput in other
-settings [subset test results to be inserted].
+settings. Of the 54 runs attempted, 48 assembled, one did not complete its transfer within the budget, and five could not be assembled; the outcomes and their causes are reported in Results.
 
 Assembly provenance was determined from the assembly report's
 `bioprojectLineage` field. Assemblies generated centrally by NCBI

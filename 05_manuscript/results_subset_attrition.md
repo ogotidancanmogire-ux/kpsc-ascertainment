@@ -1,7 +1,6 @@
 ## Attrition in a read-level reuse pipeline
 
-*Draft, 29 December 2026. Counts in [brackets] await completion of the subset
-test; the attrition mechanisms below are final.*
+*Draft, 29 December 2026.*
 
 Results 1 to 11 concern genomes that reached assembly. A corpus assembled from
 reads rather than from submitted assemblies loses records before that point,
@@ -9,9 +8,9 @@ and the losses are not random with respect to the quantities an estimate is
 trying to measure.
 
 We attempted read-level retrieval and assembly for 54 runs drawn across the
-sampling designs and countries represented in the corpus. Of these, [N]
-assembled successfully, [N] failed to download within the retrieval budget, and
-5 could not be assembled. The five assembly failures fall into two mechanisms,
+sampling designs and countries represented in the corpus. Of these, 48
+assembled successfully (88.9%), one did not complete its transfer within the
+retrieval budget, and five could not be assembled. The five assembly failures fall into two mechanisms,
 neither of which is visible in the record at retrieval.
 
 **Sequencing platform.** Four runs deposited long reads: ERR8007839 (Ethiopia,
@@ -41,10 +40,23 @@ filtered on in advance. This run is a sepsis cohort, one of the few designs in
 this corpus that is unselected with respect to resistance within its own
 sampling frame, and therefore one of the more informative records lost.
 
-Together these remove [N] of 54 runs, [N]%. The direction matters more than the
+Together these remove 5 of 54 runs, 9.3%. The direction matters more than the
 magnitude. Both mechanisms act on designs that a resistance-prevalence estimate
 most needs — transmission studies and an unselected clinical cohort — and
 neither is detectable before the reads are on disk.
+
+The attrition is concentrated rather than spread. Every sampling design that
+lost a run assembled at 75% or below, while all twelve designs that lost none
+assembled at 100%. The two most affected are methods development (2 of 4) and
+outbreak transmission (2 of 4), and in both cases every failure is a long-read
+deposit; a sepsis cohort (9 of 10) and a group of unclassified design (5 of 6)
+account for the remainder. By country, Kenya (16 of 16) and Uganda (10 of 10)
+lost nothing, against Ethiopia (7 of 8), Tanzania (11 of 14) and Rwanda (4 of
+6). We do not read the country differences as a property of the countries: they
+follow from which studies in each happened to deposit long reads, and the
+numbers per country are small. The design pattern is the interpretable one,
+because the mechanism is identifiable — long-read sequencing is chosen for the
+questions those designs ask.
 
 A third observation concerns the record rather than the data. Three further
 runs were labelled PAIRED by ENA but deposited a single short-read file; these
@@ -52,6 +64,12 @@ assembled once the pipeline routed on the files actually present rather than on
 the declared layout. Counting the four long-read deposits, the declared layout
 was wrong for 7 of 54 runs (13.0%). Any pipeline that trusts that field without
 checking will fail on all seven, and will attribute the failure to the data.
+
+One run, ERR3938686 (Rwanda), did not complete its transfer. Its two files
+total approximately 1.3 GB and the measured rate fell to about 1 kB/s, at which
+the transfer would not finish within any plausible budget. This is the
+throughput constraint reported above rather than a property of the deposit, and
+it is recorded as a transfer failure rather than an assembly failure.
 
 A fourth observation is methodological. In executing this test we encountered
 five further assembly failures that arose from the execution environment rather
