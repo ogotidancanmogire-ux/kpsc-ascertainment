@@ -15,6 +15,12 @@ JOBS="${1:-../subset_jobs.tsv}"
 # not activate. Without this every run fails instantly as command-not-found.
 export PATH="$HOME/miniconda3/envs/asm/bin:$PATH"
 command -v shovill >/dev/null || { echo "shovill not on PATH - aborting"; exit 1; }
+
+# Assembly scratch must NOT go to /tmp: on WSL2 that is a tmpfs of
+# half the RAM, which SPAdes fills and then dies with error 28.
+ASMTMP="$PWD/.asmtmp"
+mkdir -p "$ASMTMP"
+export TMPDIR="$ASMTMP"
 RAM=9
 CPUS=6
 BUDGET_H="${BUDGET_H:-120}"
@@ -92,13 +98,36 @@ tail -n +2 "$JOBS" | while IFS=$'\t' read -r RUN SAMPLE FTP LAYOUT CTRY DESIGN; 
   R2=$(ls "fastq/$RUN"/*_2.fastq.gz 2>/dev/null | head -1)
   SE=$(ls "fastq/$RUN"/*.fastq.gz 2>/dev/null | head -1)
   rm -rf "asm/tmp_$RUN"
-  if [ -n "$R1" ] && [ -n "$R2" ]; then
-    shovill --R1 "$R1" --R2 "$R2" --outdir "asm/tmp_$RUN" --ram $RAM --cpus $CPUS --force > "logs/${RUN}.log" 2>&1
+  # --- Route by the files that actually arrived, not the declared layout. ---
+  # ENA reports library_layout=PAIRED for some runs that deposited only a
+  # single _1 file. An unmatched glob leaves the literal pattern in the
+  # variable, and that pattern is a non-empty string, so the old test
+  # [ -n "$R2" ] passed and shovill was handed an --R2 that does not exist.
+  # It printed its usage text and the run was locked out as ASSEMBLY_FAILED.
+  R1=""; R2=""; SE=""
+  for F in "fastq/$RUN"/*_1.fastq.gz; do [ -f "$F" ] && R1="$F"; done
+  for F in "fastq/$RUN"/*_2.fastq.gz; do [ -f "$F" ] && R2="$F"; done
+  for F in "fastq/$RUN"/*.fastq.gz; do
+    case "$F" in
+      *_1.fastq.gz|*_2.fastq.gz) ;;
+      *) [ -f "$F" ] && SE="$F" ;;
+    esac
+  done
+  # a lone _1 with no mate is single-end data under a paired-looking name
+  if [ -n "$R1" ] && [ -z "$R2" ]; then SE="$R1"; R1=""; fi
+  if [ -z "$R1" ] && [ -z "$SE" ]; then
+    rec "$RUN" "$SAMPLE" "$CTRY" "$DESIGN" DOWNLOAD_FAILED "no readable fastq on disk" "${BYTES:-0}"
+    continue
+  fi
+
+  if [ -f "$R1" ] && [ -f "$R2" ]; then
+    shovill --R1 "$R1" --R2 "$R2" --outdir "asm/tmp_$RUN" --ram $RAM --cpus $CPUS \
+      --tmpdir "$ASMTMP" --force > "logs/${RUN}.log" 2>&1
   else
     # shovill is paired-end only - it has no --se option. Single-end runs go
     # to SPAdes directly, which is the assembler shovill wraps, so the same
     # engine without its stitching step. Logged as ASSEMBLED_SE.
-    spades.py -s "$SE" -o "asm/tmp_$RUN" --isolate -t $CPUS -m $RAM > "logs/${RUN}.log" 2>&1
+    spades.py -s "$SE" -o "asm/tmp_$RUN" --isolate -t $CPUS -m $RAM --tmp-dir "$ASMTMP" > "logs/${RUN}.log" 2>&1
   fi
 
   CTG=""

@@ -1,0 +1,23 @@
+RUN            COUNTRY    DESIGN                    READS   MEDIAN  PLATFORM
+------         -------    ------                    -----   ------  --------
+ERR13583467    Tanzania   carriage_survey         3595908      151  Illumina
+ERR3938686     Rwanda     unknown                 9374248      151  Illumina
+ERR4920603     Rwanda     sepsis_cohort            222424      300  Illumina
+ERR5460608     Uganda     one_health               120891      289  Illumina
+ERR5460611     Uganda     one_health               224780      289  Illumina
+ERR8007839     Ethiopia   methods_development       86578     2582  LONG READ - not assemblable by this pipeline
+ERR8007866     Rwanda     methods_development       89489     5338  LONG READ - not assemblable by this pipeline
+SRR1186519     Tanzania   unknown                 6799772      101  Illumina
+SRR1186655     Tanzania   unknown                 4135991      101  Illumina
+SRR21289138    Uganda     unknown                 1038109      301  Illumina
+SRR24046074    Uganda     carriage_survey         1363530      250  Illumina
+SRR24046092    Uganda     carriage_survey         1764514      250  Illumina
+SRR26510679    Uganda     unknown                 8293520      151  Illumina
+SRR32755731    Uganda     environmental            398854      150  Illumina
+SRR32755737    Uganda     environmental            212932      148  Illumina
+SRR33251907    Tanzania   outbreak_transmission    115812     2980  LONG READ - not assemblable by this pipeline
+SRR33251911    Tanzania   outbreak_transmission     85720     2640  LONG READ - not assemblable by this pipeline
+SRR33931657    Tanzania   sepsis_cohort            135349      149  Illumina
+SRR37315451    Tanzania   clinical_collection     1255727      250  Illumina
+SRR39188696    Uganda     sepsis_cohort            588142      251  Illumina
+SRR39188731    Uganda     sepsis_cohort            494139      251  Illumina
