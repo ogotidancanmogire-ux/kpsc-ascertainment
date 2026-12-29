@@ -43,7 +43,7 @@ magnitude. Both mechanisms act on designs that a resistance-prevalence estimate
 most needs — transmission studies and an unselected clinical cohort — and
 neither is detectable before the reads are on disk.
 
-The attrition is concentrated rather than spread. Four of the twelve sampling designs
+The attrition is concentrated rather than spread (Figure 8). Four of the twelve sampling designs
 represented lost a run, and each assembled at 75% or below; the remaining
 eight lost nothing, 30 runs in all. The two most affected are methods development (2 of 4) and
 outbreak transmission (2 of 4), and in both cases every failure is a long-read

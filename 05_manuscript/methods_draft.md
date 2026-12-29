@@ -73,7 +73,9 @@ sequencing runs. All genomic analyses reported here were computed on
 the assembly-available subset, which is treated as an explicitly defined
 retrieval strategy in its own right rather than as a complete corpus.
 The effect of including the read-only records is unresolved and is
-reported as such.
+reported as such. Figure 7 traces the flow of records from retrieval
+through deduplication and quality control to the eight strategies, with
+the read-only branch and its outcome channels shown separately.
 
 ### Subset read test
 
