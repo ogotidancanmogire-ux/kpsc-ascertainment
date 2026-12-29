@@ -101,8 +101,26 @@ deleted, recorded as a download failure and refetched on a later pass.
 Without this check such files reach the assembler and are logged as
 assembly failures, which attributes a transfer fault to the data.
 
-Four outcomes are logged separately for every run and reported per
-stratum: assembled, download failed, assembly failed, and not attempted.
+Five outcomes are logged separately for every run and reported per
+stratum: assembled from paired reads, assembled from single-end reads,
+download failed, assembly failed, and not attempted. Each failure is
+recorded with a cause rather than as a bare outcome, for the reason given
+in Results: the assembler reports only that no contigs were produced, and
+that message is identical whether the cause lies in the deposited data or
+in the environment the analysis ran in.
+
+Three procedures follow from this. First, reads are routed to a paired or
+single-end assembler according to the files actually present on disk rather
+than according to the archive's `library_layout` field, which we found to
+disagree with the deposit for 7 of 54 runs. Second, the median read length
+of each run is measured from the first 2,000 reads of its first file before
+assembly is attempted, which identifies long-read deposits that a short-read
+assembler cannot process; these are recorded as unassemblable with their
+measured read length rather than retried. Third, assembler scratch is
+written to persistent disk rather than to the default temporary directory,
+which on the workstation used here was a memory-backed filesystem limited to
+half of system memory; assemblies that exhaust it fail with a message
+indistinguishable from a genuine assembly failure.
 Local compute, not only transfer, constrained what was possible: the
 assembler requires a minimum of 8 GB of addressable memory and the
 workstation made 7.6 GB available, so no assembly could run at all until

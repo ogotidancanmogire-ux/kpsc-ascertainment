@@ -66,7 +66,8 @@ no information about its own cause. An analysis that records assembly outcomes
 as counts, without recording why each failure occurred, cannot distinguish
 attrition that is a property of the deposited data, and therefore a feature of
 the archive, from attrition that is a property of the machine the analysis ran
-on. The reporting checklist in the Discussion includes this accordingly.
+on. We therefore recommend recording a cause alongside each failure; this
+is taken up in the Implications.
 
 *For Gerald: the paragraph above states that five of our own failures were
 environmental. I think it earns its place - it is the evidence for the
