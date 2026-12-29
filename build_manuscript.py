@@ -52,6 +52,7 @@ PAGEBREAK = ('```{=openxml}\n'
 
 FIGURES = [(n, FIGS / f"figure{n}.png") for n in range(1, 7)]
 FIGURES.append((7, FIGS / "figure7_record_flow.png"))
+FIGURES.append((8, FIGS / "figure8_subset_attrition.png"))
 
 
 
