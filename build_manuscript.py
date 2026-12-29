@@ -38,6 +38,8 @@ SECTIONS = [
     ("scope_justification.md", None,            True),   # folds into Introduction
     ("methods_draft.md",       "Methods",       True),
     ("results_draft.md",       "Results",       True),
+    # subsection of Results; heading None so its own "## " heading is used
+    ("results_subset_attrition.md", None,       True),
     ("discussion_draft.md",    "Discussion",    True),
     ("ethics_statement.md",    "Ethics statement", True),
     (REFS,                     "References",    False),

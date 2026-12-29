@@ -1,0 +1,74 @@
+## Attrition in a read-level reuse pipeline
+
+*Draft, 29 December 2026. Counts in [brackets] await completion of the subset
+test; the attrition mechanisms below are final.*
+
+Results 1 to 11 concern genomes that reached assembly. A corpus assembled from
+reads rather than from submitted assemblies loses records before that point,
+and the losses are not random with respect to the quantities an estimate is
+trying to measure.
+
+We attempted read-level retrieval and assembly for 54 runs drawn across the
+sampling designs and countries represented in the corpus. Of these, [N]
+assembled successfully, [N] failed to download within the retrieval budget, and
+5 could not be assembled. The five assembly failures fall into two mechanisms,
+neither of which is visible in the record at retrieval.
+
+**Sequencing platform.** Four runs deposited long reads: ERR8007839 (Ethiopia,
+methods development, median 2,582 bp), ERR8007866 (Rwanda, methods development,
+5,338 bp), SRR33251907 and SRR33251911 (Tanzania, outbreak transmission, 2,980
+and 2,640 bp). These satisfy every criterion in our retrieval. They are KpSC,
+from countries in scope, deposited as reads, and they download and pass
+integrity checks without error. A short-read assembler cannot process them, and
+the failure surfaces only when the assembler aborts. The ENA query we and
+others use selects on taxon and country; it does not select on platform, and
+the `library_layout` field is not a proxy for it — all four were labelled
+PAIRED, and all four deposited a single file. The loss is structured by
+sampling design rather than spread across it: both Tanzanian long-read runs are
+outbreak transmission studies, where long reads are the method of choice for
+resolving plasmid context, and the remaining two are methods development. A
+pipeline of this kind therefore removes transmission studies preferentially.
+
+**Sequencing depth.** One run, SRR33931657 (Tanzania, sepsis cohort), is
+Illumina data at 148 bp but provides 135,349 read pairs, approximately 7.3-fold
+coverage of a 5.5 Mb genome. The assembly pipeline estimates genome size by
+counting 21-mers observed more than ten times; at this depth the expected
+21-mer coverage is 6.3-fold, so few k-mers reach that threshold, and the run
+produced no contigs. We did not establish the depth at which this begins to
+occur, and report only that it occurred here. Coverage is
+computable from the record only after download; it is not a field that can be
+filtered on in advance. This run is a sepsis cohort, one of the few designs in
+this corpus that is unselected with respect to resistance within its own
+sampling frame, and therefore one of the more informative records lost.
+
+Together these remove [N] of 54 runs, [N]%. The direction matters more than the
+magnitude. Both mechanisms act on designs that a resistance-prevalence estimate
+most needs — transmission studies and an unselected clinical cohort — and
+neither is detectable before the reads are on disk.
+
+A third observation concerns the record rather than the data. Three further
+runs were labelled PAIRED by ENA but deposited a single short-read file; these
+assembled once the pipeline routed on the files actually present rather than on
+the declared layout. Counting the four long-read deposits, the declared layout
+was wrong for 7 of 54 runs (13.0%). Any pipeline that trusts that field without
+checking will fail on all seven, and will attribute the failure to the data.
+
+A fourth observation is methodological. In executing this test we encountered
+five further assembly failures that arose from the execution environment rather
+than from the deposited data: one from a shell pattern that matched no file and
+was passed to the assembler as though it were one, and four from a scratch
+directory placed on a memory-backed filesystem that filled during assembly.
+Every one of these produced the same terminal message as the genuine failures
+reported above - that the assembler returned no contigs - and they were
+separable from the genuine failures only by examining sequencing read lengths
+and assembler logs directly. We report this because the failure message carries
+no information about its own cause. An analysis that records assembly outcomes
+as counts, without recording why each failure occurred, cannot distinguish
+attrition that is a property of the deposited data, and therefore a feature of
+the archive, from attrition that is a property of the machine the analysis ran
+on. The reporting checklist in the Discussion includes this accordingly.
+
+*For Gerald: the paragraph above states that five of our own failures were
+environmental. I think it earns its place - it is the evidence for the
+recommendation, and a reviewer who suspects it anyway is better met with it
+stated plainly. Say if you would rather it went.*
