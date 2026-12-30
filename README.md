@@ -585,7 +585,7 @@ cause rather than a bare outcome:
 
 | cause | runs | detail |
 |---|---|---|
-| long-read deposit | 4 | medians 2,582–5,338 bp; a short-read assembler cannot process them |
+| long-read deposit | 4 | Oxford Nanopore MinION, medians 2,582–5,338 bp; a short-read assembler cannot process them |
 | coverage too low | 1 | Illumina 148 bp, ~7.3-fold; below what genome-size estimation needs |
 | transfer incomplete | 1 | ~1.3 GB at 1–4 kB/s, not finished within the budget |
 
@@ -599,8 +599,11 @@ are on disk.
 
 ENA's `library_layout` field disagreed with the files actually deposited for
 **3 of 54 runs (5.6%)** — single-file deposits labelled PAIRED. The four
-long-read runs are correctly declared SINGLE in both ENA and NCBI; they fail
-for reasons of platform, not metadata. Separately, the two SRA-brokered
+long-read runs are correctly declared SINGLE in both ENA and NCBI and carry
+`instrument_platform = OXFORD_NANOPORE`, which the ENA portal returns on
+request; they fail because our query did not ask for platform, not because
+the record was wrong. Verified against the ENA portal API on 30 December and
+recorded in `04_reads/logs/ena_layout_check.tsv`. Separately, the two SRA-brokered
 long-read runs deposit a single file with a `_1` suffix where ENA-native
 single-file runs carry none, so a pipeline inferring pairing from filenames
 fails even where the declaration is accurate.

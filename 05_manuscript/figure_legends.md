@@ -105,7 +105,7 @@ without assembling reads.
 54 runs retrieved as reads, by the sampling design of the study that deposited
 it, ordered by the proportion assembled. 48 runs assembled (88.9%), counting
 three assembled from single-end data. The six that did not are split by the
-cause recorded against each: four long-read deposits (medians 2,582–5,338 bp),
+cause recorded against each: four Oxford Nanopore MinION deposits (median read lengths 2,582–5,338 bp),
 which a short-read assembler cannot process; one run at approximately 7.3-fold
 coverage; and one whose transfer did not complete within the retrieval budget.
 Four of the twelve designs lost a run, each assembling at 75% or below, and the

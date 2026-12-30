@@ -11,24 +11,32 @@ assembled successfully (88.9%), one did not complete its transfer within the
 retrieval budget, and five could not be assembled. The five assembly failures fall into two mechanisms,
 neither of which is visible in the record at retrieval.
 
-**Sequencing platform.** Four runs deposited long reads: ERR8007839 (Ethiopia,
-methods development, median 2,582 bp), ERR8007866 (Rwanda, methods development,
-5,338 bp), SRR33251907 and SRR33251911 (Tanzania, outbreak transmission, 2,980
-and 2,640 bp). These satisfy every criterion in our retrieval. They are KpSC,
-from countries in scope, deposited as reads, and they download and pass
-integrity checks without error. A short-read assembler cannot process them, and
-the failure surfaces only when the assembler aborts. The ENA query we and
-others use selects on taxon and country; it does not select on platform. Nor is
-the `library_layout` field a proxy for it: all four are correctly declared
-SINGLE in both ENA and NCBI, so the metadata is accurate and the loss happens
-anyway. The loss is structured by
+**Sequencing platform.** Four runs were sequenced on Oxford Nanopore MinION:
+ERR8007839 (Ethiopia, methods development, median 2,582 bp), ERR8007866
+(Rwanda, methods development, 5,338 bp), SRR33251907 and SRR33251911 (Tanzania,
+outbreak transmission, 2,980 and 2,640 bp). These satisfy every criterion in
+our retrieval. They are KpSC, from countries in scope, deposited as reads, and
+they download and pass integrity checks without error. A short-read assembler
+cannot process them, and the failure surfaces only when the assembler aborts.
+
+The archive is not at fault here, and that is the point. All four are correctly
+declared `library_layout = SINGLE` in both ENA and NCBI, and
+`instrument_platform = OXFORD_NANOPORE` is recorded for each and returned by
+the ENA portal API on request. The information needed to exclude them, or to
+route them to a long-read assembler, was available at retrieval and in a
+structured field. Our query asked for taxon and country and did not ask for
+platform, which is the conventional query and the one the tooling encourages.
+The loss is therefore a property of the retrieval strategy rather than of the
+record — the same claim this paper makes about selection criteria, arriving
+here from a different direction. Adding `instrument_platform` to the requested
+fields costs nothing and prevents all four failures. The loss is structured by
 sampling design rather than spread across it: both Tanzanian long-read runs are
 outbreak transmission studies, where long reads are the method of choice for
 resolving plasmid context, and the remaining two are methods development. A
 pipeline of this kind therefore removes transmission studies preferentially.
 
 **Sequencing depth.** One run, SRR33931657 (Tanzania, sepsis cohort), is
-Illumina data at 148 bp but provides 135,349 read pairs, approximately 7.3-fold
+Illumina NextSeq 550 data at 148 bp but provides 135,349 read pairs, approximately 7.3-fold
 coverage of a 5.5 Mb genome. The assembly pipeline estimates genome size by
 counting 21-mers observed more than ten times; at this depth the expected
 21-mer coverage is 6.3-fold, so few k-mers reach that threshold, and the run
@@ -68,9 +76,11 @@ parts. Three runs were declared PAIRED but deposited a single short-read file:
 the field fails on all three and attributes the failure to the data.
 
 The second part is subtler, because the metadata is right. File naming is not
-uniform across the archive. The two SRA-brokered long-read runs deposit a
-single file carrying a `_1` suffix, `SRR33251907_1.fastq.gz`, while
-ENA-native single-file runs carry no suffix at all. A pipeline that infers
+uniform across the archive. The two SRA-brokered single-file runs are served as
+`SRR33251907_1.fastq.gz` and `SRR33251911_1.fastq.gz`, while the ENA-native
+single-file runs are served as `ERR8007839.fastq.gz` and `ERR8007866.fastq.gz`,
+with no suffix at all — the same `library_layout = SINGLE` declaration, two
+different naming conventions. A pipeline that infers
 pairing from filenames — a common shortcut, and the one we had written —
 therefore looks for a mate that was never deposited, and fails on runs whose
 `library_layout` declaration was accurate throughout. Correct metadata is not

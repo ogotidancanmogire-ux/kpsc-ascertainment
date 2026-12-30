@@ -27,8 +27,9 @@ Quality filters acted on studies, not records: no centrally generated NCBI
 assembly could fail a contig threshold, against 23 of 1,019 submitter-deposited
 assemblies. Selection criteria were unrecoverable for 23% of genomes.
 Read-level retrieval lost records invisibly: 48 of 54 runs assembled, while
-four long-read deposits and one run at 7.3-fold coverage could not be, neither
-platform nor depth being selectable in an archive query. Those losses fell on
+four Oxford Nanopore deposits and one run at 7.3-fold coverage could not be —
+platform is a structured archive field that a taxon-and-country query simply
+does not request, and depth is not a field at all. Those losses fell on
 the designs that use long reads — outbreak transmission and methods
 development, each 2 of 4 — while eight other designs lost none.
 

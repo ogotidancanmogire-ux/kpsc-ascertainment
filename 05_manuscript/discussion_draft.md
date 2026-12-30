@@ -344,12 +344,23 @@ the width of a regional confidence interval. We would add assembly
 provenance as a third, on the evidence of Result 13. A fourth is narrower
 but cheap, and concerns file naming rather than fields. The `library_layout`
 declaration was wrong for 3 of the 54 runs we retrieved at read level, which
-is a small rate. But a single-file run brokered through SRA may carry a `_1`
-suffix where an ENA-native single-file run carries none, so a reanalyst who
-infers pairing from filenames fails on deposits whose metadata is entirely
+is a small rate. But a single-file run brokered through SRA is served with a
+`_1` suffix where an ENA-native single-file run carries none, so a reanalyst
+who infers pairing from filenames fails on deposits whose metadata is entirely
 correct. Consistent file naming, or an explicit per-run file manifest, would
 remove a failure mode that no amount of care with the metadata fields can
 reach.
+
+One recommendation here is for analysts rather than archives, and it is the
+cheapest in this paper. Every long-read run we lost carries
+`instrument_platform = OXFORD_NANOPORE` in a structured field that the ENA
+portal returns on request. Nothing was hidden; our query simply did not ask.
+A retrieval that requests sequencing platform alongside taxon and country can
+exclude those runs, or route them to an assembler that suits them, before a
+single byte is transferred. That this did not occur to us until the assembler
+failed is itself evidence for the paper's central claim: the retrieval query
+is a methodological choice, it is usually made once and never revisited, and
+its consequences surface far downstream of where it was made.
 
 For the field: a regional estimate drawn from public genomes should
 state what it is an estimate of. On present evidence, for this region

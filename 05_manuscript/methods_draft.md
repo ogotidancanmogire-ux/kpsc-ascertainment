@@ -116,9 +116,13 @@ single-end assembler according to the files actually present on disk rather
 than according to the archive's `library_layout` field, which disagreed with
 the deposit for 3 of 54 runs. Routing on files rather than on the declaration
 is necessary for a second reason as well: file naming is not uniform, and a
-single-file SRA-brokered run may carry a `_1` suffix where an ENA-native one
-carries none, so a pipeline that infers pairing from filenames fails on runs
-whose declaration was accurate. Second, the median read length
+single-file SRA-brokered run is served with a `_1` suffix where an ENA-native
+one carries none, so a pipeline that infers pairing from filenames fails on
+runs whose declaration was accurate. The declared layout, sequencing platform
+and instrument model of every run that failed were retrieved from the ENA
+portal API after the fact and are recorded in
+`04_reads/logs/ena_layout_check.tsv`; the long-read runs are reported by
+platform rather than inferred from read length. Second, the median read length
 of each run is measured from the first 2,000 reads of its first file before
 assembly is attempted, which identifies long-read deposits that a short-read
 assembler cannot process; these are recorded as unassemblable with their
