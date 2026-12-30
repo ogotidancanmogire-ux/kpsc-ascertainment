@@ -506,7 +506,7 @@ own publications, the ethics statement, the corresponding author's affiliation,
 and Supplementary Table S2 and Figure 8, which did not exist when it was
 written.
 
-### Notes on the data and its limits
+### Notes on the outstanding items
 
 - **S6** is done for the 116 records that can be checked (result 12). The 64
   without a deposited assembly cannot be genotyped by anyone and are
@@ -524,8 +524,9 @@ written.
   and uneven — rates varied more than an order of magnitude within a day, and
   one 1.3 GB run stalled at 1–4 kB/s — and that assembling from reads loses
   records for reasons the archive record does not disclose: sequencing
-  platform, sequencing depth, and a `library_layout` field that disagreed with
-  the deposit for 7 of 54 runs. See the read-level subset test section below.
+  platform, sequencing depth, a `library_layout` field that disagreed with the
+  deposit for 3 of 54 runs, and inconsistent file naming between SRA-brokered
+  and ENA-native single-file deposits. See the read-level subset test section below.
 
 
 - **No author enquiries were sent, and this is reported rather than left
@@ -597,8 +598,12 @@ taxon-and-country archive query, so neither loss is visible before the reads
 are on disk.
 
 ENA's `library_layout` field disagreed with the files actually deposited for
-**7 of 54 runs (13.0%)** — the four long-read deposits plus three single-file
-deposits labelled PAIRED.
+**3 of 54 runs (5.6%)** — single-file deposits labelled PAIRED. The four
+long-read runs are correctly declared SINGLE in both ENA and NCBI; they fail
+for reasons of platform, not metadata. Separately, the two SRA-brokered
+long-read runs deposit a single file with a `_1` suffix where ENA-native
+single-file runs carry none, so a pipeline inferring pairing from filenames
+fails even where the declaration is accurate.
 
 ### Scripts
 

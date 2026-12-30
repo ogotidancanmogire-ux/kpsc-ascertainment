@@ -26,7 +26,7 @@ TITLE = ("How do retrieval strategy and study sampling influence conclusions "
          "complex genomes?")
 AUTHORS = "Ogoti Duncan Mogire^1^, Gerald Mboowa^2^"
 AFFIL = ("^1^ Department of Biological Sciences, University of Kabianga, Kericho, Kenya  \n"
-         "^2^ *affiliation to be supplied by GM*  \n\n"
+         "^2^ The African Centre of Excellence in Bioinformatics and Data Intensive Sciences, The Infectious Diseases Institute, Makerere University, P.O. Box 22418 Kampala, Uganda (ORCID 0000-0001-8445-9414)  \n\n"
          "Correspondence: Ogoti Duncan Mogire, Department of Biological Sciences, University of Kabianga, Kericho, Kenya")
 
 # section file, heading, and whether to drop a leading italic drafting note

@@ -342,11 +342,14 @@ results quantify why both matter — the first moves carbapenemase
 prevalence 114-fold, and the second is the quantity that actually sets
 the width of a regional confidence interval. We would add assembly
 provenance as a third, on the evidence of Result 13. A fourth is narrower
-but cheap: the `library_layout` field was inconsistent with the files
-actually deposited for 7 of the 54 runs we retrieved at read level, either
-because the deposit was long-read or because a single file was deposited
-under a paired label. A field that a reuse pipeline must verify against the
-deposit before trusting is doing little work as metadata.
+but cheap, and concerns file naming rather than fields. The `library_layout`
+declaration was wrong for 3 of the 54 runs we retrieved at read level, which
+is a small rate. But a single-file run brokered through SRA may carry a `_1`
+suffix where an ENA-native single-file run carries none, so a reanalyst who
+infers pairing from filenames fails on deposits whose metadata is entirely
+correct. Consistent file naming, or an explicit per-run file manifest, would
+remove a failure mode that no amount of care with the metadata fields can
+reach.
 
 For the field: a regional estimate drawn from public genomes should
 state what it is an estimate of. On present evidence, for this region

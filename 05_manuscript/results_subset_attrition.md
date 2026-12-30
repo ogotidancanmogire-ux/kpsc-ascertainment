@@ -18,9 +18,10 @@ and 2,640 bp). These satisfy every criterion in our retrieval. They are KpSC,
 from countries in scope, deposited as reads, and they download and pass
 integrity checks without error. A short-read assembler cannot process them, and
 the failure surfaces only when the assembler aborts. The ENA query we and
-others use selects on taxon and country; it does not select on platform, and
-the `library_layout` field is not a proxy for it — all four were labelled
-PAIRED, and all four deposited a single file. The loss is structured by
+others use selects on taxon and country; it does not select on platform. Nor is
+the `library_layout` field a proxy for it: all four are correctly declared
+SINGLE in both ENA and NCBI, so the metadata is accurate and the loss happens
+anyway. The loss is structured by
 sampling design rather than spread across it: both Tanzanian long-read runs are
 outbreak transmission studies, where long reads are the method of choice for
 resolving plasmid context, and the remaining two are methods development. A
@@ -43,12 +44,17 @@ magnitude. Both mechanisms act on designs that a resistance-prevalence estimate
 most needs — transmission studies and an unselected clinical cohort — and
 neither is detectable before the reads are on disk.
 
-The attrition is concentrated rather than spread (Figure 8). Four of the twelve sampling designs
-represented lost a run, and each assembled at 75% or below; the remaining
-eight lost nothing, 30 runs in all. The two most affected are methods development (2 of 4) and
-outbreak transmission (2 of 4), and in both cases every failure is a long-read
-deposit; a sepsis cohort (9 of 10) and a group of unclassified design (5 of 6)
-account for the remainder. By country, Kenya (16 of 16) and Uganda (10 of 10)
+The attrition follows the mechanism, not chance (Figure 8). Every long-read
+deposit in this sample sits in one of two designs: outbreak transmission (2 of
+4 runs lost) and methods development (2 of 4). That is what long reads are for
+— resolving plasmid context in transmission work, and benchmarking in methods
+work — so the platform that defeats a short-read pipeline is chosen for
+particular scientific questions, and those questions are lost with it. The two
+remaining losses have unrelated causes and fall elsewhere: a sepsis cohort (9
+of 10) and a group of unclassified design (5 of 6). Eight of the twelve designs
+represented lost nothing, 30 runs in all. The per-design denominators here are
+four runs or fewer in several cases, so we read the pattern from which designs
+the long-read deposits sit in, not from the proportions. By country, Kenya (16 of 16) and Uganda (10 of 10)
 lost nothing, against Ethiopia (7 of 8), Tanzania (11 of 14) and Rwanda (4 of
 6). We do not read the country differences as a property of the countries: they
 follow from which studies in each happened to deposit long reads, and the
@@ -56,12 +62,21 @@ numbers per country are small. The design pattern is the interpretable one,
 because the mechanism is identifiable — long-read sequencing is chosen for the
 questions those designs ask.
 
-A third observation concerns the record rather than the data. Three further
-runs were labelled PAIRED by ENA but deposited a single short-read file; these
-assembled once the pipeline routed on the files actually present rather than on
-the declared layout. Counting the four long-read deposits, the declared layout
-was wrong for 7 of 54 runs (13.0%). Any pipeline that trusts that field without
-checking will fail on all seven, and will attribute the failure to the data.
+A third observation concerns the record rather than the data, and it has two
+parts. Three runs were declared PAIRED but deposited a single short-read file:
+3 of 54, 5.6%. There the metadata is simply wrong, and a pipeline that trusts
+the field fails on all three and attributes the failure to the data.
+
+The second part is subtler, because the metadata is right. File naming is not
+uniform across the archive. The two SRA-brokered long-read runs deposit a
+single file carrying a `_1` suffix, `SRR33251907_1.fastq.gz`, while
+ENA-native single-file runs carry no suffix at all. A pipeline that infers
+pairing from filenames — a common shortcut, and the one we had written —
+therefore looks for a mate that was never deposited, and fails on runs whose
+`library_layout` declaration was accurate throughout. Correct metadata is not
+sufficient: the files have to be inspected. We route on the files present on
+disk for this reason, and record it because the failure is silent and
+attributes itself to the deposit.
 
 One run, ERR3938686 (Rwanda), did not complete its transfer. Its two files
 total approximately 1.3 GB and the measured rate fell to about 1 kB/s, at which
@@ -82,8 +97,10 @@ no information about its own cause. An analysis that records assembly outcomes
 as counts, without recording why each failure occurred, cannot distinguish
 attrition that is a property of the deposited data, and therefore a feature of
 the archive, from attrition that is a property of the machine the analysis ran
-on. We therefore recommend recording a cause alongside each failure; this
-is taken up in the Implications.
+on. All five were diagnosed, the environment was corrected, and the runs were
+reassembled successfully; they are among the 48 reported above, not among the
+six. We therefore recommend recording a cause alongside each failure; this is
+taken up in the Implications.
 
 *For Gerald: the paragraph above states that five of our own failures were
 environmental. I think it earns its place - it is the evidence for the
