@@ -9,6 +9,7 @@ type: software
 authors:
   - family-names: Ogoti
     given-names: Duncan Mogire
+    orcid: "https://orcid.org/0009-0005-7970-3722"
     affiliation: "Department of Biological Sciences, University of Kabianga, Kericho, Kenya"
   - family-names: Mboowa
     given-names: Gerald

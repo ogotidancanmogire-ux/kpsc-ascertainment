@@ -25,9 +25,9 @@ TITLE = ("How do retrieval strategy and study sampling influence conclusions "
          "drawn from public East African *Klebsiella pneumoniae* species "
          "complex genomes?")
 AUTHORS = "Ogoti Duncan Mogire^1^, Gerald Mboowa^2^"
-AFFIL = ("^1^ Department of Biological Sciences, University of Kabianga, Kericho, Kenya  \n"
+AFFIL = ("^1^ Department of Biological Sciences, University of Kabianga, Kericho, Kenya (ORCID 0009-0005-7970-3722)  \n"
          "^2^ The African Centre of Excellence in Bioinformatics and Data Intensive Sciences, The Infectious Diseases Institute, Makerere University, P.O. Box 22418 Kampala, Uganda (ORCID 0000-0001-8445-9414)  \n\n"
-         "Correspondence: Ogoti Duncan Mogire, Department of Biological Sciences, University of Kabianga, Kericho, Kenya")
+         "Correspondence: Ogoti Duncan Mogire, Department of Biological Sciences, University of Kabianga, Kericho, Kenya; ORCID 0009-0005-7970-3722")
 
 # section file, heading, and whether to drop a leading italic drafting note
 REFS = "__references__"
