@@ -42,6 +42,7 @@ SECTIONS = [
     # subsection of Results; heading None so its own "## " heading is used
     ("results_subset_attrition.md", None,       True),
     ("discussion_draft.md",    "Discussion",    True),
+    ("declarations.md",        None,            True),
     ("ethics_statement.md",    "Ethics statement", True),
     (REFS,                     "References",    False),
     ("figure_legends.md",      None,            False),
