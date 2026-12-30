@@ -424,7 +424,7 @@ with four reclassifications applied from published methods read on
 
 ## Status
 
-*Updated 29 December 2026.*
+*Updated 30 December 2026.*
 
 ### Done
 
@@ -460,6 +460,12 @@ with four reclassifications applied from published methods read on
 | Figure 8 | Read-level attrition by sampling design. `04_reads/figure8.py`, generated from the outcome log rather than from hard-coded counts |
 | Abstract | Finalised 29 December with the subset-test result. 323 words; the note in the file names the sentence to cut if the target journal caps at 250 |
 | Corresponding author affiliation | Added 29 December: Department of Biological Sciences, University of Kabianga, Kericho, Kenya |
+| Supervisor review of the subset test | 30 December. The `library_layout` claim was wrong and is corrected: all four long-read runs are declared SINGLE in both archives, so the field disagreed with the deposit for 3 of 54 runs (5.6%), not 7. The supervisor checked this independently |
+| Sequencing platform established from the record | 30 December. All four long-read runs are Oxford Nanopore MinION and the failed Illumina run is a NextSeq 550, retrieved from the ENA portal API and recorded in `04_reads/logs/ena_layout_check.tsv`. The manuscript names the platform instead of inferring it from read length |
+| Finding reframed | 30 December. `instrument_platform` is a structured ENA field returned on request, so the four long-read losses are a property of the retrieval query, which asked for taxon and country only, rather than of the record. Adding one field prevents all four. This is the paper's own thesis applied to the paper |
+| File-naming asymmetry recorded | 30 December, the supervisor's observation. SRA-brokered single-file runs are served as `SRR33251907_1.fastq.gz`; ENA-native ones as `ERR8007839.fastq.gz`. Identical SINGLE declarations, two conventions, so a pipeline inferring pairing from filenames fails where the metadata is correct |
+| Environmental failures paragraph | Kept, on the supervisor's instruction, with a sentence recording that all five were diagnosed, corrected and reassembled into the 48 |
+| Affiliations | Complete 30 December. Both authors, with the second author's ORCID |
 
 **Two different things are called S4 in this project.** The *manual
 extraction* is the worksheet linking each accession to its source
@@ -490,23 +496,31 @@ rests on five genuinely comparable cohorts, re-verified unchanged at n = 722.
 
 ### Not done
 
-Five items remain. Four need the supervisor; one is routine.
+Three items. Nothing is open-ended and nothing waits on anyone else.
 
-| Item | Position on 29 December 2026 | What closes it |
+| Item | Position on 30 December 2026 | What closes it |
 | --- | --- | --- |
-| Two paragraphs awaiting a decision | The Discussion subsection "What this analysis got wrong" was raised on 27 December and his reply addressed the other six points but not this one. A second paragraph, at the end of the read-level attrition subsection, states that five of our own assembly failures came from the computing environment rather than the data, and is the evidence for recommending that pipelines record a cause against each failure. | A yes or no on each. Keep or cut; no rewriting either way. |
-| Supervisor's affiliation | The title page carries the corresponding author's affiliation and a marker for the second. | One line from him. |
-| Target journal | Not chosen. Determines abstract length, structure and figure count. | A decision with the supervisor. *Microbial Genomics* is the closest fit, and the Microbiology Society's EIFL agreement waives its article processing charge for corresponding authors in Kenya, automatically at submission, through 31 December 2027. *PLOS Global Public Health* is the alternative. |
-| Repository release | Private. A submission needs a public archive with a citable DOI for the data-availability statement. | Supervisor approval, then make the repo public and tag `v1.0.0` to mint a Zenodo DOI. Not before. |
-| NCBI API key | The key used during retrieval has appeared in working notes and should not persist. | Rotate at https://account.ncbi.nlm.nih.gov/settings/ under API Key Management. |
+| Target journal and fee waiver | *Access Microbiology* chosen on the supervisor's recommendation. The Microbiology Society lists fee-free open access for authors covered by an institutional agreement, declared at submission. The supervisor has asked the corresponding author to confirm this against the Society's current terms rather than take it on trust. | Checking the current terms and the University of Kabianga's eligibility, then recording the answer here. |
+| Repository release | Approved by the supervisor, conditional on the `library_layout` correction being in first. It is in, as of commit `d98f6d2`. *Access Microbiology* additionally requires the underlying data to be publicly available, so this is a submission requirement rather than a courtesy. | Make the repository public, tag `v1.0.0`, mint the Zenodo DOI, and cite it in the data availability statement. |
+| NCBI API key | The key used during retrieval has appeared in working notes and should not persist, and the repository is about to become public. | Rotate at https://account.ncbi.nlm.nih.gov/settings/ under API Key Management, **before** the repository goes public. |
 
-Items closed since the 27 December revision of this section: the subset read
-test, Supplementary Table S1, the East African literature gap, the supervisor's
-own publications, the ethics statement, the corresponding author's affiliation,
-and Supplementary Table S2 and Figure 8, which did not exist when it was
-written.
+### Submission requirements, *Access Microbiology*
 
-### Notes on the outstanding items
+Recorded so that formatting is not rediscovered at submission. Confirm each
+against the journal's current checklist before uploading.
+
+- A single Word file with **line numbers**, plus title page, abstract, main
+  text and references.
+- **Figures inside the main manuscript file** — unusual, and what
+  `build_manuscript.py` already produces.
+- A clean version and a tracked-changes version.
+- Underlying data publicly available, which the Zenodo DOI satisfies.
+- Peer review at this journal is open: the article and its review history are
+  posted publicly throughout. Everything in the submitted draft, including the
+  paragraph on our own environmental failures, is public from submission
+  rather than from acceptance.
+
+### Notes on the data and its limits
 
 - **S6** is done for the 116 records that can be checked (result 12). The 64
   without a deposited assembly cannot be genotyped by anyone and are
