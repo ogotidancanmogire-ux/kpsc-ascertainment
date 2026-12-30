@@ -128,11 +128,6 @@ paper describes is therefore not an absence of East African *Klebsiella*
 research; it is a mismatch between the research that exists and the
 subset of it that a public-archive query returns.
 
-*Drafting note: none of the comparator studies cited in this paragraph
-has been read in full. The paragraph deliberately attributes no
-numerical finding to any of them. If you later want to quote a
-prevalence from one, read that paper first and add it to the
-reference-placement record.*
 
 ## Why better reporting is not sufficient
 

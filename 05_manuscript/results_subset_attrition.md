@@ -111,8 +111,3 @@ on. All five were diagnosed, the environment was corrected, and the runs were
 reassembled successfully; they are among the 48 reported above, not among the
 six. We therefore recommend recording a cause alongside each failure; this is
 taken up in the Implications.
-
-*For Gerald: the paragraph above states that five of our own failures were
-environmental. I think it earns its place - it is the evidence for the
-recommendation, and a reviewer who suspects it anyway is better met with it
-stated plainly. Say if you would rather it went.*

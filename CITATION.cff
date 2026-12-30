@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "How retrieval strategy and study sampling influence conclusions drawn from public East African Klebsiella pneumoniae species complex genomes"
+abstract: >-
+  Analysis code and derived data for an ascertainment study of public
+  Klebsiella pneumoniae species complex genomes from the East African
+  Community member states and Ethiopia.
+type: software
+authors:
+  - family-names: Ogoti
+    given-names: Duncan Mogire
+    affiliation: "Department of Biological Sciences, University of Kabianga, Kericho, Kenya"
+  - family-names: Mboowa
+    given-names: Gerald
+    orcid: "https://orcid.org/0000-0001-8445-9414"
+    affiliation: >-
+      The African Centre of Excellence in Bioinformatics and Data Intensive
+      Sciences, The Infectious Diseases Institute, Makerere University,
+      Kampala, Uganda
+license: MIT
+repository-code: "https://github.com/ogotidancanmogire-ux/kpsc-ascertainment"
+keywords:
+  - Klebsiella pneumoniae
+  - antimicrobial resistance
+  - genomic epidemiology
+  - ascertainment bias
+  - East Africa
