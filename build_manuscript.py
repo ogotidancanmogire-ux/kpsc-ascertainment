@@ -35,6 +35,8 @@ BIB  = "kpsc_references.bib"
 
 SECTIONS = [
     ("abstract_draft.md",      "Abstract",      True),
+    ("data_summary.md",       "Data Summary",      True),
+    ("impact_statement.md",   "Impact Statement",  True),
     ("introduction_draft.md",  "Introduction",  True),
     ("scope_justification.md", None,            True),   # folds into Introduction
     ("methods_draft.md",       "Methods",       True),
