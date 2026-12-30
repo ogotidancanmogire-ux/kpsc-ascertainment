@@ -466,6 +466,9 @@ with four reclassifications applied from published methods read on
 | File-naming asymmetry recorded | 30 December, the supervisor's observation. SRA-brokered single-file runs are served as `SRR33251907_1.fastq.gz`; ENA-native ones as `ERR8007839.fastq.gz`. Identical SINGLE declarations, two conventions, so a pipeline inferring pairing from filenames fails where the metadata is correct |
 | Environmental failures paragraph | Kept, on the supervisor's instruction, with a sentence recording that all five were diagnosed, corrected and reassembled into the 48 |
 | Affiliations | Complete 30 December. Both authors, with the second author's ORCID |
+| Target journal and fee waiver | Settled 30 December. *Access Microbiology*, on the supervisor's recommendation. The APC is waived in full: the Microbiology Society applies a 100% automatic waiver to corresponding authors in Research4Life HINARI Group A countries, and Kenya is Group A. This follows the corresponding author's own affiliation, not an institutional agreement, and both authors are in Group A countries so no mixed-group rule applies. The listed charge would otherwise be £1,097 (Tier 1) or £808 (Tier 2) for 2027. Two conditions: the transaction must still be completed in Copyright Clearance Center, and any partial-waiver request must be made **at submission** through Editorial Manager, since later requests are not considered |
+| NCBI API key | Rotated 30 December, before release. A scan of the full commit history found no credential value ever committed: the only matches are this README's own rows describing the key, not the key itself |
+| Pre-release checks | 30 December. Internal drafting notes removed from the manuscript, including one addressed to the supervisor; commit history scanned for credentials; `LICENSE` (MIT) and `CITATION.cff` added |
 
 **Two different things are called S4 in this project.** The *manual
 extraction* is the worksheet linking each accession to its source
@@ -496,13 +499,11 @@ rests on five genuinely comparable cohorts, re-verified unchanged at n = 722.
 
 ### Not done
 
-Three items. Nothing is open-ended and nothing waits on anyone else.
+One item.
 
 | Item | Position on 30 December 2026 | What closes it |
 | --- | --- | --- |
-| Target journal and fee waiver | *Access Microbiology* chosen on the supervisor's recommendation. The Microbiology Society lists fee-free open access for authors covered by an institutional agreement, declared at submission. The supervisor has asked the corresponding author to confirm this against the Society's current terms rather than take it on trust. | Checking the current terms and the University of Kabianga's eligibility, then recording the answer here. |
 | Repository release | Approved by the supervisor, conditional on the `library_layout` correction being in first. It is in, as of commit `d98f6d2`. *Access Microbiology* additionally requires the underlying data to be publicly available, so this is a submission requirement rather than a courtesy. | Make the repository public, tag `v1.0.0`, mint the Zenodo DOI, and cite it in the data availability statement. |
-| NCBI API key | The key used during retrieval has appeared in working notes and should not persist, and the repository is about to become public. | Rotate at https://account.ncbi.nlm.nih.gov/settings/ under API Key Management, **before** the repository goes public. |
 
 ### Submission requirements, *Access Microbiology*
 
