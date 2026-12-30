@@ -1,8 +1,7 @@
 # Declarations
 
-*Draft, 30 December 2026. Three items need confirming before submission: the
-funding statement, the author contributions, and the Zenodo DOI. They are
-marked.*
+*Draft, 30 December 2026. Two items need confirming before submission: the
+author contributions, and the Zenodo DOI. They are marked.*
 
 ## Keywords
 
@@ -37,10 +36,9 @@ editing.
 
 ## Funding
 
-*To be confirmed.* This work received no specific grant from any funding
-agency in the public, commercial or not-for-profit sectors. Amend if either
-author's time was supported by a named award, which a funder may require to be
-acknowledged.
+This work received no specific grant from any funding agency in the public,
+commercial or not-for-profit sectors. It was carried out on a personal
+workstation without institutional computing support.
 
 ## Conflicts of interest
 
@@ -55,7 +53,7 @@ Ethical approval was therefore not required.
 
 ## Abbreviations
 
-AMR, antimicrobial resistance; APC, article processing charge; ENA, European
-Nucleotide Archive; ESBL, extended-spectrum β-lactamase; KpSC, *Klebsiella
-pneumoniae* species complex; MIxS, Minimum Information about any (x) Sequence;
-SRA, Sequence Read Archive; ST, sequence type.
+AMR, antimicrobial resistance; ENA, European Nucleotide Archive; ESBL,
+extended-spectrum β-lactamase; KpSC, *Klebsiella pneumoniae* species complex;
+MIxS, Minimum Information about any (x) Sequence; SRA, Sequence Read Archive;
+ST, sequence type.
