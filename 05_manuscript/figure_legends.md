@@ -101,15 +101,11 @@ without assembling reads.
 
 **Figure 7. Flow of records from retrieval to analysis.** 3,510 records were retrieved from the European Nucleotide Archive and NCBI Pathogen Detection on 24–25 November 2026 and deduplicated on BioSample, yielding 85 BioProjects consolidated into 64 study groups. 2,636 records carried a deposited assembly and were genotyped; 874 did not and cannot be genotyped as retrieved. Of the genotyped corpus, 1,617 assemblies were generated centrally by NCBI and 1,019 were deposited by submitters; the 500-contig quality rule removed 23, all of them submitter-deposited and none of the 1,617. The read-only branch is sampled by a stratified subset of 54 runs whose download, assembly and unattempted outcomes are logged separately and reported per stratum.
 
-**Figure 8. Read-level attrition by sampling design.** Outcome for each of the
-54 runs retrieved as reads, by the sampling design of the study that deposited
-it, ordered by the proportion assembled. 48 runs assembled (88.9%), counting
-three assembled from single-end data. The six that did not are split by the
-cause recorded against each: four Oxford Nanopore MinION deposits (median read lengths 2,582–5,338 bp),
+**Figure 8. Read-level attrition by sampling design.** Outcome for each of the 54 runs selected for read-level retrieval, by the sampling design of the study that deposited
+it, ordered by the proportion assembled. 48 assembled, 90.6% of the 53 that transferred, counting three from single-end data. The six that did not reach a successful assembly are split by the cause recorded against each: four Oxford Nanopore MinION deposits (median read lengths 2,582–5,338 bp),
 which a short-read assembler cannot process; one run at approximately 7.3-fold
 coverage; and one whose transfer did not complete within the retrieval budget.
-Four of the twelve designs lost a run, each assembling at 75% or below, and the
-remaining eight lost none. Both failures in outbreak transmission and both in
+Four of the twelve designs lost a run and the remaining eight lost none. The per-design denominators are four runs or fewer in several cases, so the pattern is read from which designs the long-read deposits sit in rather than from the proportions. Both failures in outbreak transmission and both in
 methods development are long-read deposits. Neither sequencing platform nor
 depth is selected on by the taxon-and-country archive query used to build this
 corpus, so neither loss is visible in the record before the reads are

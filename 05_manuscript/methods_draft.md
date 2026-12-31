@@ -136,7 +136,7 @@ assembler requires a minimum of 8 GB of addressable memory and the
 workstation made 7.6 GB available, so no assembly could run at all until
 the virtual machine's memory ceiling was raised. We note this because a
 reanalyst's capacity to use read-level data depends on local resources
-as well as on the archive, and the former is rarely reported.
+as well as on the archive, and the former is rarely reported. The work was carried out on a personal workstation without institutional computing support, which is the setting these figures describe.
 Because retrieval throughput on the available connection was found to
 vary by more than an order of magnitude within a single day, the test
 runs under a fixed wall-clock budget rather than to completion, and runs

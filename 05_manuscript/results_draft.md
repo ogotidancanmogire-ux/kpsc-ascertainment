@@ -291,7 +291,7 @@ for each, under a fixed wall-clock budget rather than to completion, so that
 runs not reached within the budget are recorded explicitly rather than left
 implicit in what is missing.
 
-Retrieval is feasible. All 54 runs transferred, approximately 19 GB, over about
+Retrieval is largely feasible. Fifty-three of the 54 runs transferred, approximately 19 GB, over about
 fourteen hours on a domestic connection in Kericho, Kenya that dropped
 repeatedly; what this required was a resumable client and an overnight window
 rather than more bandwidth. We report this because the opposite assumption —
@@ -314,8 +314,6 @@ attributed to the deposited data had the files not been tested. Integrity
 checking before assembly is therefore not optional in a reuse pipeline, and its
 absence converts a transfer fault into an apparent property of the archive.
 
-Of the 54 runs, 48 assembled (88.9%), including three assembled from single-end
-data. One did not complete its transfer. Five could not be assembled, and the
-reasons are the subject of the next subsection. Outcomes are reported per run
-and per stratum in Supplementary Table S2; we claim nothing about the remaining
+Of the 53 runs that transferred, 48 assembled (90.6%), including three assembled from single-end data. Five could not be assembled, and the
+reasons are the subject of the next subsection. Counting the run that never transferred, 6 of the 54 runs selected (11.1%) did not reach a successful assembly. Outcomes are reported per run and per stratum in Supplementary Table S2; we claim nothing about the remaining
 820 read-only records beyond what these 54 show.

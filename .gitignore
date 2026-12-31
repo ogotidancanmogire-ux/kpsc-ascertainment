@@ -21,3 +21,7 @@ logs/subset_outcomes_PRE_*.tsv
 04_reads/.asmtmp/
 04_reads/logs/loop.out
 04_reads/*.bak_*
+
+# the manuscript lives with the journal, not here
+kpsc_manuscript.docx
+*.docx

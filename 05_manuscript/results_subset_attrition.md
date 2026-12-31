@@ -5,10 +5,7 @@ reads rather than from submitted assemblies loses records before that point,
 and the losses are not random with respect to the quantities an estimate is
 trying to measure.
 
-We attempted read-level retrieval and assembly for 54 runs drawn across the
-sampling designs and countries represented in the corpus. Of these, 48
-assembled successfully (88.9%), one did not complete its transfer within the
-retrieval budget, and five could not be assembled. The five assembly failures fall into two mechanisms,
+We selected 54 runs for read-level retrieval, drawn across the sampling designs and countries represented in the corpus. One did not complete its transfer within the retrieval budget and so never reached the assembler. Of the 53 runs that did transfer, 48 assembled successfully (90.6%) and five could not be; total attrition across the pipeline is therefore 6 of the 54 runs selected (11.1%). The five assembly failures fall into two mechanisms,
 neither of which is visible in the record at retrieval.
 
 **Sequencing platform.** Four runs were sequenced on Oxford Nanopore MinION:
@@ -47,7 +44,7 @@ filtered on in advance. This run is a sepsis cohort, one of the few designs in
 this corpus that is unselected with respect to resistance within its own
 sampling frame, and therefore one of the more informative records lost.
 
-Together these remove 5 of 54 runs, 9.3%. The direction matters more than the
+Together these remove 5 of the 53 runs that transferred, 9.4%. The direction matters more than the
 magnitude. Both mechanisms act on designs that a resistance-prevalence estimate
 most needs — transmission studies and an unselected clinical cohort — and
 neither is detectable before the reads are on disk.
@@ -107,7 +104,5 @@ no information about its own cause. An analysis that records assembly outcomes
 as counts, without recording why each failure occurred, cannot distinguish
 attrition that is a property of the deposited data, and therefore a feature of
 the archive, from attrition that is a property of the machine the analysis ran
-on. All five were diagnosed, the environment was corrected, and the runs were
-reassembled successfully; they are among the 48 reported above, not among the
-six. We therefore recommend recording a cause alongside each failure; this is
+on. All five were diagnosed, the environment was corrected, and the runs were reassembled successfully. They are among the 48 that assembled. They are not among the five assembly failures reported above, and none of them is the run that did not transfer: the two sets are disjoint and must not be added together. We therefore recommend recording a cause alongside each failure; this is
 taken up in the Implications.

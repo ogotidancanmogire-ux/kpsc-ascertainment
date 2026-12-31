@@ -26,19 +26,14 @@ deposited data.
 
 ## Author contributions
 
-*To be confirmed by both authors before submission. Drafted here from the
-record of the work; correct it rather than accept it.*
-
 **ODM**: conceptualisation, data curation, formal analysis, investigation,
-methodology, software, visualisation, writing — original draft. **GM**:
-conceptualisation, methodology, supervision, validation, writing — review and
+methodology, software, visualisation, writing — original draft. **GM**: methodology, supervision, validation, writing — review and
 editing.
 
 ## Funding
 
 This work received no specific grant from any funding agency in the public,
-commercial or not-for-profit sectors. It was carried out on a personal
-workstation without institutional computing support.
+commercial or not-for-profit sectors. 
 
 ## Conflicts of interest
 

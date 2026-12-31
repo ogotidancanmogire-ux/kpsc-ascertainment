@@ -14,8 +14,7 @@ African Community member states plus Ethiopia (24–25 November 2026), yielding
 3,510 deduplicated records across 85 BioProjects. We consolidated these into 64
 study groups, classified each by sampling design and selection criterion from
 published methods, genotyped the 2,636 records carrying an assembly with
-Kleborate v3.2.4, compared eight retrieval strategies, and attempted read-level
-retrieval and assembly for 54 runs.
+Kleborate v3.2.4, compared eight retrieval strategies, and attempted read-level retrieval for 54 runs.
 
 **Results.** No dominant lineage was identifiable: three genomes separated the
 first and second most frequent sequence types. Carbapenemase prevalence ranged
@@ -26,7 +25,7 @@ and selection, ESBL prevalence still ranged 48.3% to 92.2% (p = 7.7 × 10⁻²�
 Quality filters acted on studies, not records: no centrally generated NCBI
 assembly could fail a contig threshold, against 23 of 1,019 submitter-deposited
 assemblies. Selection criteria were unrecoverable for 23% of genomes.
-Read-level retrieval lost records invisibly: 48 of 54 runs assembled, while
+Read-level retrieval lost records invisibly: one run never finished transferring, and of the 53 that did, 48 assembled (90.6%) while
 four Oxford Nanopore deposits and one run at 7.3-fold coverage could not be —
 platform is a structured archive field that a taxon-and-country query simply
 does not request, and depth is not a field at all. Those losses fell on
