@@ -13,7 +13,7 @@ listed in Supplementary Table S2.
 Analysis code, the derived tables, the study-group classification and the logs
 of the read-level subset test are available at
 https://github.com/ogotidancanmogire-ux/kpsc-ascertainment and are archived at
-Zenodo under DOI *[to be inserted on deposit]*. The repository contains the
+Zenodo under DOI 10.5281/zenodo.25825117. The repository contains the
 scripts that regenerate every figure and supplementary table in this paper from
 the deposited data.
 
