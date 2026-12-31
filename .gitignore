@@ -25,3 +25,6 @@ logs/subset_outcomes_PRE_*.tsv
 # the manuscript lives with the journal, not here
 kpsc_manuscript.docx
 *.docx
+
+# private submission admin
+SUBMISSION_NOTES.local.md
